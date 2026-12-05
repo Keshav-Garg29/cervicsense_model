@@ -1,0 +1,26 @@
+{
+  ".codex/hooks.json": {
+    "mtime": 1796458100.8579526,
+    "seen": 1796458301.6888292,
+    "ast_hash": "5ebef3dd159986e465ab65e4014107ec",
+    "semantic_hash": "5ebef3dd159986e465ab65e4014107ec"
+  },
+  "skills-lock.json": {
+    "mtime": 1796408662.9002838,
+    "seen": 1796458301.6888292,
+    "ast_hash": "a8975127d137d26340daf400b0b56226",
+    "semantic_hash": "a8975127d137d26340daf400b0b56226"
+  },
+  "AGENTS.md": {
+    "mtime": 1796458100.855759,
+    "seen": 1796458301.6888292,
+    "ast_hash": "636ea65121429eb3ecabda1e29b96cd5",
+    "semantic_hash": "636ea65121429eb3ecabda1e29b96cd5"
+  },
+  "requirements.txt": {
+    "mtime": 1796457719.792993,
+    "seen": 1796458301.6888292,
+    "ast_hash": "6a0058c239d64bc501e4740bb1d7829a",
+    "semantic_hash": "6a0058c239d64bc501e4740bb1d7829a"
+  }
+}
