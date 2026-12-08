@@ -1,0 +1,120 @@
+import struct
+import unittest
+import zlib
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+from typing import ClassVar
+
+from playwright.sync_api import Browser, expect, sync_playwright
+
+
+def rgb_png(width: int, height: int) -> bytes:
+    """Build a synthetic RGB photo with known source dimensions."""
+    def chunk(kind: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+
+    header = struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)
+    row = b"\x00" + b"\x48\x69\x8a" * width
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(row * height)) + chunk(b"IEND", b"")
+
+
+class UploadBrowserTests(unittest.TestCase):
+    url: ClassVar[str]
+    browser: ClassVar[Browser]
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        frontend = Path(__file__).resolve().parents[2] / "frontend"
+        handler = partial(SimpleHTTPRequestHandler, directory=str(frontend))
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        cls.addClassCleanup(server.server_close)
+        cls.addClassCleanup(thread.join)
+        cls.addClassCleanup(server.shutdown)
+        cls.url = f"http://127.0.0.1:{server.server_port}"
+
+        playwright = cls.enterClassContext(sync_playwright())
+        cls.browser = playwright.chromium.launch(channel="chrome")
+        cls.addClassCleanup(cls.browser.close)
+
+    def setUp(self) -> None:
+        self.page = self.browser.new_page(viewport={"width": 1100, "height": 900})
+        self.addCleanup(self.page.close)
+        self.page.goto(self.url)
+
+    def upload_photo(self) -> None:
+        self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
+            {"name": "photo.png", "mimeType": "image/png", "buffer": rgb_png(400, 200)}
+        )
+
+    def test_flagged_region_stays_aligned_when_preview_resizes(self) -> None:
+        self.upload_photo()
+        self.page.get_by_role("button", name="Run demo").click()
+
+        photo = self.page.get_by_role("img", name="Uploaded cervix photo")
+        box = self.page.get_by_role("img", name="Flagged region 1")
+        expect(self.page.get_by_text("Probability unavailable", exact=True)).to_be_visible()
+
+        previous_width = float("inf")
+        for width in (1100, 390):
+            self.page.set_viewport_size({"width": width, "height": 900})
+            self.page.evaluate("() => new Promise(requestAnimationFrame)")
+            image_bounds = photo.bounding_box()
+            box_bounds = box.bounding_box()
+            assert image_bounds is not None and box_bounds is not None
+            self.assertLess(image_bounds["width"], previous_width)
+            previous_width = image_bounds["width"]
+
+            # The controlled box covers source pixels x=80..200 and y=50..100.
+            scale = image_bounds["width"] / 400
+            self.assertAlmostEqual(box_bounds["x"] - image_bounds["x"], 80 * scale, delta=1)
+            self.assertAlmostEqual(box_bounds["y"] - image_bounds["y"], 50 * scale, delta=1)
+            self.assertAlmostEqual(box_bounds["width"], 120 * scale, delta=1)
+            self.assertAlmostEqual(box_bounds["height"], 50 * scale, delta=1)
+
+    def test_missing_photo_has_actionable_feedback(self) -> None:
+        self.page.get_by_role("button", name="Run demo").click()
+        expect(self.page.get_by_role("alert")).to_have_text("Choose a JPEG or PNG photo to continue.")
+        expect(self.page.get_by_label("Whole-cervix RGB photo")).to_be_focused()
+
+    def test_corrupt_or_mislabeled_photo_is_rejected(self) -> None:
+        for content in (b"not a photo", b"\x89PNG\r\n\x1a\ntruncated"):
+            with self.subTest(content=content):
+                self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
+                    {"name": "corrupt.png", "mimeType": "image/png", "buffer": content}
+                )
+                self.page.get_by_role("button", name="Run demo").click()
+                expect(self.page.get_by_role("alert")).to_contain_text("Choose a valid JPEG or PNG")
+                expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_have_count(0)
+
+    def test_empty_result_keeps_photo_and_clears_previous_box(self) -> None:
+        self.upload_photo()
+        run = self.page.get_by_role("button", name="Run demo")
+        run.click()
+        box = self.page.get_by_role("img", name="Flagged region 1")
+        expect(box).to_be_visible()
+
+        self.page.get_by_label("Demo response").select_option("empty")
+        run.click()
+        expect(self.page.get_by_role("status")).to_have_text("No region flagged")
+        expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_be_visible()
+        expect(box).to_have_count(0)
+        expect(self.page.get_by_text("Probability unavailable", exact=True)).to_have_count(0)
+
+    def test_inference_failure_can_be_retried_without_reselecting_photo(self) -> None:
+        self.upload_photo()
+        response = self.page.get_by_label("Demo response")
+        run = self.page.get_by_role("button", name="Run demo")
+        response.select_option("failure")
+        run.click()
+        expect(self.page.get_by_role("alert")).to_contain_text("Choose another demo response and try again.")
+        expect(self.page.get_by_role("status")).to_be_empty()
+        expect(self.page.get_by_role("img", name="Flagged region 1")).to_have_count(0)
+
+        response.select_option("flagged")
+        run.click()
+        expect(self.page.get_by_role("img", name="Flagged region 1")).to_be_visible()
+        expect(self.page.get_by_role("alert")).to_be_empty()

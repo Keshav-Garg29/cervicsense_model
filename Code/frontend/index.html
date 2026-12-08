@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cervisense</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./upload.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="brand">Cervisense</p>
+        <h1>Cervix photo review</h1>
+        <p>This research demo uses simulated predictions.</p>
+      </header>
+
+      <div class="workspace">
+        <form id="upload-form">
+          <label for="photo">Whole-cervix RGB photo</label>
+          <input id="photo" type="file" accept="image/jpeg,image/png" aria-describedby="photo-hint">
+          <small id="photo-hint">Choose one JPEG or PNG from your camera.</small>
+
+          <label for="demo-result">Demo response</label>
+          <select id="demo-result">
+            <option value="flagged">Flagged region</option>
+            <option value="empty">No region flagged</option>
+            <option value="failure">Inference failure</option>
+          </select>
+          <button type="submit">Run demo</button>
+          <p id="error" role="alert"></p>
+        </form>
+
+        <section aria-labelledby="results-title">
+          <h2 id="results-title">Results</h2>
+          <div id="preview" class="preview" hidden></div>
+          <p id="status" role="status">Choose a photo and run the demo.</p>
+          <ul id="regions" aria-label="Flagged regions" hidden></ul>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

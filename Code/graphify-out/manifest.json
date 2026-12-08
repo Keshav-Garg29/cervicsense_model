@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "requirements.txt": {
-    "mtime": 1796753489.947996,
-    "seen": 1796753572.4583266,
-    "ast_hash": "8ff8b8cb7b805421bfff87b19002a16a",
+    "mtime": 1796754781.0254006,
+    "seen": 1796755070.456681,
+    "ast_hash": "93cd1fc1ec85decc495b389433f276aa",
     "semantic_hash": ""
   },
   "configs/config.yaml": {
@@ -93,6 +93,42 @@
     "mtime": 1796753427.85225,
     "seen": 1796753572.4583266,
     "ast_hash": "6f10179bcd9c935948c106d9b2a2b5ca",
+    "semantic_hash": ""
+  },
+  "frontend/demo-predictor.js": {
+    "mtime": 1796754931.0226703,
+    "seen": 1796755070.456681,
+    "ast_hash": "cab6ecea227aa75336288f50d0972ea2",
+    "semantic_hash": ""
+  },
+  "frontend/styles.css": {
+    "mtime": 1796754929.2476265,
+    "seen": 1796755070.456681,
+    "ast_hash": "ae2a470211b3873540ff626110640c60",
+    "semantic_hash": ""
+  },
+  "frontend/upload.js": {
+    "mtime": 1796754932.8770504,
+    "seen": 1796755070.456681,
+    "ast_hash": "0c636b476e0e824eed8c8eab5e2d69fb",
+    "semantic_hash": ""
+  },
+  "tests/frontend/test_upload.py": {
+    "mtime": 1796755017.5168643,
+    "seen": 1796755070.456681,
+    "ast_hash": "db6a1f182d390f5cd52d2d820c919dab",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1796754927.4139233,
+    "seen": 1796755070.456681,
+    "ast_hash": "a0852fdeeff1eda37a719f5f6069a8ae",
+    "semantic_hash": ""
+  },
+  "tests/frontend/__init__.py": {
+    "mtime": 1796755077.4981668,
+    "seen": 1796755100.880137,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
     "semantic_hash": ""
   }
 }
