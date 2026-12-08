@@ -1,17 +1,17 @@
 # Graph Report - Code  (2026-12-08)
 
 ## Corpus Check
-- 15 files · ~7,130 words
+- 15 files · ~7,356 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 135 nodes · 187 edges · 15 communities (8 shown, 7 thin omitted)
-- Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.89)
+- 149 nodes · 213 edges · 14 communities (7 shown, 7 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `44f82cc9`
+- Built from commit: `b9c5dd3f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -24,49 +24,48 @@
 - Agent Skills Lock
 - splits.py
 - dataset
-- HyCervixImportTests
+- test_download.py
 - GitHub Issues
-- Cervisense implementation path
 - Cervisense
 - 0001-flag-cin3-and-invasive-carcinoma-in-v1.md
 - domain.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `import_patient()` - 11 edges
-2. `main()` - 11 edges
+2. `prepare_dataset()` - 11 edges
 3. `Implementation steps by ticket` - 11 edges
-4. `HyCervixImportTests` - 9 edges
-5. `dataset` - 8 edges
-6. `export_patient_split()` - 7 edges
-7. `read_patients()` - 7 edges
-8. `HyCervix dataset` - 7 edges
-9. `Cervisense feasibility plan` - 7 edges
-10. `load_config()` - 6 edges
+4. `HyCervixImportTests` - 10 edges
+5. `dataset` - 9 edges
+6. `DatasetConfig` - 7 edges
+7. `export_patient_split()` - 7 edges
+8. `import_patients()` - 7 edges
+9. `main()` - 7 edges
+10. `Patient` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `import_patient()` --uses--> `Patient`  [INFERRED]
-  src/data/download.py → src/data/splits.py
-- `export_patient_split()` --uses--> `Patient`  [INFERRED]
-  src/data/download.py → src/data/splits.py
 - `export_patient_split()` --calls--> `write_csv()`  [EXTRACTED]
   src/data/download.py → src/data/splits.py
-- `main()` --calls--> `read_patients()`  [EXTRACTED]
+- `prepare_dataset()` --calls--> `read_patients()`  [EXTRACTED]
   src/data/download.py → src/data/splits.py
 - `Graphify workflow` --references--> `graphifyy dependency`  [INFERRED]
   AGENTS.md → requirements.txt
+- `Requirements-file installation` --references--> `graphifyy dependency`  [INFERRED]
+  AGENTS.md → requirements.txt
+- `import_patient()` --references--> `Patient`  [EXTRACTED]
+  src/data/download.py → src/data/splits.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (15 total, 7 thin omitted)
+## Communities (14 total, 7 thin omitted)
 
 ### Community 0 - "Cervisense feasibility plan"
-Cohesion: 0.12
-Nodes (24): Aligned image and mask transforms, Annotation map and outlier mask, Cervisense feasibility plan, Clinical metadata, Heatmap and patient score, HyCervix dataset, Hyperspectral cube, Labelled-pixel Dice and cross-entropy (+16 more)
+Cohesion: 0.09
+Nodes (28): Aligned image and mask transforms, Annotation map and outlier mask, Cervisense feasibility plan, Clinical metadata, Heatmap and patient score, HyCervix dataset, Hyperspectral cube, Labelled-pixel Dice and cross-entropy (+20 more)
 
 ### Community 1 - "download.py"
-Cohesion: 0.12
-Nodes (10): DatasetConfig, download_file(), export_patient_split(), extract_patient_files(), import_patient(), load_config(), main(), patient_files() (+2 more)
+Cohesion: 0.11
+Nodes (13): DatasetConfig, download_file(), export_patient_split(), extract_patient_files(), import_patient(), import_patients(), load_config(), main() (+5 more)
 
 ### Community 2 - "Implementation steps by ticket"
 Cohesion: 0.13
@@ -81,36 +80,30 @@ Cohesion: 0.50
 Nodes (3): hooks (1 entries), PreToolUse, graphify hook-check
 
 ### Community 7 - "dataset"
-Cohesion: 0.22
-Nodes (8): dataset, clinical_csv, development_folds, files_url, manifest_dir, patient_count, raw_dir, tmp_dir
+Cohesion: 0.20
+Nodes (9): dataset, clinical_csv, development_folds, files_url, fold_manifest, patient_count, patient_manifest, raw_dir (+1 more)
 
 ### Community 9 - "GitHub Issues"
 Cohesion: 0.29
 Nodes (5): GitHub Issues, Pull requests, Wayfinding, Work with tickets, Triage labels
 
-### Community 10 - "Cervisense implementation path"
-Cohesion: 0.40
-Nodes (4): Cervisense implementation path, Proposed implementation tickets, Skill sequence, When a model ticket is done
-
 ## Knowledge Gaps
-- **6 isolated node(s):** `Planned shared config and utilities`, `Patient-level diagnostic text`, `Heatmap and patient score`, `Graphify incremental update`, `Graphify query and navigation` (+1 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 62 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **6 isolated node(s):** `Heatmap and patient score`, `Patient-level diagnostic text`, `Planned shared config and utilities`, `Graphify incremental update`, `Graphify query and navigation` (+1 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 70 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Cervisense feasibility plan` connect `Cervisense feasibility plan` to `Cervisense implementation path`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
-- **Are the 3 inferred relationships involving `import_patient()` (e.g. with `.file_url()` and `Patient`) actually correct?**
-  _`import_patient()` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Planned shared config and utilities`, `Patient-level diagnostic text`, `Heatmap and patient score` to the rest of the system?**
+- **Why does `Planned project layout` connect `Cervisense feasibility plan` to `Graphify and Python Setup`?**
+  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+- **Are the 2 inferred relationships involving `import_patient()` (e.g. with `.file_url()` and `.archive()`) actually correct?**
+  _`import_patient()` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **What connects `Heatmap and patient score`, `Patient-level diagnostic text`, `Planned shared config and utilities` to the rest of the system?**
   _6 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Cervisense feasibility plan` be split into smaller, more focused modules?**
-  _Cohesion score 0.12 - nodes in this community are weakly interconnected._
-- **Why does `Planned project layout` connect `Cervisense feasibility plan` to `Graphify and Python Setup`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _Cohesion score 0.09425287356321839 - nodes in this community are weakly interconnected._
 - **Should `download.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.11742424242424243 - nodes in this community are weakly interconnected._
-- **Why does `main()` connect `download.py` to `HyCervixImportTests`, `splits.py`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+  _Cohesion score 0.10793650793650794 - nodes in this community are weakly interconnected._
+- **Should `Implementation steps by ticket` be split into smaller, more focused modules?**
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._

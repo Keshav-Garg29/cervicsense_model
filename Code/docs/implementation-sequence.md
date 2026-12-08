@@ -46,7 +46,7 @@ Work in the `vk26` environment. Add any new dependency to `requirements.txt` bef
 
 From the workspace root with `vk26` active, run `python -m src.data.download --probe` to verify the first patient, then run `python -m src.data.download` to import the full roster. The command writes `results/data/patient_manifest.csv` and `results/data/development_folds.csv`. The default is five development folds. Each row in the fold export names the patient's validation fold. The other development patients in that fold are its training set.
 
-Dataset attribution: Carlos Vega, Norberto Medina, Raquel Leon, Himar Fabelo, Alicia Martín, and Gustavo M. Callico. HyCervix, version 1, Zenodo, 2026. [DOI 10.5281/zenodo.18208664](https://doi.org/10.5281/zenodo.18208664) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Carlos Vega, Norberto Medina, Raquel Leon, Himar Fabelo, Alicia Martín, and Gustavo M. Callico published HyCervix v1 on Zenodo in 2026. [DOI 10.5281/zenodo.18208664](https://doi.org/10.5281/zenodo.18208664) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### #3 — Build the browser upload and results workflow
 

@@ -4,5 +4,6 @@ dataset:
   patient_count: 77
   raw_dir: data/raw
   tmp_dir: data/tmp
-  manifest_dir: results/data
+  patient_manifest: results/data/patient_manifest.csv
+  fold_manifest: results/data/development_folds.csv
   development_folds: 5

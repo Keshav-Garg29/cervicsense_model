@@ -7,8 +7,14 @@ from zipfile import ZIP_STORED, ZipFile
 
 import requests
 import yaml
+from urllib3.exceptions import ProtocolError
 
 from src.data.download import main
+
+
+class BrokenRangeBody(io.BytesIO):
+    def read(self, size=-1):
+        raise ProtocolError("Connection closed during a partial download")
 
 
 class HyCervixImportTests(unittest.TestCase):
@@ -27,6 +33,7 @@ class HyCervixImportTests(unittest.TestCase):
         self.csv = b"AnonID;Group\nPatient_3;Test\nPatient_2;Train\nPatient_1;Train\n"
         self.downloads = []
         self.ignore_range = False
+        self.break_range_body = False
         self.missing_diagnosis = None
 
     def archive(self, patient_id):
@@ -58,6 +65,8 @@ class HyCervixImportTests(unittest.TestCase):
             body = body[start : end + 1]
         response.headers["Content-Length"] = str(len(body))
         response.raw = io.BytesIO(body)
+        if self.break_range_body and byte_range and body.startswith(b"PK\x03\x04") and b"_RGB.png" in body[:128]:
+            response.raw = BrokenRangeBody(body)
         return response
 
     def run_import(self, *args):
@@ -95,6 +104,14 @@ class HyCervixImportTests(unittest.TestCase):
         self.assertEqual(len(list((data / "raw" / "Patient_1").iterdir())), 3)
         self.assertEqual(list((data / "tmp").iterdir()), [])
         self.assertFalse((self.root / "results").exists())
+
+    def test_probe_recovers_when_a_member_range_disconnects_during_read(self):
+        self.break_range_body = True
+        self.assertEqual(self.run_import("--probe"), 0)
+        self.assertIn(("Patient_1.zip", None), self.downloads)
+        data = self.root / "data"
+        self.assertEqual((data / "raw" / "Patient_1" / "Patient_1_RGB.png").read_bytes(), b"image")
+        self.assertEqual(list((data / "tmp").iterdir()), [])
 
     def test_rerun_keeps_completed_patients_when_an_archive_is_missing_a_member(self):
         self.missing_diagnosis = "Patient_2"
