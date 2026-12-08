@@ -1,43 +1,55 @@
-# CLAUDE.md: Cervisense
+# AGENTS.md — Cervisense
 
-Cervisense is a decision-support system that flags high-grade cervical lesions (HSIL+IC, i.e. CIN2 or worse) from cervix imaging. This repo is the feasibility phase, built on the public HyCervix dataset (Zenodo 18208664, CC-BY 4.0). It is not a validated diagnostic tool and cannot replace a biopsy.
+Cervisense is a feasibility project for flagging regions that may contain invasive cervical cancer. Model 1 is the sole model in v1. Use the public HyCervix dataset ([Zenodo 18208664](https://zenodo.org/records/18208664), [DOI](https://doi.org/10.5281/zenodo.18208664), CC-BY 4.0) for initial development. Treat the results as research evidence, separate from clinical diagnosis and biopsy.
 
-The long-term device has three sensors (camera, bio-impedance, IR optical). HyCervix covers only the camera and optical branches. There is no impedance data here.
+## Model 1 and browser workflow
 
-## Task
-- Binary: Normal (labels 103, 104) vs HSIL+IC (201, 202, 300).
-- Exclude pixels in `mask_outliers` and label ID 105. Leave out LSIL (200) and HPV-infected normal (100 to 102) in v1.
-- Label IDs: 0 unlabelled, 100-102 normal HPV-infected, 103-105 normal gold standard, 200 CIN1, 201 CIN2, 202 CIN3, 300 invasive carcinoma.
+- **Input** — The user uploads one whole-cervix RGB photo from a camera. The app validates the upload and applies the same whole-image resize and normalization used during training. The photo alone supplies the model input.
+- **Model** — A U-Net with a pretrained encoder produces a pixel score map for invasive cancer. Use Dice plus cross-entropy over eligible labelled pixels. Map the score map back to the original photo before drawing boxes.
+- **Output** — Show the original photo with boxes around regions that meet the flagging threshold. If no region meets it, display “No region flagged.” The percentage requested for each box is the estimated probability that the boxed region contains invasive cancer. Display that percentage only after region-level calibration and independent validation on images from the intended camera. Until then, label the probability as unavailable.
 
-## Data (one zip per patient, 77 patients)
-- `cube.dat` + `cube.hdr`: 158-band hyperspectral cube (about 470 to 900 nm, trust the header). Read with `spectral`, memory-mapped. About 405 MB each.
-- `Patient_X_RGB.png`: synthetic RGB made from the cube.
-- `Patient_X_GT.mat`: `annotation_map` and `mask_outliers`. These are labels, never model inputs.
-- `Patient_X_Diagnostic.txt`: patient-level diagnosis.
-- `anonymizedClinicalData.csv`: use for the `Group` split and confounder checks only.
+## Data and labels
 
-## Models
-1. **Model 1 (baseline):** one pixel's normalized spectrum (SNV) in, score 0 to 1 out. Compare logistic regression, gradient boosting and a 1D-CNN. Patient score = mean pixel score.
-2. **Model 2 (main):** U-Net with pretrained encoder. Input is the complete RGB image of the cervix, resized to a fixed size, because the prototype captures one whole RGB image. Output is a full-size heatmap plus a patient score. Loss is Dice plus cross-entropy on labelled pixels only.
+- HyCervix provides one archive per patient. Use `Patient_X_RGB.png` for RGB input and `Patient_X_GT.mat` for `annotation_map` and `mask_outliers`. HyCervix RGB is synthetic. Use prototype camera images to evaluate transfer.
+- **Download only what the model needs, to keep disk use low.** The full dataset is 27.2 GB, almost all of it hyperspectral cubes that Model 1 does not use.
+  - Fetch only `Patient_X_RGB.png`, `Patient_X_GT.mat` and `Patient_X_Diagnostic.txt` for each patient, plus `anonymizedClinicalData.csv` (`https://zenodo.org/records/18208664/files/anonymizedClinicalData.csv?download=1`). This is roughly 55 MB for all 77 patients, an estimate from Patient 1's file sizes. Save them under `data/raw/`.
+  - Never download `cube.dat` or `cube.hdr` (about 405 MB per patient).
+  - `src/data/download.py` reads just those three files out of each remote patient zip with `remotezip`, without fetching the whole archive. URL pattern: `https://zenodo.org/records/18208664/files/Patient_{i}.zip?download=1`, for patients 1 to 77.
+  - Test this on one patient first, because it has not been verified against Zenodo. If it fails, fall back to downloading one patient zip at a time into `data/tmp/`, extracting only those three files, and deleting the zip before the next patient.
+  - Skip patients already present in `data/raw/`, so reruns never repeat a download.
+  - Add `remotezip` to `requirements.txt` before installing it.
+- Use invasive carcinoma (`300`) as the sole positive class. Normal labels `103` and `104` are eligible negative labels. Exclude unlabelled pixels, `mask_outliers`, label `105`, HPV-infected Normal (`100`–`102`), and CIN1 (`200`). Set the handling of CIN2 and CIN3 (`201`, `202`) in training and evaluation before training. Keep them outside the positive class and report their treatment explicitly.
+- Use `Patient_X_Diagnostic.txt` as the candidate source of patient-level reference labels. Verify the diagnosis mapping, eligibility, and disagreement rules before benchmarking. Use `anonymizedClinicalData.csv` for the official `Group` split and confounder checks. Keep annotation maps, outlier masks, and clinical metadata outside the model input.
+
+## Development and evaluation
+
+- Create and verify the development and final-test split by patient before exploratory analysis. Use the official `Group` column for the holdout and `GroupKFold` on development patients. Limit holdout access to split verification until the final evaluation.
+- On development patients, check file integrity, RGB and mask dimensions and alignment, patient and pixel counts by label, outlier and labelled-pixel coverage, lesion sizes and locations, and lighting and colour variation. Use the findings to choose the resize policy, encoder normalization, and augmentation. Save notebooks in `notebooks/` and generated plots and summaries in `results/eda/`.
+- Fit learned preprocessing on the training patients within each fold. Use paired image and mask augmentation only during training. Check that RGB and annotation dimensions match before resizing masks with nearest-neighbour interpolation. Share preprocessing between training and inference in `src/data/`.
+- Before final testing, fix the model, box threshold, region-matching rule, and patient-score aggregation for evaluation. Report localization performance, patient-level AUROC, sensitivity at a fixed specificity, cohort counts, and uncertainty. HyCervix has about six invasive cancer patients across the full dataset. Report metrics only where the available cohort supports them, and identify any results the data cannot estimate.
+- Calibrate region probabilities using labelled regions and assess them on independent patients from the intended camera. Define the reference outcome for a box and report calibration uncertainty before enabling percentage display.
 
 ## Structure
 ```
 cervisense/
   requirements.txt      every package the project needs, listed before installing
-  configs/config.yaml   paths, label groups, seeds, image size
+  configs/config.yaml   paths, label groups, seeds, image size, thresholds
   data/
-    raw/                clinical CSV, small files (RGB, GT, Diagnostic)
-    pixels/             per-patient .npz of labelled spectra
-    tmp/                temporary zips and cubes, deleted after use
+    raw/                RGB, ground truth, diagnoses and clinical CSV
+    tmp/                temporary dataset archives, deleted after extraction
   src/
-    data/               download.py, build_pixels.py, splits.py, dataset.py
-    models/             spectral.py, unet.py
-    train/              train_model1.py, train_model2.py
-    eval/               metrics.py, heatmap.py
+    data/               download, patient splits, RGB loaders and preprocessing
+    models/             RGB U-Net
+    train/              Model 1 training
+    eval/               localization, metrics and calibration
     utils.py            label groups, seeds, shared helpers
-  notebooks/            exploration only
-  results/              metrics, figures, checkpoints (git-ignored)
+  frontend/              image upload and region results
+  notebooks/             exploratory analysis and plots
+  tests/                 checks for data, models, and browser workflows
+  results/               generated EDA reports, metrics, figures, checkpoints (git-ignored)
 ```
+
+Keep dataset preparation, model definitions, training, evaluation, and the frontend in their respective folders. Mirror those boundaries in the tests as they grow. Create folders when they have a real use, and keep generated files in the designated data and results directories.
 
 ## Environment
 - Work only inside the virtual environment `vk26`. Activate it before installing or running anything.
@@ -49,21 +61,6 @@ cervisense/
 - Comment what each code block is responsible for.
 - Small functions, one job each, no duplicated logic.
 - Keep label IDs, paths and seeds in config or `utils.py`, never hardcoded in scripts.
-
-## Rules
-- Split by patient, never by pixel. Use GroupKFold, and the official `Group` column for the final test.
-- Fit any normalization or PCA on training patients only.
-- Augment training data only. Apply the same transform to image and mask.
-- Resize masks with nearest-neighbour. Check RGB and `annotation_map` sizes match.
-- Cap pixels per label per patient (default 3000) to limit imbalance.
-- Never use HPV, cytology, colposcopy or biopsy columns as image-model inputs.
-- Report patient-level AUROC and sensitivity at fixed specificity, with confidence intervals. Pixel-level scores alone are optimistic.
-- Delete each cube after extracting pixels. Never keep all 27 GB on disk.
-- Scores are uncalibrated. Never describe them as a cancer probability.
-
-## Known risks
-- HyCervix RGB is synthetic, so test transfer to real prototype images.
-- Only about 27 positive patients and 6 invasive carcinoma cases: treat results as a benchmark, not clinical evidence.
 
 ## graphify
 
@@ -78,3 +75,24 @@ Rules:
 - Read graphify-out/GRAPH_REPORT.md only for broad architecture review or when query/path/explain do not surface enough context.
 - After modifying code, run `graphify update .` to keep the graph current (AST-only, no API cost).
 - A committed graphify-out/graph.json is rewritten whole on every build, so a large diff to it in a pull request is expected. Do not flag it as churn or suggest skipping the graph rebuild or its hooks.
+
+## Agent skills
+
+### Issue tracker
+
+Use GitHub Issues for Cervisense specs and tickets. Read `docs/agents/issue-tracker.md` before working with the tracker.
+
+### Triage labels
+
+Use the five default Matt Pocock triage labels. Read `docs/agents/triage-labels.md` before publishing or triaging issues.
+
+### Domain docs
+
+Cervisense uses a single-context layout. Read `docs/agents/domain.md` before exploring domain concepts.
+
+## Ticket implementation workflow
+
+- Before editing code for a ticket, explain the goal, the proposed changes and files, the data flow and interfaces, the frontend behavior, the verification plan, and any consequential risks or open decisions.
+- If the plan changes materially, explain the change before proceeding with that part.
+- For each model ticket, demo the trained artifact through the frontend and report the end-to-end test result.
+- Leave all Git pushes and merges to the user.
