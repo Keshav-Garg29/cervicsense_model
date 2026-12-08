@@ -1,12 +1,12 @@
 # Graph Report - Code  (2026-12-09)
 
 ## Corpus Check
-- 19 files · ~8,690 words
+- 20 files · ~8,690 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
 ## Summary
-- 183 nodes · 255 edges · 16 communities (8 shown, 8 thin omitted)
+- 184 nodes · 255 edges · 17 communities (8 shown, 9 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 9 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
@@ -59,7 +59,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (16 total, 8 thin omitted)
+## Communities (17 total, 9 thin omitted)
 
 ### Community 0 - "Cervisense feasibility plan"
 Cohesion: 0.09
@@ -95,8 +95,8 @@ Nodes (10): predict(), error, fileInput, form, imageTypes, preview, regions, res
 
 ## Knowledge Gaps
 - **6 isolated node(s):** `Heatmap and patient score`, `Patient-level diagnostic text`, `Planned shared config and utilities`, `Graphify incremental update`, `Graphify query and navigation` (+1 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 90 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 91 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_

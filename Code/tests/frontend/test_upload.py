@@ -7,16 +7,19 @@ from pathlib import Path
 from threading import Thread
 from typing import ClassVar
 
+import yaml  # type: ignore[import-untyped]
 from playwright.sync_api import Browser, expect, sync_playwright
 
 
-def rgb_png(width: int, height: int) -> bytes:
-    """Build a synthetic RGB photo with known source dimensions."""
+def png(width: int, height: int, grayscale: bool = False) -> bytes:
+    """Build a synthetic photo with known source dimensions and color type."""
     def chunk(kind: bytes, data: bytes) -> bytes:
         return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
 
-    header = struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)
-    row = b"\x00" + b"\x48\x69\x8a" * width
+    color_type = 0 if grayscale else 2
+    pixel = b"\x48" if grayscale else b"\x48\x69\x8a"
+    header = struct.pack(">IIBBBBB", width, height, 8, color_type, 0, 0, 0)
+    row = b"\x00" + pixel * width
     return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(row * height)) + chunk(b"IEND", b"")
 
 
@@ -26,7 +29,9 @@ class UploadBrowserTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        frontend = Path(__file__).resolve().parents[2] / "frontend"
+        root = Path(__file__).resolve().parents[2]
+        config = yaml.safe_load((root / "configs" / "config.yaml").read_text(encoding="utf-8"))
+        frontend = root / config["frontend"]["root_dir"]
         handler = partial(SimpleHTTPRequestHandler, directory=str(frontend))
         server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
         thread = Thread(target=server.serve_forever, daemon=True)
@@ -47,7 +52,7 @@ class UploadBrowserTests(unittest.TestCase):
 
     def upload_photo(self) -> None:
         self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
-            {"name": "photo.png", "mimeType": "image/png", "buffer": rgb_png(400, 200)}
+            {"name": "photo.png", "mimeType": "image/png", "buffer": png(400, 200)}
         )
 
     def test_flagged_region_stays_aligned_when_preview_resizes(self) -> None:
@@ -56,7 +61,7 @@ class UploadBrowserTests(unittest.TestCase):
 
         photo = self.page.get_by_role("img", name="Uploaded cervix photo")
         box = self.page.get_by_role("img", name="Flagged region 1")
-        expect(self.page.get_by_text("Probability unavailable", exact=True)).to_be_visible()
+        expect(box.get_by_text("Probability unavailable", exact=True)).to_be_visible()
 
         previous_width = float("inf")
         for width in (1100, 390):
@@ -87,8 +92,31 @@ class UploadBrowserTests(unittest.TestCase):
                     {"name": "corrupt.png", "mimeType": "image/png", "buffer": content}
                 )
                 self.page.get_by_role("button", name="Run demo").click()
-                expect(self.page.get_by_role("alert")).to_contain_text("Choose a valid JPEG or PNG")
+                expect(self.page.get_by_role("alert")).to_contain_text("Choose a valid color JPEG or PNG")
                 expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_have_count(0)
+
+    def test_valid_grayscale_png_is_rejected(self) -> None:
+        self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
+            {"name": "gray.png", "mimeType": "image/png", "buffer": png(400, 200, grayscale=True)}
+        )
+        self.page.get_by_role("button", name="Run demo").click()
+        expect(self.page.get_by_role("alert")).to_contain_text("valid color JPEG or PNG")
+        expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_have_count(0)
+
+    def test_decodes_a_color_jpeg(self) -> None:
+        encoded = self.page.evaluate("""() => {
+          const canvas = document.createElement("canvas");
+          const context = canvas.getContext("2d");
+          context.fillStyle = "#48698a";
+          context.fillRect(0, 0, canvas.width, canvas.height);
+          return Array.from(atob(canvas.toDataURL("image/jpeg").split(",")[1]), byte => byte.charCodeAt(0));
+        }""")
+        self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
+            {"name": "photo.jpg", "mimeType": "image/jpeg", "buffer": bytes(encoded)}
+        )
+        self.page.get_by_role("button", name="Run demo").click()
+        expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_be_visible()
+        expect(self.page.get_by_role("img", name="Flagged region 1")).to_be_visible()
 
     def test_empty_result_keeps_photo_and_clears_previous_box(self) -> None:
         self.upload_photo()

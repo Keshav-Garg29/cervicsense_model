@@ -73,14 +73,14 @@ button:disabled { opacity: .65; cursor: wait; }
 
 .region-box span {
   position: absolute;
-  inset: 0 auto auto 0;
-  padding: 0 .35rem;
+  inset: 100% auto auto -2px;
+  width: max-content;
+  padding: .1rem .35rem;
   color: #182523;
   background: #fbed73;
+  font-size: .8rem;
   font-weight: 750;
 }
-
-#regions { padding-inline-start: 1.25rem; }
 
 @media (max-width: 44rem) {
   .workspace { grid-template-columns: minmax(0, 1fr); }

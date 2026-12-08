@@ -1,44 +1,44 @@
 import { predict } from "./demo-predictor.js";
+import { colorPhotoType } from "./photo-format.js";
 
 const form = document.querySelector("#upload-form");
 const fileInput = document.querySelector("#photo");
 const responseInput = document.querySelector("#demo-result");
 const submit = form.querySelector("button");
 const preview = document.querySelector("#preview");
-const regions = document.querySelector("#regions");
 const status = document.querySelector("#status");
 const error = document.querySelector("#error");
 
-const imageTypes = [
-  { mime: "image/jpeg", signature: [0xff, 0xd8, 0xff] },
-  { mime: "image/png", signature: [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a] },
-];
 let photoUrl;
-let request = 0;
+let submissionId = 0;
+
+function setRunning(running) {
+  submit.disabled = running;
+  responseInput.disabled = running;
+}
 
 // Invalidate pending work and release the local preview when the selection changes.
 function clearResult() {
-  request += 1;
-  URL.revokeObjectURL(photoUrl ?? "");
+  submissionId += 1;
+  if (photoUrl) {
+    URL.revokeObjectURL(photoUrl);
+  }
   photoUrl = undefined;
   preview.replaceChildren();
   preview.hidden = true;
-  regions.replaceChildren();
-  regions.hidden = true;
   status.textContent = "";
   error.textContent = "";
-  submit.disabled = false;
+  setRunning(false);
 }
 
 // Check the file bytes, then let the browser decode the original photo.
 async function decodePhoto(file) {
-  const bytes = new Uint8Array(await file.slice(0, 8).arrayBuffer());
-  const type = imageTypes.find(({ signature }) => signature.every((byte, index) => bytes[index] === byte));
+  const type = await colorPhotoType(file);
   if (!type) {
     throw new Error("Unsupported photo format");
   }
 
-  const url = URL.createObjectURL(file.slice(0, file.size, type.mime));
+  const url = URL.createObjectURL(file.slice(0, file.size, type));
   const photo = new Image();
   photo.alt = "Uploaded cervix photo";
   photo.src = url;
@@ -59,23 +59,23 @@ function renderRegions(photo, boxes) {
     box.className = "region-box";
     box.setAttribute("role", "img");
     box.setAttribute("aria-label", name);
+    const probability = "Probability unavailable";
+    box.setAttribute("aria-description", probability);
     box.style.left = `${x / photo.naturalWidth * 100}%`;
     box.style.top = `${y / photo.naturalHeight * 100}%`;
     box.style.width = `${width / photo.naturalWidth * 100}%`;
     box.style.height = `${height / photo.naturalHeight * 100}%`;
-    const marker = document.createElement("span");
-    marker.textContent = String(index + 1);
-    box.append(marker);
+    const label = document.createElement("span");
+    label.textContent = probability;
+    box.append(label);
     preview.append(box);
-
-    const entry = document.createElement("li");
-    const probability = document.createElement("span");
-    probability.textContent = "Probability unavailable";
-    entry.append(`${name} · `, probability);
-    regions.append(entry);
   });
-  regions.hidden = boxes.length === 0;
-  status.textContent = boxes.length ? "" : "No region flagged";
+  if (boxes.length === 0) {
+    status.textContent = "No region flagged";
+  } else {
+    const regionLabel = boxes.length === 1 ? "region" : "regions";
+    status.textContent = `${boxes.length} ${regionLabel} flagged`;
+  }
 }
 
 fileInput.addEventListener("change", () => {
@@ -83,23 +83,11 @@ fileInput.addEventListener("change", () => {
   status.textContent = fileInput.files.length ? "Ready to run the demo." : "Choose a photo and run the demo.";
 });
 
-form.addEventListener("submit", async (event) => {
-  event.preventDefault();
-  clearResult();
-  const currentRequest = request;
-  const file = fileInput.files[0];
-  const response = responseInput.value;
-  if (!file) {
-    error.textContent = "Choose a JPEG or PNG photo to continue.";
-    fileInput.focus();
-    return;
-  }
-
-  submit.disabled = true;
-  status.textContent = "Preparing photo…";
+// Publish the photo and its prediction only while this submission is current.
+async function runDemo(file, response, activeSubmission) {
   try {
     const { photo, url } = await decodePhoto(file);
-    if (currentRequest !== request) {
+    if (activeSubmission !== submissionId) {
       URL.revokeObjectURL(url);
       return;
     }
@@ -108,19 +96,35 @@ form.addEventListener("submit", async (event) => {
     preview.hidden = false;
     status.textContent = "Running demo…";
     const boxes = await predict(photo, response);
-    if (currentRequest === request) {
+    if (activeSubmission === submissionId) {
       renderRegions(photo, boxes);
     }
   } catch {
-    if (currentRequest === request) {
+    if (activeSubmission === submissionId) {
       status.textContent = "";
+      // If the preview exists, the photo decoded and the prediction failed.
       error.textContent = photoUrl
         ? "The demo could not produce a result. Choose another demo response and try again."
-        : "Could not open this photo. Choose a valid JPEG or PNG and try again.";
+        : "Could not open this photo. Choose a valid color JPEG or PNG and try again.";
     }
   } finally {
-    if (currentRequest === request) {
-      submit.disabled = false;
+    if (activeSubmission === submissionId) {
+      setRunning(false);
     }
   }
+}
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  clearResult();
+  const file = fileInput.files[0];
+  if (!file) {
+    error.textContent = "Choose a JPEG or PNG photo to continue.";
+    fileInput.focus();
+    return;
+  }
+
+  setRunning(true);
+  status.textContent = "Preparing photo…";
+  void runDemo(file, responseInput.value, submissionId);
 });

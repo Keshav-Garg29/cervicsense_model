@@ -124,5 +124,11 @@
     "seen": 1796755070.456681,
     "ast_hash": "a0852fdeeff1eda37a719f5f6069a8ae",
     "semantic_hash": ""
+  },
+  "tests/frontend/__init__.py": {
+    "mtime": 1796755077.4981668,
+    "seen": 1796755100.880137,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
   }
 }
