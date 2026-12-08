@@ -1,0 +1,8 @@
+dataset:
+  files_url: https://zenodo.org/records/18208664/files
+  clinical_csv: anonymizedClinicalData.csv
+  patient_count: 77
+  raw_dir: data/raw
+  tmp_dir: data/tmp
+  manifest_dir: results/data
+  development_folds: 5
