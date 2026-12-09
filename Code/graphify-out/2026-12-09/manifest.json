@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "configs/config.yaml": {
-    "mtime": 1796753424.4382582,
-    "seen": 1796753572.4583266,
-    "ast_hash": "18888f7d2ba8b1bb32d0097d701ef37c",
+    "mtime": 1796755334.6583397,
+    "seen": 1796755405.318207,
+    "ast_hash": "360eb514b178d00c4f53d9b902151499",
     "semantic_hash": ""
   },
   "src/data/download.py": {
@@ -102,33 +102,39 @@
     "semantic_hash": ""
   },
   "frontend/styles.css": {
-    "mtime": 1796754929.2476265,
-    "seen": 1796755070.456681,
-    "ast_hash": "ae2a470211b3873540ff626110640c60",
+    "mtime": 1796755342.6099315,
+    "seen": 1796755405.318207,
+    "ast_hash": "5ec08ffda04537ba1e54c9c289fd5c6a",
     "semantic_hash": ""
   },
   "frontend/upload.js": {
-    "mtime": 1796754932.8770504,
-    "seen": 1796755070.456681,
-    "ast_hash": "0c636b476e0e824eed8c8eab5e2d69fb",
+    "mtime": 1796755339.3736577,
+    "seen": 1796755405.318207,
+    "ast_hash": "0cb7954754de9c7e215a4837bc1e5420",
     "semantic_hash": ""
   },
   "tests/frontend/test_upload.py": {
-    "mtime": 1796755017.5168643,
-    "seen": 1796755070.456681,
-    "ast_hash": "db6a1f182d390f5cd52d2d820c919dab",
+    "mtime": 1796755372.3010237,
+    "seen": 1796755405.318207,
+    "ast_hash": "633c9b11e53a2d3446a200f6e4df541e",
     "semantic_hash": ""
   },
   "frontend/index.html": {
-    "mtime": 1796754927.4139233,
-    "seen": 1796755070.456681,
-    "ast_hash": "a0852fdeeff1eda37a719f5f6069a8ae",
+    "mtime": 1796755340.9806037,
+    "seen": 1796755405.318207,
+    "ast_hash": "3a6664227f98c44bf7bb5de72987e7fd",
     "semantic_hash": ""
   },
   "tests/frontend/__init__.py": {
     "mtime": 1796755077.4981668,
     "seen": 1796755100.880137,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "frontend/photo-format.js": {
+    "mtime": 1796755337.818714,
+    "seen": 1796755405.318207,
+    "ast_hash": "074e1135c70e1fcc98885dc24e369d0c",
     "semantic_hash": ""
   }
 }

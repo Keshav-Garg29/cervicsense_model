@@ -2,15 +2,17 @@
   "0": "Cervisense feasibility plan",
   "1": "download.py",
   "2": "Implementation steps by ticket",
-  "6": "splits.py",
+  "6": "patient_reference.py",
   "7": "dataset",
   "8": "test_download.py",
   "9": "GitHub Issues",
   "10": "test_upload.py",
   "11": "Cervisense",
-  "12": "0001-flag-cin3-and-invasive-carcinoma-in-v1.md",
+  "12": "Use invasive carcinoma as the v1 target",
   "13": "domain.md",
   "14": "__init__.py",
   "15": "upload.js",
-  "16": "frontend/__init__.py"
+  "16": "frontend/__init__.py",
+  "17": "invasive_pixel_masks",
+  "18": "eval/__init__.py"
 }

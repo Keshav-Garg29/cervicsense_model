@@ -1,5 +1,6 @@
 graphifyy
 mypy
+numpy
 playwright
 PyYAML
 remotezip==0.12.6

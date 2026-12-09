@@ -1,5 +1,7 @@
 # Flag CIN3 and invasive carcinoma in v1
 
+Superseded by [ADR 0002](0002-use-invasive-carcinoma-as-the-v1-target.md), which records the revised target and carries forward the benchmark and display decisions.
+
 Cervisense v1 uses one positive class for CIN3 and invasive cervical carcinoma. Both findings are in scope for localization, so one flag can represent either finding. CIN1 and CIN2 are outside the v1 detection target.
 
 HyCervix labels `202` and `300` are positive. Annotated CIN1 (`200`), CIN2 (`201`), and eligible normal tissue (`103` and `104`) are negative for this target. Retain the original lesion grades for v2. Exclude unlabelled and outlier pixels from training.

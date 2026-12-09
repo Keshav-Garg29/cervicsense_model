@@ -5,7 +5,15 @@ Cervisense is a feasibility project for flagging regions in cervical images that
 ## Language
 
 **Target lesion**  
-A region containing CIN3 or invasive cervical carcinoma, the two findings Cervisense v1 is designed to flag.
+A region containing invasive cervical carcinoma.
+
+**Eligible pixel**
+
+An annotated, non-outlier pixel in a **target lesion** or in reference-normal tissue that can contribute to training or evaluation.
+
+**Patient reference label**
+
+The verified invasive or healthy classification used in the primary patient benchmark.
 
 **Flagged region**  
 A region highlighted by the model as potentially containing a **target lesion**.
