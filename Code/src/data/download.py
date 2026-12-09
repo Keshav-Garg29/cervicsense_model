@@ -15,6 +15,7 @@ from remotezip import RemoteZip, RemoteZipError
 from urllib3.exceptions import HTTPError as RangeReadError
 
 from src.data.splits import DEVELOPMENT, FINAL_TEST, Patient, development_folds, read_patients, write_csv
+from src.utils import DEFAULT_CONFIG_PATH
 
 
 PATIENT_FILE_SUFFIXES = {
@@ -82,11 +83,13 @@ def download_file(session: requests.Session, url: str, destination: Path) -> Non
         staged_file.replace(destination)
 
 
+def patient_file(raw_dir: Path, patient_id: str, kind: str) -> Path:
+    """Return the canonical path for a retained HyCervix patient file."""
+    return raw_dir / patient_id / f"{patient_id}{PATIENT_FILE_SUFFIXES[kind]}"
+
+
 def patient_files(raw_dir: Path, patient_id: str) -> tuple[Path, ...]:
-    return tuple(
-        raw_dir / patient_id / f"{patient_id}{suffix}"
-        for suffix in PATIENT_FILE_SUFFIXES.values()
-    )
+    return tuple(patient_file(raw_dir, patient_id, kind) for kind in PATIENT_FILE_SUFFIXES)
 
 
 def extract_patient_files(archive: ZipFile, destinations: tuple[Path, ...], staging: Path) -> None:
@@ -201,7 +204,7 @@ def prepare_dataset(config: DatasetConfig, probe: bool) -> None:
 def main(argv: list[str] | None = None) -> int:
     """Run the dataset preparation command and report failures on stderr."""
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=Path("configs/config.yaml"))
+    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG_PATH)
     parser.add_argument("--probe", action="store_true", help="Check whether Patient 1 can be imported or is already present.")
     args = parser.parse_args(argv)
 

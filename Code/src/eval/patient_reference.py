@@ -9,8 +9,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
 
-from src.data.download import load_config
-from src.data.splits import DEVELOPMENT, OFFICIAL_SPLITS
+from src.data.download import load_config, patient_file
+from src.data.splits import DEVELOPMENT, OFFICIAL_SPLITS, read_patients
+from src.utils import DEFAULT_CONFIG_PATH
 
 
 INVASIVE = "Invasive Carcinoma"
@@ -69,7 +70,7 @@ def _resolve_reference(patient_id: str, path: Path, row: dict[str, str]) -> Pati
 
 
 def read_patient_references(
-    clinical_csv: Path, manifest: Path, workspace: Path, *, split: str
+    clinical_csv: Path, manifest: Path, workspace: Path, *, raw_dir: Path, patient_count: int, split: str
 ) -> list[PatientReference]:
     """Join one verified manifest cohort to the release CSV without opening other diagnoses."""
     if split not in OFFICIAL_SPLITS.values():
@@ -82,6 +83,16 @@ def read_patient_references(
     member_ids = {row["patient_id"] for row in members}
     if not member_ids or len(member_ids) != len(members):
         raise ValueError(f"The manifest must contain unique patient IDs for {split}.")
+    official_ids = {
+        patient.patient_id for patient in read_patients(clinical_csv, patient_count) if patient.split == split
+    }
+    if member_ids != official_ids:
+        missing = sorted(official_ids - member_ids)
+        unexpected = sorted(member_ids - official_ids)
+        raise ValueError(
+            f"Incorrect {split} manifest membership (missing: {', '.join(missing)}, "
+            f"unexpected: {', '.join(unexpected)})."
+        )
 
     # Join by AnonID and check the official group before reading a patient's diagnosis.
     clinical = {}
@@ -98,6 +109,7 @@ def read_patient_references(
 
     references = []
     workspace = workspace.resolve()
+    raw_dir = raw_dir.resolve()
     for member in members:
         patient_id = member["patient_id"]
         row = clinical.get(patient_id)
@@ -105,8 +117,9 @@ def read_patient_references(
         if row is None or group != member["official_group"] or OFFICIAL_SPLITS.get(group) != split:
             raise ValueError(f"{patient_id}: manifest and clinical CSV group do not agree.")
         path = (workspace / member["diagnosis_path"]).resolve()
-        if not path.is_relative_to(workspace):
-            raise ValueError(f"{patient_id}: diagnosis path is outside the workspace.")
+        expected_path = patient_file(raw_dir, patient_id, "diagnosis_path")
+        if path != expected_path or not path.is_relative_to(workspace):
+            raise ValueError(f"{patient_id}: diagnosis path does not match the canonical patient file.")
         references.append(_resolve_reference(patient_id, path, row))
     return references
 
@@ -125,10 +138,11 @@ def summarize_patient_references(references: Sequence[PatientReference]) -> dict
 def main() -> None:
     """Print the development cohort audit for the verified dataset configuration."""
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=Path("configs/config.yaml"))
+    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG_PATH)
     config = load_config(parser.parse_args().config)
     references = read_patient_references(
-        config.raw_dir / config.clinical_csv, config.patient_manifest, config.root, split=DEVELOPMENT,
+        config.raw_dir / config.clinical_csv, config.patient_manifest, config.root,
+        raw_dir=config.raw_dir, patient_count=config.patient_count, split=DEVELOPMENT,
     )
     print(json.dumps(summarize_patient_references(references), indent=2, sort_keys=True))
 

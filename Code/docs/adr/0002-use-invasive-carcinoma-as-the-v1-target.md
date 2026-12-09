@@ -6,11 +6,11 @@
 
 Use `300` as the sole positive label and `103` and `104` as the eligible normal labels. Any nonzero `mask_outliers` value overrides the annotation. Exclude unlabelled pixels (`0`), HPV-infected normal labels (`100`–`102`), label `105`, CIN1 (`200`), CIN2 (`201`), CIN3 (`202`), and unknown labels from the eligible mask.
 
-CIN2 and CIN3 contribute neither to training loss nor to the primary pixel evaluation denominator. They supply no invasive reference lesions for localization. Preserve their original grades for development summaries and any exploratory grade-specific reporting. The benchmark protocol will fix how to count predicted boxes over excluded tissue before final testing.
+CIN2 and CIN3 contribute neither to training loss nor to the primary pixel evaluation denominator. They supply no invasive reference lesions for localization. A predicted box with zero eligible pixels is unevaluable and excluded from the primary box-precision denominator. Boxes containing eligible pixels follow the prespecified lesion-matching rule. Preserve the original grades for development summaries and any exploratory grade-specific reporting.
 
 ## Patient reference labels
 
-Join the verified cohort manifest and clinical CSV by `AnonID` and confirm the official `Group`. Read diagnosis files only for the requested cohort. Compare `Patient_X_Diagnostic.txt` with `DefinitiveDiagnostic` after normalizing case and whitespace. The text values in the release are `Healthy`, `HPV Infection`, `CIN 1`, `CIN 2`, `CIN 3`, and `Invasive Carcinoma`. Keep the candidate diagnosis available even when the patient is excluded.
+Join the verified cohort manifest and clinical CSV by `AnonID`, confirm complete membership against the official `Group`, and verify each diagnosis path against the patient's expected raw file. Read diagnosis files only for the requested cohort. Compare `Patient_X_Diagnostic.txt` with `DefinitiveDiagnostic` after normalizing case and whitespace. The text values in the release are `Healthy`, `HPV Infection`, `CIN 1`, `CIN 2`, `CIN 3`, and `Invasive Carcinoma`. Keep the candidate diagnosis available even when the patient is excluded.
 
 | Agreed diagnosis | Corroboration | Primary benchmark label |
 | --- | --- | --- |
