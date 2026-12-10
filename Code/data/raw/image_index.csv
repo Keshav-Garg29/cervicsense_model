@@ -1,0 +1,498 @@
+dataset,case_group_id,image_id,path_relative_to_raw,image_type,split
+HyCervix,HyCervix/Patient_1,HyCervix/Patient_1/RGB,HyCervix/Patient_1/Patient_1_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_2,HyCervix/Patient_2/RGB,HyCervix/Patient_2/Patient_2_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_3,HyCervix/Patient_3/RGB,HyCervix/Patient_3/Patient_3_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_4,HyCervix/Patient_4/RGB,HyCervix/Patient_4/Patient_4_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_5,HyCervix/Patient_5/RGB,HyCervix/Patient_5/Patient_5_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_6,HyCervix/Patient_6/RGB,HyCervix/Patient_6/Patient_6_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_7,HyCervix/Patient_7/RGB,HyCervix/Patient_7/Patient_7_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_8,HyCervix/Patient_8/RGB,HyCervix/Patient_8/Patient_8_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_9,HyCervix/Patient_9/RGB,HyCervix/Patient_9/Patient_9_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_10,HyCervix/Patient_10/RGB,HyCervix/Patient_10/Patient_10_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_11,HyCervix/Patient_11/RGB,HyCervix/Patient_11/Patient_11_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_12,HyCervix/Patient_12/RGB,HyCervix/Patient_12/Patient_12_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_13,HyCervix/Patient_13/RGB,HyCervix/Patient_13/Patient_13_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_14,HyCervix/Patient_14/RGB,HyCervix/Patient_14/Patient_14_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_15,HyCervix/Patient_15/RGB,HyCervix/Patient_15/Patient_15_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_16,HyCervix/Patient_16/RGB,HyCervix/Patient_16/Patient_16_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_17,HyCervix/Patient_17/RGB,HyCervix/Patient_17/Patient_17_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_18,HyCervix/Patient_18/RGB,HyCervix/Patient_18/Patient_18_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_19,HyCervix/Patient_19/RGB,HyCervix/Patient_19/Patient_19_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_20,HyCervix/Patient_20/RGB,HyCervix/Patient_20/Patient_20_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_21,HyCervix/Patient_21/RGB,HyCervix/Patient_21/Patient_21_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_22,HyCervix/Patient_22/RGB,HyCervix/Patient_22/Patient_22_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_23,HyCervix/Patient_23/RGB,HyCervix/Patient_23/Patient_23_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_24,HyCervix/Patient_24/RGB,HyCervix/Patient_24/Patient_24_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_25,HyCervix/Patient_25/RGB,HyCervix/Patient_25/Patient_25_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_26,HyCervix/Patient_26/RGB,HyCervix/Patient_26/Patient_26_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_27,HyCervix/Patient_27/RGB,HyCervix/Patient_27/Patient_27_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_28,HyCervix/Patient_28/RGB,HyCervix/Patient_28/Patient_28_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_29,HyCervix/Patient_29/RGB,HyCervix/Patient_29/Patient_29_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_30,HyCervix/Patient_30/RGB,HyCervix/Patient_30/Patient_30_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_31,HyCervix/Patient_31/RGB,HyCervix/Patient_31/Patient_31_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_32,HyCervix/Patient_32/RGB,HyCervix/Patient_32/Patient_32_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_33,HyCervix/Patient_33/RGB,HyCervix/Patient_33/Patient_33_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_34,HyCervix/Patient_34/RGB,HyCervix/Patient_34/Patient_34_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_35,HyCervix/Patient_35/RGB,HyCervix/Patient_35/Patient_35_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_36,HyCervix/Patient_36/RGB,HyCervix/Patient_36/Patient_36_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_37,HyCervix/Patient_37/RGB,HyCervix/Patient_37/Patient_37_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_38,HyCervix/Patient_38/RGB,HyCervix/Patient_38/Patient_38_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_39,HyCervix/Patient_39/RGB,HyCervix/Patient_39/Patient_39_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_40,HyCervix/Patient_40/RGB,HyCervix/Patient_40/Patient_40_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_41,HyCervix/Patient_41/RGB,HyCervix/Patient_41/Patient_41_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_42,HyCervix/Patient_42/RGB,HyCervix/Patient_42/Patient_42_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_43,HyCervix/Patient_43/RGB,HyCervix/Patient_43/Patient_43_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_44,HyCervix/Patient_44/RGB,HyCervix/Patient_44/Patient_44_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_45,HyCervix/Patient_45/RGB,HyCervix/Patient_45/Patient_45_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_46,HyCervix/Patient_46/RGB,HyCervix/Patient_46/Patient_46_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_47,HyCervix/Patient_47/RGB,HyCervix/Patient_47/Patient_47_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_48,HyCervix/Patient_48/RGB,HyCervix/Patient_48/Patient_48_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_49,HyCervix/Patient_49/RGB,HyCervix/Patient_49/Patient_49_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_50,HyCervix/Patient_50/RGB,HyCervix/Patient_50/Patient_50_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_51,HyCervix/Patient_51/RGB,HyCervix/Patient_51/Patient_51_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_52,HyCervix/Patient_52/RGB,HyCervix/Patient_52/Patient_52_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_53,HyCervix/Patient_53/RGB,HyCervix/Patient_53/Patient_53_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_54,HyCervix/Patient_54/RGB,HyCervix/Patient_54/Patient_54_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_55,HyCervix/Patient_55/RGB,HyCervix/Patient_55/Patient_55_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_56,HyCervix/Patient_56/RGB,HyCervix/Patient_56/Patient_56_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_57,HyCervix/Patient_57/RGB,HyCervix/Patient_57/Patient_57_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_58,HyCervix/Patient_58/RGB,HyCervix/Patient_58/Patient_58_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_59,HyCervix/Patient_59/RGB,HyCervix/Patient_59/Patient_59_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_60,HyCervix/Patient_60/RGB,HyCervix/Patient_60/Patient_60_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_61,HyCervix/Patient_61/RGB,HyCervix/Patient_61/Patient_61_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_62,HyCervix/Patient_62/RGB,HyCervix/Patient_62/Patient_62_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_63,HyCervix/Patient_63/RGB,HyCervix/Patient_63/Patient_63_RGB.png,Synthetic RGB,development
+HyCervix,HyCervix/Patient_64,HyCervix/Patient_64/RGB,HyCervix/Patient_64/Patient_64_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_65,HyCervix/Patient_65/RGB,HyCervix/Patient_65/Patient_65_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_66,HyCervix/Patient_66/RGB,HyCervix/Patient_66/Patient_66_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_67,HyCervix/Patient_67/RGB,HyCervix/Patient_67/Patient_67_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_68,HyCervix/Patient_68/RGB,HyCervix/Patient_68/Patient_68_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_69,HyCervix/Patient_69/RGB,HyCervix/Patient_69/Patient_69_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_70,HyCervix/Patient_70/RGB,HyCervix/Patient_70/Patient_70_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_71,HyCervix/Patient_71/RGB,HyCervix/Patient_71/Patient_71_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_72,HyCervix/Patient_72/RGB,HyCervix/Patient_72/Patient_72_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_73,HyCervix/Patient_73/RGB,HyCervix/Patient_73/Patient_73_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_74,HyCervix/Patient_74/RGB,HyCervix/Patient_74/Patient_74_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_75,HyCervix/Patient_75/RGB,HyCervix/Patient_75/Patient_75_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_76,HyCervix/Patient_76/RGB,HyCervix/Patient_76/Patient_76_RGB.png,Synthetic RGB,final_test
+HyCervix,HyCervix/Patient_77,HyCervix/Patient_77/RGB,HyCervix/Patient_77/Patient_77_RGB.png,Synthetic RGB,final_test
+IARC_VIA,IARC_VIA/case_001,IARC_VIA/case_001/AFC0,IARC_VIA/cases/case_001/AFC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_001,IARC_VIA/case_001/AFC1,IARC_VIA/cases/case_001/AFC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_002,IARC_VIA/case_002/AJL0,IARC_VIA/cases/case_002/AJL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_002,IARC_VIA/case_002/AJL1,IARC_VIA/cases/case_002/AJL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_003,IARC_VIA/case_003/AGY0,IARC_VIA/cases/case_003/AGY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_003,IARC_VIA/case_003/AGY1,IARC_VIA/cases/case_003/AGY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_004,IARC_VIA/case_004/AJE0,IARC_VIA/cases/case_004/AJE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_004,IARC_VIA/case_004/AJE1,IARC_VIA/cases/case_004/AJE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_005,IARC_VIA/case_005/AHS0,IARC_VIA/cases/case_005/AHS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_005,IARC_VIA/case_005/AHS1,IARC_VIA/cases/case_005/AHS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_006,IARC_VIA/case_006/AMY0,IARC_VIA/cases/case_006/AMY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_006,IARC_VIA/case_006/AMY1,IARC_VIA/cases/case_006/AMY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_007,IARC_VIA/case_007/AFE0,IARC_VIA/cases/case_007/AFE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_007,IARC_VIA/case_007/AFE1,IARC_VIA/cases/case_007/AFE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_008,IARC_VIA/case_008/AMF0,IARC_VIA/cases/case_008/AMF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_008,IARC_VIA/case_008/AMF1,IARC_VIA/cases/case_008/AMF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_009,IARC_VIA/case_009/AIF0,IARC_VIA/cases/case_009/AIF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_009,IARC_VIA/case_009/AIF1,IARC_VIA/cases/case_009/AIF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_010,IARC_VIA/case_010/AJG0,IARC_VIA/cases/case_010/AJG0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_010,IARC_VIA/case_010/AJG1,IARC_VIA/cases/case_010/AJG1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_011,IARC_VIA/case_011/AGW0,IARC_VIA/cases/case_011/AGW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_011,IARC_VIA/case_011/AGW1,IARC_VIA/cases/case_011/AGW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_012,IARC_VIA/case_012/AMK0,IARC_VIA/cases/case_012/AMK0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_012,IARC_VIA/case_012/AMK1,IARC_VIA/cases/case_012/AMK1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_013,IARC_VIA/case_013/AFH0,IARC_VIA/cases/case_013/AFH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_013,IARC_VIA/case_013/AFH1,IARC_VIA/cases/case_013/AFH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_014,IARC_VIA/case_014/ANC0,IARC_VIA/cases/case_014/ANC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_014,IARC_VIA/case_014/ANC1,IARC_VIA/cases/case_014/ANC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_015,IARC_VIA/case_015/AIH0,IARC_VIA/cases/case_015/AIH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_015,IARC_VIA/case_015/AIH1,IARC_VIA/cases/case_015/AIH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_016,IARC_VIA/case_016/AHT0,IARC_VIA/cases/case_016/AHT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_016,IARC_VIA/case_016/AHT1,IARC_VIA/cases/case_016/AHT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_016,IARC_VIA/case_016/AHT2,IARC_VIA/cases/case_016/AHT2.jpg,After application of acetic acid (magnified view),unassigned
+IARC_VIA,IARC_VIA/case_017,IARC_VIA/case_017/AGV0,IARC_VIA/cases/case_017/AGV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_017,IARC_VIA/case_017/AGV1,IARC_VIA/cases/case_017/AGV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_018,IARC_VIA/case_018/AMT0,IARC_VIA/cases/case_018/AMT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_018,IARC_VIA/case_018/AMT1,IARC_VIA/cases/case_018/AMT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_019,IARC_VIA/case_019/AIL0,IARC_VIA/cases/case_019/AIL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_019,IARC_VIA/case_019/AIL1,IARC_VIA/cases/case_019/AIL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_020,IARC_VIA/case_020/AFI0,IARC_VIA/cases/case_020/AFI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_020,IARC_VIA/case_020/AFI1,IARC_VIA/cases/case_020/AFI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_021,IARC_VIA/case_021/AKB0,IARC_VIA/cases/case_021/AKB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_021,IARC_VIA/case_021/AKB1,IARC_VIA/cases/case_021/AKB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_021,IARC_VIA/case_021/AKB2,IARC_VIA/cases/case_021/AKB2.jpg,After application of acetic acid (magnified view),unassigned
+IARC_VIA,IARC_VIA/case_022,IARC_VIA/case_022/AHR0,IARC_VIA/cases/case_022/AHR0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_022,IARC_VIA/case_022/AHR1,IARC_VIA/cases/case_022/AHR1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_023,IARC_VIA/case_023/ANP0,IARC_VIA/cases/case_023/ANP0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_023,IARC_VIA/case_023/ANP1,IARC_VIA/cases/case_023/ANP1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_024,IARC_VIA/case_024/AGM0,IARC_VIA/cases/case_024/AGM0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_024,IARC_VIA/case_024/AGM1,IARC_VIA/cases/case_024/AGM1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_025,IARC_VIA/case_025/AJW0,IARC_VIA/cases/case_025/AJW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_025,IARC_VIA/case_025/AJW1,IARC_VIA/cases/case_025/AJW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_026,IARC_VIA/case_026/AID0,IARC_VIA/cases/case_026/AID0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_026,IARC_VIA/case_026/AID1,IARC_VIA/cases/case_026/AID1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_027,IARC_VIA/case_027/ANV0,IARC_VIA/cases/case_027/ANV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_027,IARC_VIA/case_027/ANV1,IARC_VIA/cases/case_027/ANV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_028,IARC_VIA/case_028/AFJ0,IARC_VIA/cases/case_028/AFJ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_028,IARC_VIA/case_028/AFJ1,IARC_VIA/cases/case_028/AFJ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_029,IARC_VIA/case_029/ANS0,IARC_VIA/cases/case_029/ANS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_029,IARC_VIA/case_029/ANS1,IARC_VIA/cases/case_029/ANS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_030,IARC_VIA/case_030/AJZ0,IARC_VIA/cases/case_030/AJZ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_030,IARC_VIA/case_030/AJZ1,IARC_VIA/cases/case_030/AJZ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_031,IARC_VIA/case_031/AIO0,IARC_VIA/cases/case_031/AIO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_031,IARC_VIA/case_031/AIO1,IARC_VIA/cases/case_031/AIO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_032,IARC_VIA/case_032/AHD0,IARC_VIA/cases/case_032/AHD0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_032,IARC_VIA/case_032/AHD1,IARC_VIA/cases/case_032/AHD1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_033,IARC_VIA/case_033/AKJ0,IARC_VIA/cases/case_033/AKJ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_033,IARC_VIA/case_033/AKJ1,IARC_VIA/cases/case_033/AKJ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_034,IARC_VIA/case_034/AIB0,IARC_VIA/cases/case_034/AIB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_034,IARC_VIA/case_034/AIB1,IARC_VIA/cases/case_034/AIB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_035,IARC_VIA/case_035/AGX0,IARC_VIA/cases/case_035/AGX0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_035,IARC_VIA/case_035/AGX1,IARC_VIA/cases/case_035/AGX1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_036,IARC_VIA/case_036/AKZ0,IARC_VIA/cases/case_036/AKZ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_036,IARC_VIA/case_036/AKZ1,IARC_VIA/cases/case_036/AKZ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_037,IARC_VIA/case_037/AJN0,IARC_VIA/cases/case_037/AJN0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_037,IARC_VIA/case_037/AJN1,IARC_VIA/cases/case_037/AJN1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_038,IARC_VIA/case_038/AHQ0,IARC_VIA/cases/case_038/AHQ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_038,IARC_VIA/case_038/AHQ1,IARC_VIA/cases/case_038/AHQ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_039,IARC_VIA/case_039/AJC0,IARC_VIA/cases/case_039/AJC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_039,IARC_VIA/case_039/AJC1,IARC_VIA/cases/case_039/AJC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_040,IARC_VIA/case_040/AHA0,IARC_VIA/cases/case_040/AHA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_040,IARC_VIA/case_040/AHA1,IARC_VIA/cases/case_040/AHA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_041,IARC_VIA/case_041/ALI0,IARC_VIA/cases/case_041/ALI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_041,IARC_VIA/case_041/ALI1,IARC_VIA/cases/case_041/ALI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_042,IARC_VIA/case_042/AOV0,IARC_VIA/cases/case_042/AOV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_042,IARC_VIA/case_042/AOV1,IARC_VIA/cases/case_042/AOV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_043,IARC_VIA/case_043/AGB0,IARC_VIA/cases/case_043/AGB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_043,IARC_VIA/case_043/AGB1,IARC_VIA/cases/case_043/AGB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_044,IARC_VIA/case_044/AOS0,IARC_VIA/cases/case_044/AOS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_044,IARC_VIA/case_044/AOS1,IARC_VIA/cases/case_044/AOS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_045,IARC_VIA/case_045/APF0,IARC_VIA/cases/case_045/APF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_045,IARC_VIA/case_045/APF1,IARC_VIA/cases/case_045/APF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_046,IARC_VIA/case_046/AGO0,IARC_VIA/cases/case_046/AGO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_046,IARC_VIA/case_046/AGO1,IARC_VIA/cases/case_046/AGO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_047,IARC_VIA/case_047/ALF0,IARC_VIA/cases/case_047/ALF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_047,IARC_VIA/case_047/ALF1,IARC_VIA/cases/case_047/ALF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_048,IARC_VIA/case_048/AOP0,IARC_VIA/cases/case_048/AOP0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_048,IARC_VIA/case_048/AOP1,IARC_VIA/cases/case_048/AOP1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_049,IARC_VIA/case_049/AFK0,IARC_VIA/cases/case_049/AFK0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_049,IARC_VIA/case_049/AFK1,IARC_VIA/cases/case_049/AFK1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_050,IARC_VIA/case_050/API0,IARC_VIA/cases/case_050/API0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_050,IARC_VIA/case_050/API1,IARC_VIA/cases/case_050/API1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_051,IARC_VIA/case_051/AGA0,IARC_VIA/cases/case_051/AGA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_051,IARC_VIA/case_051/AGA1,IARC_VIA/cases/case_051/AGA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_052,IARC_VIA/case_052/AMC0,IARC_VIA/cases/case_052/AMC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_052,IARC_VIA/case_052/AMC1,IARC_VIA/cases/case_052/AMC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_053,IARC_VIA/case_053/APB0,IARC_VIA/cases/case_053/APB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_053,IARC_VIA/case_053/APB1,IARC_VIA/cases/case_053/APB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_054,IARC_VIA/case_054/ALC0,IARC_VIA/cases/case_054/ALC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_054,IARC_VIA/case_054/ALC1,IARC_VIA/cases/case_054/ALC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_055,IARC_VIA/case_055/AFL0,IARC_VIA/cases/case_055/AFL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_055,IARC_VIA/case_055/AFL1,IARC_VIA/cases/case_055/AFL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_056,IARC_VIA/case_056/APT0,IARC_VIA/cases/case_056/APT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_056,IARC_VIA/case_056/APT1,IARC_VIA/cases/case_056/APT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_057,IARC_VIA/case_057/APV0,IARC_VIA/cases/case_057/APV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_057,IARC_VIA/case_057/APV1,IARC_VIA/cases/case_057/APV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_058,IARC_VIA/case_058/ALU0,IARC_VIA/cases/case_058/ALU0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_058,IARC_VIA/case_058/ALU1,IARC_VIA/cases/case_058/ALU1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_059,IARC_VIA/case_059/AEG0,IARC_VIA/cases/case_059/AEG0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_059,IARC_VIA/case_059/AEG1,IARC_VIA/cases/case_059/AEG1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_060,IARC_VIA/case_060/ADL0,IARC_VIA/cases/case_060/ADL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_060,IARC_VIA/case_060/ADL1,IARC_VIA/cases/case_060/ADL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_061,IARC_VIA/case_061/AEW0,IARC_VIA/cases/case_061/AEW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_061,IARC_VIA/case_061/AEW1,IARC_VIA/cases/case_061/AEW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_062,IARC_VIA/case_062/AAW0,IARC_VIA/cases/case_062/AAW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_062,IARC_VIA/case_062/AAW1,IARC_VIA/cases/case_062/AAW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_063,IARC_VIA/case_063/ACR0,IARC_VIA/cases/case_063/ACR0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_063,IARC_VIA/case_063/ACR1,IARC_VIA/cases/case_063/ACR1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_064,IARC_VIA/case_064/ACJ0,IARC_VIA/cases/case_064/ACJ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_064,IARC_VIA/case_064/ACJ1,IARC_VIA/cases/case_064/ACJ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_065,IARC_VIA/case_065/AAT0,IARC_VIA/cases/case_065/AAT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_065,IARC_VIA/case_065/AAT1,IARC_VIA/cases/case_065/AAT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_066,IARC_VIA/case_066/ADI0,IARC_VIA/cases/case_066/ADI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_066,IARC_VIA/case_066/ADI1,IARC_VIA/cases/case_066/ADI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_067,IARC_VIA/case_067/AAK0,IARC_VIA/cases/case_067/AAK0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_067,IARC_VIA/case_067/AAK1,IARC_VIA/cases/case_067/AAK1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_068,IARC_VIA/case_068/AEI0,IARC_VIA/cases/case_068/AEI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_068,IARC_VIA/case_068/AEI1,IARC_VIA/cases/case_068/AEI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_069,IARC_VIA/case_069/ACB0,IARC_VIA/cases/case_069/ACB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_069,IARC_VIA/case_069/ACB1,IARC_VIA/cases/case_069/ACB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_070,IARC_VIA/case_070/ACV0,IARC_VIA/cases/case_070/ACV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_070,IARC_VIA/case_070/ACV1,IARC_VIA/cases/case_070/ACV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_071,IARC_VIA/case_071/ACN0,IARC_VIA/cases/case_071/ACN0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_071,IARC_VIA/case_071/ACN1,IARC_VIA/cases/case_071/ACN1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_072,IARC_VIA/case_072/ABT0,IARC_VIA/cases/case_072/ABT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_072,IARC_VIA/case_072/ABT1,IARC_VIA/cases/case_072/ABT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_073,IARC_VIA/case_073/ACG0,IARC_VIA/cases/case_073/ACG0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_073,IARC_VIA/case_073/ACG1,IARC_VIA/cases/case_073/ACG1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_074,IARC_VIA/case_074/AAG0,IARC_VIA/cases/case_074/AAG0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_074,IARC_VIA/case_074/AAG1,IARC_VIA/cases/case_074/AAG1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_075,IARC_VIA/case_075/ADU0,IARC_VIA/cases/case_075/ADU0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_075,IARC_VIA/case_075/ADU1,IARC_VIA/cases/case_075/ADU1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_076,IARC_VIA/case_076/AEV0,IARC_VIA/cases/case_076/AEV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_076,IARC_VIA/case_076/AEV1,IARC_VIA/cases/case_076/AEV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_077,IARC_VIA/case_077/ACH0,IARC_VIA/cases/case_077/ACH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_077,IARC_VIA/case_077/ACH1,IARC_VIA/cases/case_077/ACH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_078,IARC_VIA/case_078/AEA0,IARC_VIA/cases/case_078/AEA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_078,IARC_VIA/case_078/AEA1,IARC_VIA/cases/case_078/AEA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_079,IARC_VIA/case_079/ADP0,IARC_VIA/cases/case_079/ADP0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_079,IARC_VIA/case_079/ADP1,IARC_VIA/cases/case_079/ADP1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_080,IARC_VIA/case_080/ACI0,IARC_VIA/cases/case_080/ACI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_080,IARC_VIA/case_080/ACI1,IARC_VIA/cases/case_080/ACI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_081,IARC_VIA/case_081/ACK0,IARC_VIA/cases/case_081/ACK0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_081,IARC_VIA/case_081/ACK1,IARC_VIA/cases/case_081/ACK1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_082,IARC_VIA/case_082/ACD0,IARC_VIA/cases/case_082/ACD0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_082,IARC_VIA/case_082/ACD1,IARC_VIA/cases/case_082/ACD1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_083,IARC_VIA/case_083/AAS0,IARC_VIA/cases/case_083/AAS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_083,IARC_VIA/case_083/AAS1,IARC_VIA/cases/case_083/AAS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_084,IARC_VIA/case_084/ADW0,IARC_VIA/cases/case_084/ADW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_084,IARC_VIA/case_084/ADW1,IARC_VIA/cases/case_084/ADW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_085,IARC_VIA/case_085/ABE0,IARC_VIA/cases/case_085/ABE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_085,IARC_VIA/case_085/ABE1,IARC_VIA/cases/case_085/ABE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_086,IARC_VIA/case_086/ACY0,IARC_VIA/cases/case_086/ACY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_086,IARC_VIA/case_086/ACY1,IARC_VIA/cases/case_086/ACY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_087,IARC_VIA/case_087/AAA0,IARC_VIA/cases/case_087/AAA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_087,IARC_VIA/case_087/AAA1,IARC_VIA/cases/case_087/AAA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_088,IARC_VIA/case_088/ADK0,IARC_VIA/cases/case_088/ADK0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_088,IARC_VIA/case_088/ADK1,IARC_VIA/cases/case_088/ADK1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_089,IARC_VIA/case_089/ADV0,IARC_VIA/cases/case_089/ADV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_089,IARC_VIA/case_089/ADV1,IARC_VIA/cases/case_089/ADV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_090,IARC_VIA/case_090/AAY0,IARC_VIA/cases/case_090/AAY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_090,IARC_VIA/case_090/AAY1,IARC_VIA/cases/case_090/AAY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_091,IARC_VIA/case_091/ABD0,IARC_VIA/cases/case_091/ABD0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_091,IARC_VIA/case_091/ABD1,IARC_VIA/cases/case_091/ABD1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_092,IARC_VIA/case_092/AEP1,IARC_VIA/cases/case_092/AEP1.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_092,IARC_VIA/case_092/AEP0,IARC_VIA/cases/case_092/AEP0.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_092,IARC_VIA/case_092/AEP2,IARC_VIA/cases/case_092/AEP2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_093,IARC_VIA/case_093/AJP0,IARC_VIA/cases/case_093/AJP0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_093,IARC_VIA/case_093/AJP1,IARC_VIA/cases/case_093/AJP1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_094,IARC_VIA/case_094/ADO0,IARC_VIA/cases/case_094/ADO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_094,IARC_VIA/case_094/ADO1,IARC_VIA/cases/case_094/ADO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_095,IARC_VIA/case_095/ACS0,IARC_VIA/cases/case_095/ACS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_095,IARC_VIA/case_095/ACS1,IARC_VIA/cases/case_095/ACS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_096,IARC_VIA/case_096/ABH0,IARC_VIA/cases/case_096/ABH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_096,IARC_VIA/case_096/ABH1,IARC_VIA/cases/case_096/ABH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_097,IARC_VIA/case_097/AAD0,IARC_VIA/cases/case_097/AAD0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_097,IARC_VIA/case_097/AAD1,IARC_VIA/cases/case_097/AAD1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_098,IARC_VIA/case_098/AAQ0,IARC_VIA/cases/case_098/AAQ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_098,IARC_VIA/case_098/AAQ1,IARC_VIA/cases/case_098/AAQ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_099,IARC_VIA/case_099/ABZ0,IARC_VIA/cases/case_099/ABZ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_099,IARC_VIA/case_099/ABZ1,IARC_VIA/cases/case_099/ABZ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_100,IARC_VIA/case_100/AAZ0,IARC_VIA/cases/case_100/AAZ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_100,IARC_VIA/case_100/AAZ1,IARC_VIA/cases/case_100/AAZ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_101,IARC_VIA/case_101/ABV0,IARC_VIA/cases/case_101/ABV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_101,IARC_VIA/case_101/ABV1,IARC_VIA/cases/case_101/ABV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_102,IARC_VIA/case_102/AJA0,IARC_VIA/cases/case_102/AJA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_102,IARC_VIA/case_102/AJA1,IARC_VIA/cases/case_102/AJA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_103,IARC_VIA/case_103/AEE0,IARC_VIA/cases/case_103/AEE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_103,IARC_VIA/case_103/AEE1,IARC_VIA/cases/case_103/AEE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_104,IARC_VIA/case_104/AER0,IARC_VIA/cases/case_104/AER0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_104,IARC_VIA/case_104/AER1,IARC_VIA/cases/case_104/AER1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_105,IARC_VIA/case_105/ABJ0,IARC_VIA/cases/case_105/ABJ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_105,IARC_VIA/case_105/ABJ1,IARC_VIA/cases/case_105/ABJ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_106,IARC_VIA/case_106/ACQ0,IARC_VIA/cases/case_106/ACQ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_106,IARC_VIA/case_106/ACQ1,IARC_VIA/cases/case_106/ACQ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_106,IARC_VIA/case_106/ACQ2,IARC_VIA/cases/case_106/ACQ2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_107,IARC_VIA/case_107/ACC0,IARC_VIA/cases/case_107/ACC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_107,IARC_VIA/case_107/ACC1,IARC_VIA/cases/case_107/ACC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_107,IARC_VIA/case_107/ACC2,IARC_VIA/cases/case_107/ACC2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_108,IARC_VIA/case_108/AAL0,IARC_VIA/cases/case_108/AAL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_108,IARC_VIA/case_108/AAL1,IARC_VIA/cases/case_108/AAL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_109,IARC_VIA/case_109/ABS0,IARC_VIA/cases/case_109/ABS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_109,IARC_VIA/case_109/ABS1,IARC_VIA/cases/case_109/ABS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_109,IARC_VIA/case_109/ABS2,IARC_VIA/cases/case_109/ABS2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_110,IARC_VIA/case_110/AEO0,IARC_VIA/cases/case_110/AEO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_110,IARC_VIA/case_110/AEO1,IARC_VIA/cases/case_110/AEO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_110,IARC_VIA/case_110/AEO2,IARC_VIA/cases/case_110/AEO2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_111,IARC_VIA/case_111/ACU0,IARC_VIA/cases/case_111/ACU0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_111,IARC_VIA/case_111/ACU1,IARC_VIA/cases/case_111/ACU1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_111,IARC_VIA/case_111/ACU2,IARC_VIA/cases/case_111/ACU2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_112,IARC_VIA/case_112/AFB0,IARC_VIA/cases/case_112/AFB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_112,IARC_VIA/case_112/AFB1,IARC_VIA/cases/case_112/AFB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_112,IARC_VIA/case_112/AFB2,IARC_VIA/cases/case_112/AFB2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_113,IARC_VIA/case_113/ACO0,IARC_VIA/cases/case_113/ACO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_113,IARC_VIA/case_113/ACO1,IARC_VIA/cases/case_113/ACO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_113,IARC_VIA/case_113/ACO2,IARC_VIA/cases/case_113/ACO2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_114,IARC_VIA/case_114/AED0,IARC_VIA/cases/case_114/AED0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_114,IARC_VIA/case_114/AED1,IARC_VIA/cases/case_114/AED1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_114,IARC_VIA/case_114/AED2,IARC_VIA/cases/case_114/AED2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_115,IARC_VIA/case_115/ADC0,IARC_VIA/cases/case_115/ADC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_115,IARC_VIA/case_115/ADC1,IARC_VIA/cases/case_115/ADC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_115,IARC_VIA/case_115/ADC2,IARC_VIA/cases/case_115/ADC2.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_115,IARC_VIA/case_115/ADC3,IARC_VIA/cases/case_115/ADC3.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_116,IARC_VIA/case_116/ADB0,IARC_VIA/cases/case_116/ADB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_116,IARC_VIA/case_116/ADB1,IARC_VIA/cases/case_116/ADB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_117,IARC_VIA/case_117/ABC0,IARC_VIA/cases/case_117/ABC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_117,IARC_VIA/case_117/ABC1,IARC_VIA/cases/case_117/ABC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_117,IARC_VIA/case_117/ABC2,IARC_VIA/cases/case_117/ABC2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_118,IARC_VIA/case_118/ABY0,IARC_VIA/cases/case_118/ABY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_118,IARC_VIA/case_118/ABY1,IARC_VIA/cases/case_118/ABY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_118,IARC_VIA/case_118/ABY2,IARC_VIA/cases/case_118/ABY2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_119,IARC_VIA/case_119/ABB0,IARC_VIA/cases/case_119/ABB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_119,IARC_VIA/case_119/ABB1,IARC_VIA/cases/case_119/ABB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_119,IARC_VIA/case_119/ABB2,IARC_VIA/cases/case_119/ABB2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_120,IARC_VIA/case_120/ACZ0,IARC_VIA/cases/case_120/ACZ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_120,IARC_VIA/case_120/ACZ1,IARC_VIA/cases/case_120/ACZ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_120,IARC_VIA/case_120/ACZ2,IARC_VIA/cases/case_120/ACZ2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_121,IARC_VIA/case_121/ADM0,IARC_VIA/cases/case_121/ADM0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_121,IARC_VIA/case_121/ADM1,IARC_VIA/cases/case_121/ADM1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_121,IARC_VIA/case_121/ADM2,IARC_VIA/cases/case_121/ADM2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_122,IARC_VIA/case_122/ABL0,IARC_VIA/cases/case_122/ABL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_122,IARC_VIA/case_122/ABL1,IARC_VIA/cases/case_122/ABL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_122,IARC_VIA/case_122/ABL2,IARC_VIA/cases/case_122/ABL2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_123,IARC_VIA/case_123/ABU0,IARC_VIA/cases/case_123/ABU0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_123,IARC_VIA/case_123/ABU1,IARC_VIA/cases/case_123/ABU1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_123,IARC_VIA/case_123/ABU2,IARC_VIA/cases/case_123/ABU2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_124,IARC_VIA/case_124/AAE0,IARC_VIA/cases/case_124/AAE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_124,IARC_VIA/case_124/AAE1,IARC_VIA/cases/case_124/AAE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_124,IARC_VIA/case_124/AAE2,IARC_VIA/cases/case_124/AAE2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_125,IARC_VIA/case_125/ABW0,IARC_VIA/cases/case_125/ABW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_125,IARC_VIA/case_125/ABW1,IARC_VIA/cases/case_125/ABW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_126,IARC_VIA/case_126/ACL0,IARC_VIA/cases/case_126/ACL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_126,IARC_VIA/case_126/ACL1,IARC_VIA/cases/case_126/ACL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_126,IARC_VIA/case_126/ACL2,IARC_VIA/cases/case_126/ACL2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_127,IARC_VIA/case_127/ABM0,IARC_VIA/cases/case_127/ABM0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_127,IARC_VIA/case_127/ABM1,IARC_VIA/cases/case_127/ABM1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_128,IARC_VIA/case_128/ABA0,IARC_VIA/cases/case_128/ABA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_128,IARC_VIA/case_128/ABA1,IARC_VIA/cases/case_128/ABA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_128,IARC_VIA/case_128/ABA2,IARC_VIA/cases/case_128/ABA2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_129,IARC_VIA/case_129/AEN0,IARC_VIA/cases/case_129/AEN0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_129,IARC_VIA/case_129/AEN1,IARC_VIA/cases/case_129/AEN1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_129,IARC_VIA/case_129/AEN2,IARC_VIA/cases/case_129/AEN2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_130,IARC_VIA/case_130/ACX0,IARC_VIA/cases/case_130/ACX0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_130,IARC_VIA/case_130/ACX1,IARC_VIA/cases/case_130/ACX1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_130,IARC_VIA/case_130/ACX2,IARC_VIA/cases/case_130/ACX2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_131,IARC_VIA/case_131/ADJ0,IARC_VIA/cases/case_131/ADJ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_131,IARC_VIA/case_131/ADJ1,IARC_VIA/cases/case_131/ADJ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_132,IARC_VIA/case_132/AAO0,IARC_VIA/cases/case_132/AAO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_132,IARC_VIA/case_132/AAO1,IARC_VIA/cases/case_132/AAO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_132,IARC_VIA/case_132/AAO2,IARC_VIA/cases/case_132/AAO2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_133,IARC_VIA/case_133/ADQ0,IARC_VIA/cases/case_133/ADQ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_133,IARC_VIA/case_133/ADQ1,IARC_VIA/cases/case_133/ADQ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_133,IARC_VIA/case_133/ADQ2,IARC_VIA/cases/case_133/ADQ2.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_134,IARC_VIA/case_134/ABO0,IARC_VIA/cases/case_134/ABO0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_134,IARC_VIA/case_134/ABO1,IARC_VIA/cases/case_134/ABO1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_134,IARC_VIA/case_134/ABO2,IARC_VIA/cases/case_134/ABO2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_135,IARC_VIA/case_135/AEJ0,IARC_VIA/cases/case_135/AEJ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_135,IARC_VIA/case_135/AEJ1,IARC_VIA/cases/case_135/AEJ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_135,IARC_VIA/case_135/AEJ2,IARC_VIA/cases/case_135/AEJ2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_136,IARC_VIA/case_136/AES0,IARC_VIA/cases/case_136/AES0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_136,IARC_VIA/case_136/AES1,IARC_VIA/cases/case_136/AES1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_136,IARC_VIA/case_136/AES2,IARC_VIA/cases/case_136/AES2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_137,IARC_VIA/case_137/AAU0,IARC_VIA/cases/case_137/AAU0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_137,IARC_VIA/case_137/AAU1,IARC_VIA/cases/case_137/AAU1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_138,IARC_VIA/case_138/ADR0,IARC_VIA/cases/case_138/ADR0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_138,IARC_VIA/case_138/ADR1,IARC_VIA/cases/case_138/ADR1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_138,IARC_VIA/case_138/ADR2,IARC_VIA/cases/case_138/ADR2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_139,IARC_VIA/case_139/ACM0,IARC_VIA/cases/case_139/ACM0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_139,IARC_VIA/case_139/ACM1,IARC_VIA/cases/case_139/ACM1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_139,IARC_VIA/case_139/ACM2,IARC_VIA/cases/case_139/ACM2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_140,IARC_VIA/case_140/ACP0,IARC_VIA/cases/case_140/ACP0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_140,IARC_VIA/case_140/ACP1,IARC_VIA/cases/case_140/ACP1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_140,IARC_VIA/case_140/ACP2,IARC_VIA/cases/case_140/ACP2.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_141,IARC_VIA/case_141/AEL0,IARC_VIA/cases/case_141/AEL0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_141,IARC_VIA/case_141/AEL1,IARC_VIA/cases/case_141/AEL1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_141,IARC_VIA/case_141/AEL2,IARC_VIA/cases/case_141/AEL2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_142,IARC_VIA/case_142/ACF0,IARC_VIA/cases/case_142/ACF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_142,IARC_VIA/case_142/ACF1,IARC_VIA/cases/case_142/ACF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_142,IARC_VIA/case_142/ACF2,IARC_VIA/cases/case_142/ACF2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_143,IARC_VIA/case_143/AAX0,IARC_VIA/cases/case_143/AAX0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_143,IARC_VIA/case_143/AAX1,IARC_VIA/cases/case_143/AAX1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_143,IARC_VIA/case_143/AAX2,IARC_VIA/cases/case_143/AAX2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_144,IARC_VIA/case_144/ADA0,IARC_VIA/cases/case_144/ADA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_144,IARC_VIA/case_144/ADA1,IARC_VIA/cases/case_144/ADA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_144,IARC_VIA/case_144/ADA2,IARC_VIA/cases/case_144/ADA2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_145,IARC_VIA/case_145/AAV0,IARC_VIA/cases/case_145/AAV0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_145,IARC_VIA/case_145/AAV1,IARC_VIA/cases/case_145/AAV1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_146,IARC_VIA/case_146/AEC0,IARC_VIA/cases/case_146/AEC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_146,IARC_VIA/case_146/AEC1,IARC_VIA/cases/case_146/AEC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_146,IARC_VIA/case_146/AEC2,IARC_VIA/cases/case_146/AEC2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_147,IARC_VIA/case_147/AEF0,IARC_VIA/cases/case_147/AEF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_147,IARC_VIA/case_147/AEF1,IARC_VIA/cases/case_147/AEF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_148,IARC_VIA/case_148/AAB0,IARC_VIA/cases/case_148/AAB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_148,IARC_VIA/case_148/AAB1,IARC_VIA/cases/case_148/AAB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_149,IARC_VIA/case_149/AAI0,IARC_VIA/cases/case_149/AAI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_149,IARC_VIA/case_149/AAI1,IARC_VIA/cases/case_149/AAI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_150,IARC_VIA/case_150/ADT0,IARC_VIA/cases/case_150/ADT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_150,IARC_VIA/case_150/ADT1,IARC_VIA/cases/case_150/ADT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_150,IARC_VIA/case_150/ADT2,IARC_VIA/cases/case_150/ADT2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_151,IARC_VIA/case_151/ABQ0,IARC_VIA/cases/case_151/ABQ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_151,IARC_VIA/case_151/ABQ1,IARC_VIA/cases/case_151/ABQ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_151,IARC_VIA/case_151/ABQ2,IARC_VIA/cases/case_151/ABQ2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_152,IARC_VIA/case_152/ACT0,IARC_VIA/cases/case_152/ACT0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_152,IARC_VIA/case_152/ACT1,IARC_VIA/cases/case_152/ACT1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_152,IARC_VIA/case_152/ACT2,IARC_VIA/cases/case_152/ACT2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_153,IARC_VIA/case_153/ACA0,IARC_VIA/cases/case_153/ACA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_153,IARC_VIA/case_153/ACA1,IARC_VIA/cases/case_153/ACA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_153,IARC_VIA/case_153/ACA2,IARC_VIA/cases/case_153/ACA2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_154,IARC_VIA/case_154/AEH0,IARC_VIA/cases/case_154/AEH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_154,IARC_VIA/case_154/AEH1,IARC_VIA/cases/case_154/AEH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_154,IARC_VIA/case_154/AEH2,IARC_VIA/cases/case_154/AEH2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_155,IARC_VIA/case_155/AAM0,IARC_VIA/cases/case_155/AAM0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_155,IARC_VIA/case_155/AAM1,IARC_VIA/cases/case_155/AAM1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_155,IARC_VIA/case_155/AAM2,IARC_VIA/cases/case_155/AAM2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_156,IARC_VIA/case_156/ADD0,IARC_VIA/cases/case_156/ADD0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_156,IARC_VIA/case_156/ADD1,IARC_VIA/cases/case_156/ADD1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_157,IARC_VIA/case_157/ADN0,IARC_VIA/cases/case_157/ADN0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_157,IARC_VIA/case_157/ADN1,IARC_VIA/cases/case_157/ADN1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_157,IARC_VIA/case_157/ADN2,IARC_VIA/cases/case_157/ADN2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_158,IARC_VIA/case_158/ACW0,IARC_VIA/cases/case_158/ACW0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_158,IARC_VIA/case_158/ACW1,IARC_VIA/cases/case_158/ACW1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_159,IARC_VIA/case_159/AEQ0,IARC_VIA/cases/case_159/AEQ0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_159,IARC_VIA/case_159/AEQ1,IARC_VIA/cases/case_159/AEQ1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_160,IARC_VIA/case_160/ADX0,IARC_VIA/cases/case_160/ADX0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_160,IARC_VIA/case_160/ADX1,IARC_VIA/cases/case_160/ADX1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_161,IARC_VIA/case_161/AEX0,IARC_VIA/cases/case_161/AEX0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_161,IARC_VIA/case_161/AEX1,IARC_VIA/cases/case_161/AEX1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_162,IARC_VIA/case_162/ABF0,IARC_VIA/cases/case_162/ABF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_162,IARC_VIA/case_162/ABF1,IARC_VIA/cases/case_162/ABF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_163,IARC_VIA/case_163/ABX0,IARC_VIA/cases/case_163/ABX0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_163,IARC_VIA/case_163/ABX1,IARC_VIA/cases/case_163/ABX1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_163,IARC_VIA/case_163/ABX2,IARC_VIA/cases/case_163/ABX2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_164,IARC_VIA/case_164/ADS0,IARC_VIA/cases/case_164/ADS0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_164,IARC_VIA/case_164/ADS1,IARC_VIA/cases/case_164/ADS1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_164,IARC_VIA/case_164/ADS2,IARC_VIA/cases/case_164/ADS2.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_165,IARC_VIA/case_165/ABN0,IARC_VIA/cases/case_165/ABN0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_165,IARC_VIA/case_165/ABN1,IARC_VIA/cases/case_165/ABN1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_166,IARC_VIA/case_166/APW1,IARC_VIA/cases/case_166/APW1.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_166,IARC_VIA/case_166/APW2,IARC_VIA/cases/case_166/APW2.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_166,IARC_VIA/case_166/APW3,IARC_VIA/cases/case_166/APW3.jpg,After application of Lugol’s iodine,unassigned
+IARC_VIA,IARC_VIA/case_167,IARC_VIA/case_167/ABP0,IARC_VIA/cases/case_167/ABP0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_167,IARC_VIA/case_167/ABP1,IARC_VIA/cases/case_167/ABP1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_168,IARC_VIA/case_168/AEB0,IARC_VIA/cases/case_168/AEB0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_168,IARC_VIA/case_168/AEB1,IARC_VIA/cases/case_168/AEB1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_169,IARC_VIA/case_169/ABR0,IARC_VIA/cases/case_169/ABR0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_169,IARC_VIA/case_169/ABR1,IARC_VIA/cases/case_169/ABR1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_170,IARC_VIA/case_170/ABI0,IARC_VIA/cases/case_170/ABI0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_170,IARC_VIA/case_170/ABI1,IARC_VIA/cases/case_170/ABI1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_171,IARC_VIA/case_171/ADY0,IARC_VIA/cases/case_171/ADY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_171,IARC_VIA/case_171/ADY1,IARC_VIA/cases/case_171/ADY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_172,IARC_VIA/case_172/AAH0,IARC_VIA/cases/case_172/AAH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_172,IARC_VIA/case_172/AAH1,IARC_VIA/cases/case_172/AAH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_173,IARC_VIA/case_173/ADE0,IARC_VIA/cases/case_173/ADE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_173,IARC_VIA/case_173/ADE1,IARC_VIA/cases/case_173/ADE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_174,IARC_VIA/case_174/ADH0,IARC_VIA/cases/case_174/ADH0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_174,IARC_VIA/case_174/ADH1,IARC_VIA/cases/case_174/ADH1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_175,IARC_VIA/case_175/AAN0,IARC_VIA/cases/case_175/AAN0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_175,IARC_VIA/case_175/AAN1,IARC_VIA/cases/case_175/AAN1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_176,IARC_VIA/case_176/AET0,IARC_VIA/cases/case_176/AET0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_176,IARC_VIA/case_176/AET1,IARC_VIA/cases/case_176/AET1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_177,IARC_VIA/case_177/AFA0,IARC_VIA/cases/case_177/AFA0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_177,IARC_VIA/case_177/AFA1,IARC_VIA/cases/case_177/AFA1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_178,IARC_VIA/case_178/AEM0,IARC_VIA/cases/case_178/AEM0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_178,IARC_VIA/case_178/AEM1,IARC_VIA/cases/case_178/AEM1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_179,IARC_VIA/case_179/AAF0,IARC_VIA/cases/case_179/AAF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_179,IARC_VIA/case_179/AAF1,IARC_VIA/cases/case_179/AAF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_180,IARC_VIA/case_180/ACE0,IARC_VIA/cases/case_180/ACE0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_180,IARC_VIA/case_180/ACE1,IARC_VIA/cases/case_180/ACE1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_181,IARC_VIA/case_181/AAC0,IARC_VIA/cases/case_181/AAC0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_181,IARC_VIA/case_181/AAC1,IARC_VIA/cases/case_181/AAC1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_182,IARC_VIA/case_182/AAR0,IARC_VIA/cases/case_182/AAR0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_182,IARC_VIA/case_182/AAR1,IARC_VIA/cases/case_182/AAR1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_183,IARC_VIA/case_183/AEY0,IARC_VIA/cases/case_183/AEY0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_183,IARC_VIA/case_183/AEY1,IARC_VIA/cases/case_183/AEY1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_184,IARC_VIA/case_184/AEU0,IARC_VIA/cases/case_184/AEU0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_184,IARC_VIA/case_184/AEU1,IARC_VIA/cases/case_184/AEU1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_185,IARC_VIA/case_185/ADF0,IARC_VIA/cases/case_185/ADF0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_185,IARC_VIA/case_185/ADF1,IARC_VIA/cases/case_185/ADF1.jpg,After application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_186,IARC_VIA/case_186/ABK0,IARC_VIA/cases/case_186/ABK0.jpg,Before application of acetic acid,unassigned
+IARC_VIA,IARC_VIA/case_186,IARC_VIA/case_186/ABK1,IARC_VIA/cases/case_186/ABK1.jpg,After application of acetic acid,unassigned

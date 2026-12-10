@@ -1,0 +1,421 @@
+case_number,case_id,relative_path,image_type,histology_as_recorded,source,bytes,sha256
+1,AFC,cases/case_001/AFC0.jpg,Before application of acetic acid,Not done,Case 001/AFC0.jpg,134682,2af5ac9318abfa11aca146cbbae2d34b3f70adbb9bbc0c09c4d623603f77b51c
+1,AFC,cases/case_001/AFC1.jpg,After application of acetic acid,Not done,Case 001/AFC1.jpg,150023,145fa8ae4c1ed47f299ccd6f2b7a4b796cbf997469f02016aea171ceb98d5e12
+2,AJL,cases/case_002/AJL0.jpg,Before application of acetic acid,Not done,Case 002/AJL0.jpg,133954,5ba85d8a149d6c9e8d24b51d299252c412ac5cb66210f5e45d1cb84c045126ac
+2,AJL,cases/case_002/AJL1.jpg,After application of acetic acid,Not done,Case 002/AJL1.jpg,137729,4faa01fa37dff037d09a3c00b668e280f5bb1558da7cb93e2d5d9a7cbcbeff20
+3,AGY,cases/case_003/AGY0.jpg,Before application of acetic acid,Not done,Case 003/AGY0.jpg,135454,4058ed0ce98605f871d1e151bf3949793752432ed1fb97c4c989eb7c178e06be
+3,AGY,cases/case_003/AGY1.jpg,After application of acetic acid,Not done,Case 003/AGY1.jpg,139407,dde05ed35cd207b25be5fcb55d38a46ef76cea6fad3dcbdad5f254c7c2bcaeb7
+4,AJE,cases/case_004/AJE0.jpg,Before application of acetic acid,Not done,Case 004/AJE0.jpg,134913,d74bc98e1fc98e3dbb211685ea4fc68028a4f5e21934fc0abc9e9b8dd59b5ced
+4,AJE,cases/case_004/AJE1.jpg,After application of acetic acid,Not done,Case 004/AJE1.jpg,145127,9cda24d0b3d2ad71711e21fb41029714aeb46fae84899772da3ff48e8cd7c0fa
+5,AHS,cases/case_005/AHS0.jpg,Before application of acetic acid,Not done,Case 005/AHS0.jpg,132387,7a0c6709db4cb3743c7006719eeeca643a96ebc77d08d8718dbb0bf271e21d8a
+5,AHS,cases/case_005/AHS1.jpg,After application of acetic acid,Not done,Case 005/AHS1.jpg,124268,4dbf89e4aba05c1d44f8923fc7ac7c3522dcf5deecb107e7b13350e23c7bf459
+6,AMY,cases/case_006/AMY0.jpg,Before application of acetic acid,Not done,Case 006/AMY0.jpg,143827,45b4982a491ceae4aeebadfcd5085bca0fe5c7a6ceeed65c8a32ab4d756739bc
+6,AMY,cases/case_006/AMY1.jpg,After application of acetic acid,Not done,Case 006/AMY1.jpg,145390,2eec6c3ba054fbcf59ad2dba8cd7f871c4b41c4c23cfefcf46f7a03a63723e2b
+7,AFE,cases/case_007/AFE0.jpg,Before application of acetic acid,Not done,Case 007/AFE0.jpg,109805,2bed67d34344aaed275b4acdb675da3d11219dadddaf821a9b067cdadc01dadc
+7,AFE,cases/case_007/AFE1.jpg,After application of acetic acid,Not done,Case 007/AFE1.jpg,103301,a0ff403074296e6c9bed651d8ed7153f48c0ee03176c27eebb15e1654cfdcac8
+8,AMF,cases/case_008/AMF0.jpg,Before application of acetic acid,Not done,Case 008/AMF0.jpg,111131,7c4fbe744b855e2b95cce74daa64ecc593da199c4bd351acded0c347105e0020
+8,AMF,cases/case_008/AMF1.jpg,After application of acetic acid,Not done,Case 008/AMF1.jpg,119154,5872a87cb8f8217eeb923ec0a1b0ac884b897ffed61ed39d1ec7abbc6ffb75c7
+9,AIF,cases/case_009/AIF0.jpg,Before application of acetic acid,Not done,Case 009/AIF0.jpg,121477,3a2e1caf73bc8ebe5fb39a9221274a6ca0d41129dffc0a9b08647ce4796b3f3f
+9,AIF,cases/case_009/AIF1.jpg,After application of acetic acid,Not done,Case 009/AIF1.jpg,94031,1196889820e786510355c01fdb17af4d25adf726fa60431dc18b7af64d1dec15
+10,AJG,cases/case_010/AJG0.jpg,Before application of acetic acid,Not done,case 010/AJG0.jpg,101969,27bdb3a28aa5cb7fd3ed4b4e2cc2b49e7638e73b1d3ea3e329c602647fd46ca9
+10,AJG,cases/case_010/AJG1.jpg,After application of acetic acid,Not done,case 010/AJG1.jpg,107293,d62ac310f359334f0e46469e555846f8eb1792165831c86a9cdeb5da4b142736
+11,AGW,cases/case_011/AGW0.jpg,Before application of acetic acid,Not done,Case 011/AGW0.jpg,134268,012ec8b0501f6c81924bfbd5c2a9322ab73ff5027786f1c5d680c361711958d5
+11,AGW,cases/case_011/AGW1.jpg,After application of acetic acid,Not done,Case 011/AGW1.jpg,145817,0c6e9d239242a6751caf2f7785be954390df21f95fbf49033eb8c7ee3e51d77b
+12,AMK,cases/case_012/AMK0.jpg,Before application of acetic acid,Not done,Case 012/AMK0.jpg,153025,aa35ff06779c0e854b9bf61f13184628f3bac1dd81ac2950f11dc881d78f6de5
+12,AMK,cases/case_012/AMK1.jpg,After application of acetic acid,Not done,Case 012/AMK1.jpg,162703,03805591a212b5ad4736c691b3d5e884c3250283e8cae0eaa49e413ec7745802
+13,AFH,cases/case_013/AFH0.jpg,Before application of acetic acid,Not done,Case 013/AFH0.jpg,99629,52b1bbb5546d7bef3a4105a85938cb82e43a84b46a5bf974ee3602337bee9fbf
+13,AFH,cases/case_013/AFH1.jpg,After application of acetic acid,Not done,Case 013/AFH1.jpg,107756,3489e872bfe134ee44f0eec865cbb33a30d15c8db12c76eeb79de5252f35ee24
+14,ANC,cases/case_014/ANC0.jpg,Before application of acetic acid,Not done,Case 014/ANC0.jpg,93858,966510a542a6373495026f0f8055de7da7fdfa79b83fcfb16832985b7952dada
+14,ANC,cases/case_014/ANC1.jpg,After application of acetic acid,Not done,Case 014/ANC1.jpg,108198,64837a60d09c1da030dcae1f7e7f525a94f13e641d05453e74bed334c3dd9663
+15,AIH,cases/case_015/AIH0.jpg,Before application of acetic acid,Not done,case 015/AIH0.jpg,147941,05ca9b6483a22df7d9ca506b2bf30cf5a7da5a25b4cc4939c817f0aec3802a7f
+15,AIH,cases/case_015/AIH1.jpg,After application of acetic acid,Not done,case 015/AIH1.jpg,155016,b1bb41f682933dae767e1d3aabc3a94779f961f9de5a4a6f5a5235729373e432
+16,AHT,cases/case_016/AHT0.jpg,Before application of acetic acid,Not done,Case 016/AHT0.jpg,149629,bd105c5a84972e6892218e2691e8bad388d34430c759e66eaefd21b30874226d
+16,AHT,cases/case_016/AHT1.jpg,After application of acetic acid,Not done,Case 016/AHT1.jpg,170546,f7aee2f4a8fc03e5294c4a142264faa558a24c0f14dc671a2322e1631961055b
+16,AHT,cases/case_016/AHT2.jpg,After application of acetic acid (magnified view),Not done,Case 016/AHT2.jpg,182902,74c2dbd234d75b60385c88deb712d7bd5e153b8e4c6b96a629032b38e4912740
+17,AGV,cases/case_017/AGV0.jpg,Before application of acetic acid,Not done,Case 017/AGV0.jpg,148309,ad78aff4cb8da85fc5c19d58ba18cca8a005b7c6a9731598cfac4d4ab771e377
+17,AGV,cases/case_017/AGV1.jpg,After application of acetic acid,Not done,Case 017/AGV1.jpg,142895,a00b8753b2fdaebdc9440974b3c771f6d86927dffef15d4a51fa2cb3a7c0746f
+18,AMT,cases/case_018/AMT0.jpg,Before application of acetic acid,Not done,Case 018/AMT0.jpg,138893,083d0f4b3d639ed3cc03538d0a4bf2697fd0f4493dd419dff637b0ea91f3d210
+18,AMT,cases/case_018/AMT1.jpg,After application of acetic acid,Not done,Case 018/AMT1.jpg,137102,8f6d3300a6d2b2678b57c1d579b51716d123ec54c98419ca2aa20b57460eb7ee
+19,AIL,cases/case_019/AIL0.jpg,Before application of acetic acid,Not done,Case 019/AIL0.jpg,138572,359670b1097598790113677b0584ee3055381d0c7283dfe337058669ff4a113f
+19,AIL,cases/case_019/AIL1.jpg,After application of acetic acid,Not done,Case 019/AIL1.jpg,130367,53ebe88f6cb09e2f0a1d694018f48d2bdb785ff1475fd63d9ad6eeb2528de43f
+20,AFI,cases/case_020/AFI0.jpg,Before application of acetic acid,Not done,Case 020/AFI0.jpg,119051,ae5f0195d4d40fe1ffffcbedbf99b3b3668c720396143ce04639bdad3aba9337
+20,AFI,cases/case_020/AFI1.jpg,After application of acetic acid,Not done,Case 020/AFI1.jpg,103624,9b4f3028eb52f02b790ddcd46494340b8cdc606292249cb28bbb0c7561d0ed2e
+21,AKB,cases/case_021/AKB0.jpg,Before application of acetic acid,Not done,Case 021/AKB0.jpg,130304,5573707c658367408c1d41025cd23804d82610559bb8ca95c53009c305744b0e
+21,AKB,cases/case_021/AKB1.jpg,After application of acetic acid,Not done,Case 021/AKB1.jpg,153570,eb801c837e11b1f8573c43ea51c5bbef0b1acb8f77fa0f10c084e1670f7efef9
+21,AKB,cases/case_021/AKB2.jpg,After application of acetic acid (magnified view),Not done,Case 021/AKB2.jpg,160753,6bde3fae948d86fc8d35c6eb0540d99d2b0d63c65f26057a3cbdbc46f62b83a8
+22,AHR,cases/case_022/AHR0.jpg,Before application of acetic acid,Not done,Case 022/AHR0.jpg,118083,4a0e77d0d59d0f810778def54e20d241326df0cf7e84a9723b270703188ca965
+22,AHR,cases/case_022/AHR1.jpg,After application of acetic acid,Not done,Case 022/AHR1.jpg,139746,8c9a01070a90b90dd38d07fcdbe17bda74854ffef71dc76ebfce3a753bba47b8
+23,ANP,cases/case_023/ANP0.jpg,Before application of acetic acid,Not done,Case 023/ANP0.jpg,139239,9ec148a0b2bc394f853c68afa3f03ffa5554868094f54e54c4a4d8346f45fa95
+23,ANP,cases/case_023/ANP1.jpg,After application of acetic acid,Not done,Case 023/ANP1.jpg,139456,67ac2a2a405e0cd5c6da064d44860047a75c32df8b476ef797a7d18f84100d0c
+24,AGM,cases/case_024/AGM0.jpg,Before application of acetic acid,Not done,Case 024/AGM0.jpg,154902,631c6817c8638eafdd977c2d9fb6fc527acbf7909aae2f537417e3c29d5bc875
+24,AGM,cases/case_024/AGM1.jpg,After application of acetic acid,Not done,Case 024/AGM1.jpg,143111,5472c5d9f159b6b3438971c5b61fd84d6698ae4e79e19bd20feaa30f9e6f7365
+25,AJW,cases/case_025/AJW0.jpg,Before application of acetic acid,Not done,Case 025/AJW0.jpg,175398,f4d6fe4e3884b47bbc38a548dabe11b712596219ab982bfb82f50a10a1f4292d
+25,AJW,cases/case_025/AJW1.jpg,After application of acetic acid,Not done,Case 025/AJW1.jpg,186177,0cec2b26918279292c41d981ddfaad10d941b49e3d9cffb363c80f319621ffa0
+26,AID,cases/case_026/AID0.jpg,Before application of acetic acid,Not done,Case 026/AID0.jpg,135821,43c81c29ebe087436214ef9071cb13c66f1b6ebaf0e6c1170050822f9521c12b
+26,AID,cases/case_026/AID1.jpg,After application of acetic acid,Not done,Case 026/AID1.jpg,163203,9ee7fc6c2d630fd5d4e909fef6b6d1755057661b256e83355190211a6f8ff844
+27,ANV,cases/case_027/ANV0.jpg,Before application of acetic acid,Not done,Case 027/ANV0.jpg,151382,e0411a7e93cc1311627cedffdea20d605b5a3e92f5f89e02c748c95565ddf90b
+27,ANV,cases/case_027/ANV1.jpg,After application of acetic acid,Not done,Case 027/ANV1.jpg,150901,ec89e45208f7d06344fd265458f57ac5824d632be7b0226da3881130716c3394
+28,AFJ,cases/case_028/AFJ0.jpg,Before application of acetic acid,Not done,Case 028/AFJ0.jpg,117533,dd1dd725b5e5c8641502b7e5f009c63cdd8c5de6c7b93a71b51ff46830c9013f
+28,AFJ,cases/case_028/AFJ1.jpg,After application of acetic acid,Not done,Case 028/AFJ1.jpg,122708,c1d685fa33bca5745d7672e04fff1b026ae6655c59d1dfd20edd5f51bf3bf7c2
+29,ANS,cases/case_029/ANS0.jpg,Before application of acetic acid,Not done,Case 029/ANS0.jpg,197926,0f47cc96a114729f32e8db91e66d71d46137e17bd0e5f4cec8b71e175e808668
+29,ANS,cases/case_029/ANS1.jpg,After application of acetic acid,Not done,Case 029/ANS1.jpg,190823,67fde0b044da61f501f1a015139c346369e5b79270ec723df3a59c18be2dcea7
+30,AJZ,cases/case_030/AJZ0.jpg,Before application of acetic acid,Not done,Case 030/AJZ0.jpg,167777,64c77907b49723d3dac01ff570d8b065970c7a588e1494bfebdde956576dc72c
+30,AJZ,cases/case_030/AJZ1.jpg,After application of acetic acid,Not done,Case 030/AJZ1.jpg,158906,587e387f29147dba125b8eaf24e3b048ae2b55401847294c159cdc358d82ac98
+31,AIO,cases/case_031/AIO0.jpg,Before application of acetic acid,Not done,Case 031/AIO0.jpg,112745,d72d91c4a5284d5375f7ea1699c505c8e389d05cb77375df27c5451c1bcfc0b5
+31,AIO,cases/case_031/AIO1.jpg,After application of acetic acid,Not done,Case 031/AIO1.jpg,104091,a6b1e32bbea8e509cbc598291d25430b7b7fa36f22bbabe29ca90398f44f9092
+32,AHD,cases/case_032/AHD0.jpg,Before application of acetic acid,Not done,Case 032/AHD0.jpg,122874,bb67cbd3fd60426031e55ae53ca2e89766ae03107f242da88b1afad24c4621c8
+32,AHD,cases/case_032/AHD1.jpg,After application of acetic acid,Not done,Case 032/AHD1.jpg,132268,db2bc2666c3fdf43c52a83194c87e779f03e33c77f033bf15647dad5c0a35de3
+33,AKJ,cases/case_033/AKJ0.jpg,Before application of acetic acid,Not done,Case 033/AKJ0.jpg,119850,860d55d0c6d344a87cad504ef4434b3bc3eaabae045c2069a0f2b23261f70acf
+33,AKJ,cases/case_033/AKJ1.jpg,After application of acetic acid,Not done,Case 033/AKJ1.jpg,116434,7a33b017069473d24bebfad42c97c4f5ef26371efd125400786d77223f909159
+34,AIB,cases/case_034/AIB0.jpg,Before application of acetic acid,Not done,Case 034/AIB0.jpg,153218,97036607ec0e70f8f2aace14506a10eb193dd282d347e85b130282d834d46a53
+34,AIB,cases/case_034/AIB1.jpg,After application of acetic acid,Not done,Case 034/AIB1.jpg,158599,06b5f6988ee6389f5957e1bc770f5ee97d76f78f24d88883a4b907ffceb5e83d
+35,AGX,cases/case_035/AGX0.jpg,Before application of acetic acid,Not done,case 035/AGX0.jpg,134834,2cb01d2f6367c6f4c586584646bb3d45cece5165cc3ec5b542a7975d5c970737
+35,AGX,cases/case_035/AGX1.jpg,After application of acetic acid,Not done,case 035/AGX1.jpg,150624,27cc334e5fae9cb6644f9cbc7ad0e1e721c9b39448350c22ff590723f0685230
+36,AKZ,cases/case_036/AKZ0.jpg,Before application of acetic acid,Not done,Case 036/AKZ0.jpg,153428,88c257a75ceae7248d95690a91af52852623ea67871293c860534bcc39d88d56
+36,AKZ,cases/case_036/AKZ1.jpg,After application of acetic acid,Not done,Case 036/AKZ1.jpg,179058,d83ee160c89197bcc5e880bd222ce0c9b810c842283d5df83dbb45925f7e834d
+37,AJN,cases/case_037/AJN0.jpg,Before application of acetic acid,Not done,Case 037/AJN0.jpg,176803,db79571c53933ddd94b25115f7014a982e9286aa4ed96f79f28c133e4a4de5f1
+37,AJN,cases/case_037/AJN1.jpg,After application of acetic acid,Not done,Case 037/AJN1.jpg,157625,d4f1af399d9eacfb97b8535a8f3a27813324daba0f229e2e894f74a89427a8c7
+38,AHQ,cases/case_038/AHQ0.jpg,Before application of acetic acid,Not done,Case 038/AHQ0.jpg,157493,5ebe88b7a96c975159a22781b5f9e9cac9762eb7584355cb761da0c3301c50a3
+38,AHQ,cases/case_038/AHQ1.jpg,After application of acetic acid,Not done,Case 038/AHQ1.jpg,131683,3ebf4f52f8cee04bfd9caac49e2975570753a38f15c2f490722f38e6177b5be0
+39,AJC,cases/case_039/AJC0.jpg,Before application of acetic acid,Not done,Case 039/AJC0.jpg,112282,651206207015ae8563cd965485ea6cbf2806789cdc86661bba1e956770c36c2c
+39,AJC,cases/case_039/AJC1.jpg,After application of acetic acid,Not done,Case 039/AJC1.jpg,139625,357c30294ae0caa92a42df3d67e4acc133d7d742613945c6149296427f3f1d76
+40,AHA,cases/case_040/AHA0.jpg,Before application of acetic acid,Not done,Case 040/AHA0.jpg,134449,a583405fcfbd8c5c194ba03d5b0a9144a1a14135c550c55415f94579c48dc86c
+40,AHA,cases/case_040/AHA1.jpg,After application of acetic acid,Not done,Case 040/AHA1.jpg,128371,78fcd978fb3e156db4b91a822591987077fdb3d545da51169f8a7087f4b75805
+41,ALI,cases/case_041/ALI0.jpg,Before application of acetic acid,Not done,Case 041/ALI0.jpg,129281,6d21c9a1077926a562dd2582707465073db2d4279d8de0ba39f47a325cf4abeb
+41,ALI,cases/case_041/ALI1.jpg,After application of acetic acid,Not done,Case 041/ALI1.jpg,128733,883cd12cad9152d15fe14bb5a89975ad9696ce3f8a6f9ec93ea0a6ac4070def8
+42,AOV,cases/case_042/AOV0.jpg,Before application of acetic acid,Not done,Case 042/AOV0.jpg,128034,270a0885db9accd962e24c82274b112cb91c58d08b6437bf3e9cf4adc121ab73
+42,AOV,cases/case_042/AOV1.jpg,After application of acetic acid,Not done,Case 042/AOV1.jpg,124967,6680b8179b06c89bfd9cdf766573368f3f0f3a76e955e260e2c72c6621506caf
+43,AGB,cases/case_043/AGB0.jpg,Before application of acetic acid,Not done,Case 043/AGB0.jpg,137649,f6d16f26028506bf1c5c35f2ec8afcd796f57c8a4a932ae2572dcf10973ef0d7
+43,AGB,cases/case_043/AGB1.jpg,After application of acetic acid,Not done,Case 043/AGB1.jpg,141794,505c2532fff5bd40805ce0517e9856135fa172ab3479ba2592bf794cbb0ca5e1
+44,AOS,cases/case_044/AOS0.jpg,Before application of acetic acid,Not done,Case 044/AOS0.jpg,120529,9e7e70d403cd07fd88e7f4078f4e0cb9587c631c2c99ccd5f70f9c5f05abd8d6
+44,AOS,cases/case_044/AOS1.jpg,After application of acetic acid,Not done,Case 044/AOS1.jpg,125282,07824b5c922fba6704c8d92370d58c798dadde25513e4446ec870f98e3df925c
+45,APF,cases/case_045/APF0.jpg,Before application of acetic acid,Not done,Case 045/APF0.jpg,113342,73fcd2ef70e6a5ed84d886c28a7792c6650526c1f860142a2bd618856b23d7d7
+45,APF,cases/case_045/APF1.jpg,After application of acetic acid,Not done,Case 045/APF1.jpg,129390,8ae019f43f5a20e2f6a480e8eaa3c24d38b1ac3269ccb0d455e34162220935b2
+46,AGO,cases/case_046/AGO0.jpg,Before application of acetic acid,Not done,Case 046/AGO0.jpg,132526,afd770678b36425feb241b63a3e5feeb3d853f184fa2900cad7d8932038bbe6b
+46,AGO,cases/case_046/AGO1.jpg,After application of acetic acid,Not done,Case 046/AGO1.jpg,123833,0b915ecea7dd6aa4dc6c9cd416cae30f171416b1f82a9dc8408bcdb327cc459f
+47,ALF,cases/case_047/ALF0.jpg,Before application of acetic acid,Not done,Case 047/ALF0.jpg,153908,0fcfb50b41a062d571b3f26082a39ccc15078312049039815eadd4627a6d2777
+47,ALF,cases/case_047/ALF1.jpg,After application of acetic acid,Not done,Case 047/ALF1.jpg,146595,bfffca2a4f48ee5bab1f1ed92af603efa1fce3f9b58da202b5d67d7d2015ac06
+48,AOP,cases/case_048/AOP0.jpg,Before application of acetic acid,Not done,Case 048/AOP0.jpg,130942,3dcd80151fca6ca6ae95dc9c97a9f28e7a8212de053767da0fdfaa4c7bbfa240
+48,AOP,cases/case_048/AOP1.jpg,After application of acetic acid,Not done,Case 048/AOP1.jpg,155249,b67b7d742c8b488837c30dea4815eaa3d01bb569706fb375101ccf81f570323b
+49,AFK,cases/case_049/AFK0.jpg,Before application of acetic acid,Not done,Case 049/AFK0.jpg,140246,d5cf56c9412ae0cdff970f13d10bfdafdc1276bf0453e71991a2628d71f1aec0
+49,AFK,cases/case_049/AFK1.jpg,After application of acetic acid,Not done,Case 049/AFK1.jpg,142878,572b2d5b1a9ea991776735c77f8589d79e9803c9c671e78dc0814d06e871002a
+50,API,cases/case_050/API0.jpg,Before application of acetic acid,Not done,Case 050/API0.jpg,144432,5fc27ae977089b9f8cf8453adf83c55cc0b65ad0d9af7c3ffbf82a6ca5acb3a3
+50,API,cases/case_050/API1.jpg,After application of acetic acid,Not done,Case 050/API1.jpg,146255,7734c3cfe7f4a06069028f851d6e2367e4ae32d1967c4605f18384c6d35b7a5c
+51,AGA,cases/case_051/AGA0.jpg,Before application of acetic acid,Not done,Case 051/AGA0.jpg,147471,7193200f98af0a7aad62b8f69aa20cbe60bf20adf47bfafd3eb16bc8d9bd986f
+51,AGA,cases/case_051/AGA1.jpg,After application of acetic acid,Not done,Case 051/AGA1.jpg,144368,4ab7d8a794cbff1b42b3b1b43af5aa0c9baa1c5bd2bf2a3a5a6381a511eecb0e
+52,AMC,cases/case_052/AMC0.jpg,Before application of acetic acid,Not done,Case 052/AMC0.jpg,130144,13c633e98d02b2d02a582f562eb6be82cd985be5ac58a8835a189a8483c599f7
+52,AMC,cases/case_052/AMC1.jpg,After application of acetic acid,Not done,Case 052/AMC1.jpg,123023,162679d1f55ba031ea34362e9fb112c48d00ac2fc6baf341d658e0ac8c5caac8
+53,APB,cases/case_053/APB0.jpg,Before application of acetic acid,Not done,Case 053/APB0.jpg,139609,a88a59b244816b9240daebe187c17d406dec687538c93935228120e60db6b7b4
+53,APB,cases/case_053/APB1.jpg,After application of acetic acid,Not done,Case 053/APB1.jpg,125944,d73eb882c0a5ab4e29e0a73d9c0ba47cd97f4d74f3397c63a6baa3edcdb89654
+54,ALC,cases/case_054/ALC0.jpg,Before application of acetic acid,Not done,Case 054/ALC0.jpg,133346,506f29963885bee706c9932e188d8af3c44ecb21234401303e022517ee17763b
+54,ALC,cases/case_054/ALC1.jpg,After application of acetic acid,Not done,Case 054/ALC1.jpg,155851,f93ff6723b656df72ec056596dc01d4d7da26d38939bd3b19958f53ead8178a7
+55,AFL,cases/case_055/AFL0.jpg,Before application of acetic acid,Not done,Case 055/AFL0.jpg,145004,b605ca235633595e6bbedc320f08d1d9008e234dec36dcbf7a1a8e26447b17ea
+55,AFL,cases/case_055/AFL1.jpg,After application of acetic acid,Not done,Case 055/AFL1.jpg,145031,60091722b23ff9f23b05463d82ce7fb703665ece3a2705704b279d64ebcb151a
+56,APT,cases/case_056/APT0.jpg,Before application of acetic acid,Not done,Case 056/APT0.jpg,126741,102df101e3193ed492b296f8efbe9b9bd51e2b39a434ccfbaeb0d3bd46430396
+56,APT,cases/case_056/APT1.jpg,After application of acetic acid,Not done,Case 056/APT1.jpg,127823,9b6998c7eb28929c5400170026a6e2f5a35da5c03ddbb2a22a3d7bb73ad0db90
+57,APV,cases/case_057/APV0.jpg,Before application of acetic acid,Not done,Case 057/APV0.jpg,130561,bb325f44e9c63d0ce679cfd3e153814e978ad5f0e1ae5425c26ddf997778ff26
+57,APV,cases/case_057/APV1.jpg,After application of acetic acid,Not done,Case 057/APV1.jpg,142363,34e8ec3cc2570ebab9af56f4d63eceb94581854a232c54190cb602dfd267ca53
+58,ALU,cases/case_058/ALU0.jpg,Before application of acetic acid,Not done,Case 058/ALU0.jpg,152621,c5ee1c4f3dddd9655315febeca33dc73bdcfd6296374409fd6726e2a2bf9753e
+58,ALU,cases/case_058/ALU1.jpg,After application of acetic acid,Not done,Case 058/ALU1.jpg,149643,284a6a081aff1bddb640bd934d1c8dd9e581f356ed0de413f4e5f135745f819c
+59,AEG,cases/case_059/AEG0.jpg,Before application of acetic acid,Not done,Case 059/AEG0.jpg,133635,36eee29a317c3c6e4ff38763c662868d217cab03442f31a473210e4b4d3fa2d4
+59,AEG,cases/case_059/AEG1.jpg,After application of acetic acid,Not done,Case 059/AEG1.jpg,136044,a8ea0f9a9c88fb3ec7b511ba6ee3ef2eaebb616044f79ab48d8b6d285d5949f3
+60,ADL,cases/case_060/ADL0.jpg,Before application of acetic acid,Not done,Case 060/ADL0.jpg,258394,77b0f4188a13fbccd5ba782cef3928e1988670485160286138bafa1dfabfd63c
+60,ADL,cases/case_060/ADL1.jpg,After application of acetic acid,Not done,Case 060/ADL1.jpg,264898,8cdde1ef14e7e81374a94253ba5181bf57e9678cef6a7b8316a94c5f25dc77a7
+61,AEW,cases/case_061/AEW0.jpg,Before application of acetic acid,Not done,Case 061/AEW0.jpg,156969,3fabe82fa6987be2b24b61721e3bc3646ebf465feb1473cba1d618fa333bacff
+61,AEW,cases/case_061/AEW1.jpg,After application of acetic acid,Not done,Case 061/AEW1.jpg,173624,05bbe6cd5317100b86df3bfd3ff8fd62b74e1a6a6223b793cfc00d4aed0bc738
+62,AAW,cases/case_062/AAW0.jpg,Before application of acetic acid,Not done,Case 062/AAW0.jpg,89220,632d1a3dc049f4a22427c2381861663dab7d22f2df30be238fbb4212189b64f4
+62,AAW,cases/case_062/AAW1.jpg,After application of acetic acid,Not done,Case 062/AAW1.jpg,102966,857fa2a18fadf7cdd8e18d8feacdc7269d03cd569c4c3dea995bf770e03de656
+63,ACR,cases/case_063/ACR0.jpg,Before application of acetic acid,Not done,Case 063/ACR0.jpg,124283,4f573dff27f8672bb61f6c46011b914c20fd739f57ecc80708b25868db2261e8
+63,ACR,cases/case_063/ACR1.jpg,After application of acetic acid,Not done,Case 063/ACR1.jpg,128763,7ac8a96fd1a8167f31bbfb4fa11b106198b0d6b832320f8395583560719a5963
+64,ACJ,cases/case_064/ACJ0.jpg,Before application of acetic acid,Not done,Case 064/ACJ0.jpg,118530,5160cfdb4bf5b8820f41517a2f18f7d11c47570544f6779ae7219ca69ce00623
+64,ACJ,cases/case_064/ACJ1.jpg,After application of acetic acid,Not done,Case 064/ACJ1.jpg,146833,47606972a17ef55a753362fc15476cd86a755febbe671f759bad55f09a8d1f02
+65,AAT,cases/case_065/AAT0.jpg,Before application of acetic acid,Not done,Case 065/AAT0.jpg,134594,5562a48fad84a50ebaa07c977ed2a7258549fd7afdf4b5b12ffc07cbc9314f5b
+65,AAT,cases/case_065/AAT1.jpg,After application of acetic acid,Not done,Case 065/AAT1.jpg,165765,1981cb15cac38651635d9aba8062fcb62ef56d72102d424b81c7901b38fcebae
+66,ADI,cases/case_066/ADI0.jpg,Before application of acetic acid,Not done,Case 066/ADI0.jpg,150188,716b20d5074d1220398926915bf6d3551a6ff3e2b154b2a818b1a0596f12dd24
+66,ADI,cases/case_066/ADI1.jpg,After application of acetic acid,Not done,Case 066/ADI1.jpg,168567,6a33938e2e827a7fc2d3801fe480c71856e98180780db500928cd57de221a92d
+67,AAK,cases/case_067/AAK0.jpg,Before application of acetic acid,Not done,Case 067/AAK0.jpg,144348,7120178b047ce5e5623de6159a4ca1d517b33ae2d527a479acfc21ef2498a534
+67,AAK,cases/case_067/AAK1.jpg,After application of acetic acid,Not done,Case 067/AAK1.jpg,138450,cb8ab7abc39ca58ff271445226419510df411a0d6187bf740204998bb2fce6ec
+68,AEI,cases/case_068/AEI0.jpg,Before application of acetic acid,Not done,Case 068/AEI0.jpg,148518,b3475e5738df10fedef90f46f81b1d2a699d454b7eb6247a22e0435cc512d113
+68,AEI,cases/case_068/AEI1.jpg,After application of acetic acid,Not done,Case 068/AEI1.jpg,149724,4355caa3f320a227e6e45d39abeffde2238692d9dcedb5c2e3b72d618619857d
+69,ACB,cases/case_069/ACB0.jpg,Before application of acetic acid,Not done,Case 069/ACB0.jpg,152143,2a4126577a8d51011075d4058bd4a3ce2feacd2c2ffae59e5f9651a582128502
+69,ACB,cases/case_069/ACB1.jpg,After application of acetic acid,Not done,Case 069/ACB1.jpg,154835,1319288f449292ca49249c20f3680097a1ca051861f793e4d7ed13d125bbf67a
+70,ACV,cases/case_070/ACV0.jpg,Before application of acetic acid,Not done,Case 070/ACV0.jpg,154957,06b1c1bc5859faa2247ce6eb19c43a2586a2c1f45b32d89a45f90f88ae4e7a24
+70,ACV,cases/case_070/ACV1.jpg,After application of acetic acid,Not done,Case 070/ACV1.jpg,148580,e9aa71c3f988ddd60930dd7d443b03cabb300ad816c88d1df5c9abd8b0f85fb5
+71,ACN,cases/case_071/ACN0.jpg,Before application of acetic acid,Not done,Case 071/ACN0.jpg,128621,89f1fd1bd08f102e89752101d937ad0f483d3c8d5e55ae4427c70df490dff19f
+71,ACN,cases/case_071/ACN1.jpg,After application of acetic acid,Not done,Case 071/ACN1.jpg,159855,5ad4e238f71ba9abd9301552b93a52adc9c7efa89767e6517505ab072b61940f
+72,ABT,cases/case_072/ABT0.jpg,Before application of acetic acid,Not done,Case 072/ABT0.jpg,111546,20d8d3e2f821e9dfee5b490bf1e71c8e3c7a9a410cc6ad4ad6bcfcb825c4f7f7
+72,ABT,cases/case_072/ABT1.jpg,After application of acetic acid,Not done,Case 072/ABT1.jpg,107782,424110b7eacb26155ec8167c224751c3aecfa152d73add92f5bb959fca187968
+73,ACG,cases/case_073/ACG0.jpg,Before application of acetic acid,Not done,Case 073/ACG0.jpg,94956,1cc7bfff4c70c16cbfa38b65d7c6f4a3174e8138ee5c2302cef3af4e81f746b0
+73,ACG,cases/case_073/ACG1.jpg,After application of acetic acid,Not done,Case 073/ACG1.jpg,106609,87841cec823b4dfc88ce0d13eeaf4727adcd7c26b2d3abfadd13886271fd6437
+74,AAG,cases/case_074/AAG0.jpg,Before application of acetic acid,Not done,Case 074/AAG0.jpg,138913,340a3e1a1e428991b401e2197f99814d82acb43773b1cb8525225615a2092f44
+74,AAG,cases/case_074/AAG1.jpg,After application of acetic acid,Not done,Case 074/AAG1.jpg,130812,56c3cf881bebf75270a6a7c443e1a9cecaab8de6d8db905a95f9ee9bcacf31c7
+75,ADU,cases/case_075/ADU0.jpg,Before application of acetic acid,Normal,Case 075/ADU0.jpg,131130,d29f5ace31792faeb5f08eddbb2c0992a9ac8e82c570335b2a0ff69a8059a79d
+75,ADU,cases/case_075/ADU1.jpg,After application of acetic acid,Normal,Case 075/ADU1.jpg,166399,c8f338babb9fc5556c5cedb147db40b1f0be6c46ca4fb2caa3bf4ea3f304c481
+76,AEV,cases/case_076/AEV0.jpg,Before application of acetic acid,Not done,Case 076/AEV0.jpg,156090,b52324f923ae6b896b60381b34f8cb3501a979501415adac0d4ddc4471780b58
+76,AEV,cases/case_076/AEV1.jpg,After application of acetic acid,Not done,Case 076/AEV1.jpg,150030,025340d859a41271daa7f14e51c404cdbea2f9fb0fec1f30079fefc4250871fc
+77,ACH,cases/case_077/ACH0.jpg,Before application of acetic acid,Not done,Case 077/ACH0.jpg,123054,ad8f82ba3b4a163f2dfea41c482ca44bd7c864c410498c77b98c8bd0b37f3f90
+77,ACH,cases/case_077/ACH1.jpg,After application of acetic acid,Not done,Case 077/ACH1.jpg,155876,f5aab5bdbf1b42e0b3f4350c32d2b68cce0459ed07598ab88510220eb79c9a7c
+78,AEA,cases/case_078/AEA0.jpg,Before application of acetic acid,Not done,Case 078/AEA0.jpg,146220,341f6ab4956ff7fd4f900175ce14c10dc694472eb94a76704eb34e444f481c99
+78,AEA,cases/case_078/AEA1.jpg,After application of acetic acid,Not done,Case 078/AEA1.jpg,154095,c9903af269350649a54def443ff532aced5b49c9cff339b456aef36d9e8b7854
+79,ADP,cases/case_079/ADP0.jpg,Before application of acetic acid,Not done,Case 079/ADP0.jpg,101507,f094924b46e6a67f045b3e39985c6450d7beea4b74f4891f52b60a59b1cd6ced
+79,ADP,cases/case_079/ADP1.jpg,After application of acetic acid,Not done,Case 079/ADP1.jpg,107441,e9c73d57273fce443f1cbdb8154b7aad53f688899f8b328dfc0bf6db5d7f0d79
+80,ACI,cases/case_080/ACI0.jpg,Before application of acetic acid,Not done,Case 080/ACI0.jpg,121396,669ad28c8cbdd13f22d60d430587690878dbf46ecfab33639de3f26cf56cd3ed
+80,ACI,cases/case_080/ACI1.jpg,After application of acetic acid,Not done,Case 080/ACI1.jpg,137863,6a08ee0a2b2296722d3a60866f5d5bab30be932bf8bfb401e41c2da5afbd7850
+81,ACK,cases/case_081/ACK0.jpg,Before application of acetic acid,Not done,Case 081/ACK0.jpg,142748,ebbae006278585aa5110baa92eca41b73eea0e39d248bff67605ec990f89ed4d
+81,ACK,cases/case_081/ACK1.jpg,After application of acetic acid,Not done,Case 081/ACK1.jpg,135468,edbfb19f6407e0c7d14cad85c2e3f5863d49ab7af847c155665c8c76734f7621
+82,ACD,cases/case_082/ACD0.jpg,Before application of acetic acid,Not done,Case 082/ACD0.jpg,116940,c6b9bbdd5606ca1a332fe5db5e2942b3e397e6c9e0aded692fddb36d393e0f8f
+82,ACD,cases/case_082/ACD1.jpg,After application of acetic acid,Not done,Case 082/ACD1.jpg,140241,838197d8be851ddc29a9ce3d506019b41112bfdb39f9426b799128899c017460
+83,AAS,cases/case_083/AAS0.jpg,Before application of acetic acid,Not done,Case 083/AAS0.jpg,121910,ad49d726a695d46674111345b292e70cca31c7288e70c84d3b31e5259ee003fd
+83,AAS,cases/case_083/AAS1.jpg,After application of acetic acid,Not done,Case 083/AAS1.jpg,167727,a881a4d4a33900149d24d621a466e17cfd9a0a97ab0aa1ff960bd45998d3e73d
+84,ADW,cases/case_084/ADW0.jpg,Before application of acetic acid,Not done,Case 084/ADW0.jpg,142531,cc6ddf7ded5e0bc4f77c92ba8d7eb2bcc8be1a7e58169ef9c7cb2557235fce59
+84,ADW,cases/case_084/ADW1.jpg,After application of acetic acid,Not done,Case 084/ADW1.jpg,143646,d39742af126d023a6d08859a4c5db7286d0b96a4cadd054c55da5e16dc177f3d
+85,ABE,cases/case_085/ABE0.jpg,Before application of acetic acid,Not done,Case 085/ABE0.jpg,181936,d3d9d80989ddc2dfadcf3cb3d994183b28a1157884c02b934eb51c1cb11316b9
+85,ABE,cases/case_085/ABE1.jpg,After application of acetic acid,Not done,Case 085/ABE1.jpg,194070,f9ed14e050bced31f0e3f2cdc6df06052417e9c1f78180218d1246f6647de4f9
+86,ACY,cases/case_086/ACY0.jpg,Before application of acetic acid,Normal,Case 086/ACY0.jpg,137385,b8bebb74313ef9ee9befb6bb87aa69d97cd85af6e08eb3395aa23230bb993ea8
+86,ACY,cases/case_086/ACY1.jpg,After application of acetic acid,Normal,Case 086/ACY1.jpg,157122,bdfab9c998ed34814680c938804abe91e3f93fabadbc522f4a5774c8b75c9384
+87,AAA,cases/case_087/AAA0.jpg,Before application of acetic acid,Not done,Case 087/AAA0.jpg,246177,65bb087b7d9de123cea44f6fd7c456a8e1f105db5a25da2238170bf1ffd0206e
+87,AAA,cases/case_087/AAA1.jpg,After application of acetic acid,Not done,Case 087/AAA1.jpg,250676,ead4d296f36f1448d32d413b134b3711f12ec01e762343dbbfe611fd36f0b2d6
+88,ADK,cases/case_088/ADK0.jpg,Before application of acetic acid,LSIL-HPV changes,Case 088/ADK0.jpg,136341,73860c5ff5b36d94231975a6b7fb67db2772ab3cf2822d2166922d6b9ef625ac
+88,ADK,cases/case_088/ADK1.jpg,After application of acetic acid,LSIL-HPV changes,Case 088/ADK1.jpg,145335,2abf69be616a68ad7186c630fb44c8e3055ad7897172bce29de1a17c5f494ed1
+89,ADV,cases/case_089/ADV0.jpg,Before application of acetic acid,Not done,Case 089/ADV0.jpg,173172,6aabb08a8c958693c6ea1e5c7113526f10dc443ab84d227f5c5cf3e308ff4dd5
+89,ADV,cases/case_089/ADV1.jpg,After application of acetic acid,Not done,Case 089/ADV1.jpg,193090,dcb21382b5d9c951e018fb04c3fad1fda3bb965c0db34984fd1c8d90e9abdbea
+90,AAY,cases/case_090/AAY0.jpg,Before application of acetic acid,Not done,Case 090/AAY0.jpg,131435,c5e304fe6699bbb376e2d08f6968aaabd8b32befab83aa8385bcc6e4283727b0
+90,AAY,cases/case_090/AAY1.jpg,After application of acetic acid,Not done,Case 090/AAY1.jpg,113670,2344a7d3ae2658d18575d0b1eb0987c3a6fb9246ea9b48d6cd803aa4a3fc6c92
+91,ABD,cases/case_091/ABD0.jpg,Before application of acetic acid,Normal,Case 091/ABD0.jpg,131590,fb3d5c82db917f392b003865c7486c04c4fefe041f68e39d90db7a0e4305dd67
+91,ABD,cases/case_091/ABD1.jpg,After application of acetic acid,Normal,Case 091/ABD1.jpg,139252,18040b64ac574edb29081f085ca550d8bed3f267bbd937f0b7712c07e0e99288
+92,AEP,cases/case_092/AEP1.jpg,Before application of acetic acid,LSIL-HPV changes,Case 092/AEP1.jpg,67347,e452a2eb8a8fca2267806f8d8de01c540f8e82a1ae42180e0aee82194492f593
+92,AEP,cases/case_092/AEP0.jpg,After application of acetic acid,LSIL-HPV changes,Case 092/AEP0.jpg,61163,90902ff387e7bb74a3f0d690fc07606bb22e947f375ef27d3d57e0428274c653
+92,AEP,cases/case_092/AEP2.jpg,After application of Lugol’s iodine,LSIL-HPV changes,Case 092/AEP2.jpg,95120,15b2d9c336b830926dbf7db804dd904cd19d97f81034d743b6050182e2523353
+93,AJP,cases/case_093/AJP0.jpg,Before application of acetic acid,Not done,Case 093/AJP0.jpg,102452,360fa2c42de27dc36abe855a53d1cd71ec1f594cfa061fc8cc00b57d4f564291
+93,AJP,cases/case_093/AJP1.jpg,After application of acetic acid,Not done,Case 093/AJP1.jpg,115562,2bc3e11c93614f0d4c3ec668e5867f9d7090ac42c903304bd6c48a205abcc365
+94,ADO,cases/case_094/ADO0.jpg,Before application of acetic acid,Not done,Case 094/ADO0.jpg,161634,bd1a5f79aa051d23ef2233fba31a6c43922426319ea97b232dc7bbc9cce41fef
+94,ADO,cases/case_094/ADO1.jpg,After application of acetic acid,Not done,Case 094/ADO1.jpg,183661,fc9562979e26f4a0a5fdcf6a1d9018ee9c2d88ec3c04700726e6d2cfccd97856
+95,ACS,cases/case_095/ACS0.jpg,Before application of acetic acid,Not done,Case 095/ACS0.jpg,125168,db7160c6f63b6f40f806a7e17e197665dd75d63bafca031503c6ab63e42cac04
+95,ACS,cases/case_095/ACS1.jpg,After application of acetic acid,Not done,Case 095/ACS1.jpg,124550,2ed29722e33f32ce7b9b33b1f7789be00f93d67a28f8d831f3c7d00fbdb49e39
+96,ABH,cases/case_096/ABH0.jpg,Before application of acetic acid,Not done,Case 096/ABH0.jpg,143864,515eeb1701885d9be63674f7219a54b034fa6d252369b4499a6642dc70d4c8eb
+96,ABH,cases/case_096/ABH1.jpg,After application of acetic acid,Not done,Case 096/ABH1.jpg,145629,c993fdaae849d58fd64b68dec0f91f937ba3c407bca9d025818dd45a082b15e0
+97,AAD,cases/case_097/AAD0.jpg,Before application of acetic acid,Not done,Case 097/AAD0.jpg,124753,111c00c512e61724e645ca3f1ae58f03bebc5ea590482656677a0588a7d98dfc
+97,AAD,cases/case_097/AAD1.jpg,After application of acetic acid,Not done,Case 097/AAD1.jpg,160624,9348a78103b31e4d6ce42e12482d5c46d17113f6911228f2436a31b96ef23b08
+98,AAQ,cases/case_098/AAQ0.jpg,Before application of acetic acid,Normal,Case 098/AAQ0.jpg,101006,6882e22951559d82da6339fd6fce83608b8a17f0a5c72f399e3901e60080de46
+98,AAQ,cases/case_098/AAQ1.jpg,After application of acetic acid,Normal,Case 098/AAQ1.jpg,116800,cc2bb29cffaadd171a8f86302ba57315b68c73fb99aa4c1599fad9583018c0d2
+99,ABZ,cases/case_099/ABZ0.jpg,Before application of acetic acid,Normal,Case 099/ABZ0.jpg,145241,f76548d27d4453801bfa2acfaa9e94f0985c42b405d20b0d1918745732b5d059
+99,ABZ,cases/case_099/ABZ1.jpg,After application of acetic acid,Normal,Case 099/ABZ1.jpg,157486,cb3d8cf097eb96d61a2d1d0ae075e9c6a50f925f187491e6ab27617ad7a4573d
+100,AAZ,cases/case_100/AAZ0.jpg,Before application of acetic acid,Normal,Case 100/AAZ0.jpg,120043,03e69daac9b1e3e659a28bcbd97bcea3f975aa09a6a9df32c94d5557f06c514a
+100,AAZ,cases/case_100/AAZ1.jpg,After application of acetic acid,Normal,Case 100/AAZ1.jpg,134369,ea1eb95fd9a9ad0c930a900d9aff69cb73728e08e34b0b9fe12544aba7fdf962
+101,ABV,cases/case_101/ABV0.jpg,Before application of acetic acid,Normal,Case 101/ABV0.jpg,113827,5a10033a661e83d21ad328e107c8221d52e70a13ff4b35e9e386d8005d3592e2
+101,ABV,cases/case_101/ABV1.jpg,After application of acetic acid,Normal,Case 101/ABV1.jpg,104098,2b6818c3e555a0b26799c5fcd45f03bc819aa93af77c861661085815e7c63d83
+102,AJA,cases/case_102/AJA0.jpg,Before application of acetic acid,Normal,Case 102/AJA0.jpg,136729,4d6311225b417a2c4a409ea5f3a86f0b09dd141270f61739ac1452168f338d14
+102,AJA,cases/case_102/AJA1.jpg,After application of acetic acid,Normal,Case 102/AJA1.jpg,142388,f24e1f10db625544c5ae6495cf8b735034ca6777914132db34247ce262bc7d6e
+103,AEE,cases/case_103/AEE0.jpg,Before application of acetic acid,Normal,Case 103/AEE0.jpg,145665,6a67c1758bf52cddc9683d1a011cef6473f4823671e32afd96904eca554a5316
+103,AEE,cases/case_103/AEE1.jpg,After application of acetic acid,Normal,Case 103/AEE1.jpg,166629,113607120b3736979c43ccfcb2ba3de6b50f009f867bdc49d9c09a908de7cf29
+104,AER,cases/case_104/AER0.jpg,Before application of acetic acid,Normal,Case 104/AER0.jpg,135662,272031c36d7b6004508c97e05a90b422f3b3319800b0cb3c2c17bed42fad7c59
+104,AER,cases/case_104/AER1.jpg,After application of acetic acid,Normal,Case 104/AER1.jpg,165169,63fedf325f30c21fce0df96cf2918ebf298b52a9a95d01e33a4e9866554a73fd
+105,ABJ,cases/case_105/ABJ0.jpg,Before application of acetic acid,Not done,Case 105/ABJ0.jpg,176291,b59c9c2d9f45adb8c80df782ffe3dd5203f3038c985d26eba1b3c94cf3c2b92f
+105,ABJ,cases/case_105/ABJ1.jpg,After application of acetic acid,Not done,Case 105/ABJ1.jpg,196749,5c52213e562babd4886203b4a564f3cf0fefaafb345ef92e00c7e2db9518c8dd
+106,ACQ,cases/case_106/ACQ0.jpg,Before application of acetic acid,HSIL-CIN3,Case 106/ACQ0.jpg,74028,f95354ddd7c54a7cb2453fb06c063781fd8661c0bf6ea898c6b27a18097e5cc2
+106,ACQ,cases/case_106/ACQ1.jpg,After application of acetic acid,HSIL-CIN3,Case 106/ACQ1.jpg,90276,cde19542826a3234425bb7768034a9ac66e905052e36be1513c52ec808c925b4
+106,ACQ,cases/case_106/ACQ2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 106/ACQ2.jpg,57119,4055da824c539e985e7a686402ead8808564432e8db3cc71e2f0eac2861f037f
+107,ACC,cases/case_107/ACC0.jpg,Before application of acetic acid,HSIL-CIN3,Case 107/ACC0.jpg,74208,afdad713204459376a17a9ff1fed5a36b820e9a5acbad041ea75025373872129
+107,ACC,cases/case_107/ACC1.jpg,After application of acetic acid,HSIL-CIN3,Case 107/ACC1.jpg,66773,113dbe4e3ba754d7ee2fd6b3c5e8f16c146bde22debea8c2aea5e3102095b75e
+107,ACC,cases/case_107/ACC2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 107/ACC2.jpg,76182,1c4e9eaf975f027fbf0d3acfddac0a51972d12c97abc763a517dc99293835eec
+108,AAL,cases/case_108/AAL0.jpg,Before application of acetic acid,LSIL-CIN1,Case 108/AAL0.jpg,92626,26130ccea22ed02466b57fcf8df6e56361afa797bff6790465887163f4433625
+108,AAL,cases/case_108/AAL1.jpg,After application of acetic acid,LSIL-CIN1,Case 108/AAL1.jpg,110587,62eaa8a561087cb6e5a83ff71fd389a05e0657d0a1b7e8386a3ebfcb88611d19
+109,ABS,cases/case_109/ABS0.jpg,Before application of acetic acid,HSIL-CIN2,Case 109/ABS0.jpg,69076,158ceb43725af6ddbd88e9bb2eb9531335e66f8bf850e59d642536b9d426b070
+109,ABS,cases/case_109/ABS1.jpg,After application of acetic acid,HSIL-CIN2,Case 109/ABS1.jpg,67921,9e2a002ade63549a0d18ac5067a520cd2a997d9a71fc8024cd87f4a978ff3ac7
+109,ABS,cases/case_109/ABS2.jpg,After application of Lugol’s iodine,HSIL-CIN2,Case 109/ABS2.jpg,62132,1fca28ce7a59dd94b21cc3e937ca33420c8d9be61dfea11461e816b414b69e01
+110,AEO,cases/case_110/AEO0.jpg,Before application of acetic acid,Anterior lip: HSIL-CIN2; Posterior lip: LSIL-CIN1,Case 110/AEO0.jpg,49343,2e2346800d0a4c1406d6229b865fc06e7cd981e62b89f61d427c352fbdb59b28
+110,AEO,cases/case_110/AEO1.jpg,After application of acetic acid,Anterior lip: HSIL-CIN2; Posterior lip: LSIL-CIN1,Case 110/AEO1.jpg,62897,b765adfacfb07ad9ae144ab78a0ec6a73929a5c93b0a3cf5cee7d4355f18dc70
+110,AEO,cases/case_110/AEO2.jpg,After application of Lugol’s iodine,Anterior lip: HSIL-CIN2; Posterior lip: LSIL-CIN1,Case 110/AEO2.jpg,99800,72b184e258b914654629141fba8c6511abee659712cf53ea2c4a5edd9a43e02b
+111,ACU,cases/case_111/ACU0.jpg,Before application of acetic acid,HSIL-CIN2,Case 111/ACU0.jpg,66839,bfd0a1ff544d088a177048e84ea54c99f69c0dd984cc25aea8a0328c02f67e00
+111,ACU,cases/case_111/ACU1.jpg,After application of acetic acid,HSIL-CIN2,Case 111/ACU1.jpg,92307,7db464dd7e0c0631373b78f7e050ac9abb4914980159d73c78465f11a558e993
+111,ACU,cases/case_111/ACU2.jpg,After application of Lugol’s iodine,HSIL-CIN2,Case 111/ACU2.jpg,70060,e35e3aa2927bd77b245e31a64de6e4a39c57d547078bcba6d205f3f6d4dca71a
+112,AFB,cases/case_112/AFB0.jpg,Before application of acetic acid,HSIL-CIN3,Case 112/AFB0.jpg,73666,b07021d6348b7a7b606ff797eda0a98f67e796d1d6442ffa5f297d7cb0daf373
+112,AFB,cases/case_112/AFB1.jpg,After application of acetic acid,HSIL-CIN3,Case 112/AFB1.jpg,88122,16822516be5dfa4c86aab82609c69d94207cc0fcbd24765e4f1ee55f6f0bd879
+112,AFB,cases/case_112/AFB2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 112/AFB2.jpg,97857,0168ef0ed42708514cbe51497db14cde1ab5d5c37bfefe09a9fdc4d094108560
+113,ACO,cases/case_113/ACO0.jpg,Before application of acetic acid,HSIL-CIN2,Case 113/ACO0.jpg,66819,b0cfafde464a981d49e928721e9dc90ccb43d001c39ec142d0995b5064372363
+113,ACO,cases/case_113/ACO1.jpg,After application of acetic acid,HSIL-CIN2,Case 113/ACO1.jpg,68579,11c855aca918d6236355986393b1e97bc50b81f085c92a6cbed6b788470e8292
+113,ACO,cases/case_113/ACO2.jpg,After application of Lugol’s iodine,HSIL-CIN2,Case 113/ACO2.jpg,82040,c4aea013cb81437ed97937af2f41d2bd710ff68622adfe0e6645f7741fdfa360
+114,AED,cases/case_114/AED0.jpg,Before application of acetic acid,HSIL-CIN3,Case 114/AED0.jpg,67823,d49c44205665e90dd9fd30050d0309c12595c3f93a80f7920075c81520d072e5
+114,AED,cases/case_114/AED1.jpg,After application of acetic acid,HSIL-CIN3,Case 114/AED1.jpg,92313,cc3b719f92cae9f2a4842d76f79d60e621a0511afba589c65c7282b063c390a2
+114,AED,cases/case_114/AED2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 114/AED2.jpg,92694,f20b1cbd242f4f035b638fedebff9c70b15ffcb249360748511042a35d3d68d8
+115,ADC,cases/case_115/ADC0.jpg,Before application of acetic acid,Microinvasive carcinoma,Case 115/ADC0.jpg,87155,0f3cb1ba084e66d5d2ddbffcd5280d05ab2a966bfa74b1c1e0498da2740b58f6
+115,ADC,cases/case_115/ADC1.jpg,After application of acetic acid,Microinvasive carcinoma,Case 115/ADC1.jpg,100993,7a2f6a0fdb745fd982ded59ea51063ba71ec48d72eb303b0b96dfaa1fe1fa64c
+115,ADC,cases/case_115/ADC2.jpg,After application of acetic acid,Microinvasive carcinoma,Case 115/ADC2.jpg,90524,55d0b9f15a0acf732259166ef7e3ab92d326f176ee716ca155bde309e31de651
+115,ADC,cases/case_115/ADC3.jpg,After application of Lugol’s iodine,Microinvasive carcinoma,Case 115/ADC3.jpg,96270,688c3bedc575c4d23a480382a7899fb9ec918f97feb486df859d11c1b14f1265
+116,ADB,cases/case_116/ADB0.jpg,Before application of acetic acid,HSIL-CIN3,Case 116/ADB0.jpg,80855,d0aebe0d64c92b1a84b860b7defb18bc472f7f95af161465a76e942351d4ae00
+116,ADB,cases/case_116/ADB1.jpg,After application of acetic acid,HSIL-CIN3,Case 116/ADB1.jpg,80179,05e9f0dea5ce2693af4d1d7922c55503d6e4f5d858b8d05dc8115aeb61a16121
+117,ABC,cases/case_117/ABC0.jpg,Before application of acetic acid,HSIL-CIN2,Case 117/ABC0.jpg,64481,691698e3da72686ea47874f33f426b56e029f6c33fb082f3a52cbc65d201edbd
+117,ABC,cases/case_117/ABC1.jpg,After application of acetic acid,HSIL-CIN2,Case 117/ABC1.jpg,55748,7a194bda4831880befcbb459bfedf15c28bdd5cb6e55eea9c1c162e8f3c9bfed
+117,ABC,cases/case_117/ABC2.jpg,After application of Lugol’s iodine,HSIL-CIN2,Case 117/ABC2.jpg,73869,0bf01c409b3f6be78c99545d7460e4137ed2985a7ec21c73f9463f84d3cd6d98
+118,ABY,cases/case_118/ABY0.jpg,Before application of acetic acid,HSIL-CIN3,case 118/ABY0.jpg,75938,8d43ae0b86973822c62be26c431e2bebd8e552fd5351a0ac6872541e81f857ed
+118,ABY,cases/case_118/ABY1.jpg,After application of acetic acid,HSIL-CIN3,case 118/ABY1.jpg,87898,9464e1608a4f137ba78759b61f7e43c1e9adc139a77ba68b8356003b16e2d225
+118,ABY,cases/case_118/ABY2.jpg,After application of Lugol’s iodine,HSIL-CIN3,case 118/ABY2.jpg,70152,1d52822f03dac6b1448790690f9f3dcc351e245f96ccf5e4a1f1c2e782c36e41
+119,ABB,cases/case_119/ABB0.jpg,Before application of acetic acid,HSIL-CIN2,Case 119/ABB0.jpg,65047,94491a2a6235ce4921e4f676ac71ce674bc3d1af87f42238f9828145e7b4fbf8
+119,ABB,cases/case_119/ABB1.jpg,After application of acetic acid,HSIL-CIN2,Case 119/ABB1.jpg,69982,1c8d70be880b30c996f89c03192fba12075c6c472d2aa7a6f273d1e4970d957b
+119,ABB,cases/case_119/ABB2.jpg,After application of Lugol’s iodine,HSIL-CIN2,Case 119/ABB2.jpg,78722,6206b3b01f30e98b1422e69bbecd669709a15e417cb312f6795221323dbea687
+120,ACZ,cases/case_120/ACZ0.jpg,Before application of acetic acid,HSIL-CIN3,Case 120/ACZ0.jpg,64616,185bdae2f1e83cee45b369973573f4f90fa94d15d52460066372126f4053e220
+120,ACZ,cases/case_120/ACZ1.jpg,After application of acetic acid,HSIL-CIN3,Case 120/ACZ1.jpg,70947,499c4df1223ad7c576d30c1655b260686189b2bb14ebfa5d277bf426d40dc976
+120,ACZ,cases/case_120/ACZ2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 120/ACZ2.jpg,85117,cdbb7cb92a3506f37b179071fb1e461516df8c25f9d362b24f621afbe984a638
+121,ADM,cases/case_121/ADM0.jpg,Before application of acetic acid,LSIL-HPV changes,Case 121/ADM0.jpg,74469,fb75b1680d13cba4122e9e52da6ffd974ea443afc29d0cbf2384b82664f3671a
+121,ADM,cases/case_121/ADM1.jpg,After application of acetic acid,LSIL-HPV changes,Case 121/ADM1.jpg,67518,6c9130e3339feef3a1595946b1a024a5e02d2fcdb9659c49be4a2a7a1001f9c7
+121,ADM,cases/case_121/ADM2.jpg,After application of Lugol’s iodine,LSIL-HPV changes,Case 121/ADM2.jpg,79997,00814d0f5f024c33cced55648b64511b032480586f5486fb38c6f1e839f1f97d
+122,ABL,cases/case_122/ABL0.jpg,Before application of acetic acid,HSIL-CIN3,Case 122/ABL0.jpg,67874,98104f2ddf6a92741e144830550c12a50c1e1ce8e0f0f6d1d16126d8be789813
+122,ABL,cases/case_122/ABL1.jpg,After application of acetic acid,HSIL-CIN3,Case 122/ABL1.jpg,72521,f361eeb9f3e3fdada60742b45e86987da6969e3ad8b9b6c511638d069844976f
+122,ABL,cases/case_122/ABL2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 122/ABL2.jpg,80518,dc3115c46c7f79bae3e6af1dd7914e709c78602d0880d7c25300a8ca3f1b4ca7
+123,ABU,cases/case_123/ABU0.jpg,Before application of acetic acid,HSIL-CIN3,Case 123/ABU0.jpg,93389,99af1b04b51b6cb89dac3847fe534a0357a3dcbb1d40dccbdb78227b059172c6
+123,ABU,cases/case_123/ABU1.jpg,After application of acetic acid,HSIL-CIN3,Case 123/ABU1.jpg,87931,83061459b2a8d672d25dcab4c288145780bbd7ce0d38de44f05a58a2936493b6
+123,ABU,cases/case_123/ABU2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 123/ABU2.jpg,91124,ef452648a05c13d3f33d07ab041e64b49facf08bf3f3d121a67f66214a815512
+124,AAE,cases/case_124/AAE0.jpg,Before application of acetic acid,HSIL-CIN3,Case 124/AAE0.jpg,73907,b05cf43e5b3a67749408184442ab5e3d1c47dd9e2987b3a4ccfff9c12f5570ac
+124,AAE,cases/case_124/AAE1.jpg,After application of acetic acid,HSIL-CIN3,Case 124/AAE1.jpg,92489,d8e9a515b885802561ea6e50ff9473a0ed3098e6f7a16db1d70ea19272c96de1
+124,AAE,cases/case_124/AAE2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 124/AAE2.jpg,80600,078b679110ffbe59d2591a02b3af93fd29ea38612daa51f120e07229deca0408
+125,ABW,cases/case_125/ABW0.jpg,Before application of acetic acid,HSIL-CIN3,Case 125/ABW0.jpg,59144,0a2f6a807cf97d6bd9e4c831cb8f4139b854a90f7d828958966ffc37ad01b6e1
+125,ABW,cases/case_125/ABW1.jpg,After application of acetic acid,HSIL-CIN3,Case 125/ABW1.jpg,106548,0ffc2f4503e2007da7b4872bfb3ae06907b3b913236ff70b77f33a636ffb8817
+126,ACL,cases/case_126/ACL0.jpg,Before application of acetic acid,HSIL-CIN2,Case 126/ACL0.jpg,100480,9f5a1d2ce793314442da9d475629f8de2a8baaa5a4f09225ec136c5bce9fdf79
+126,ACL,cases/case_126/ACL1.jpg,After application of acetic acid,HSIL-CIN2,Case 126/ACL1.jpg,86782,039662885193afb41b5a597ce16214e170834a0a120d16b3dd03771c5d35fc72
+126,ACL,cases/case_126/ACL2.jpg,After application of Lugol’s iodine,HSIL-CIN2,Case 126/ACL2.jpg,76445,ff88a1c1ba1812080dfb95f64b8dafb3e092cfc8afd6e8ce879ea8f35a87dfee
+127,ABM,cases/case_127/ABM0.jpg,Before application of acetic acid,Posterior lip: HSIL-CIN3; Anterior lip: normal,Case 127/ABM0.jpg,89736,03d1a9314bd54e9777f23787e2cdd362422dca136013308138c7af30eb5df40d
+127,ABM,cases/case_127/ABM1.jpg,After application of acetic acid,Posterior lip: HSIL-CIN3; Anterior lip: normal,Case 127/ABM1.jpg,122911,a85032e6066b1f794c6194fd1b9bce46e6894aff2a8f8fe70255ce5ffedeeeef
+128,ABA,cases/case_128/ABA0.jpg,Before application of acetic acid,HSIL-CIN3,Case 128/ABA0.jpg,104391,853b4942e53e5b33efb9454c99a000f9dcadb8b5e1b9555270eb3cd8ce3d9682
+128,ABA,cases/case_128/ABA1.jpg,After application of acetic acid,HSIL-CIN3,Case 128/ABA1.jpg,100463,5f615ae3cae4db5d2f93db30a8347e38459d5733dbeaf958d2fb73ab99c825ac
+128,ABA,cases/case_128/ABA2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 128/ABA2.jpg,84325,a23e7198782587690521b4cbd7556a20875cd37e438d5b76d463aee103ba8e42
+129,AEN,cases/case_129/AEN0.jpg,Before application of acetic acid,HSIL-CIN3,Case 129/AEN0.jpg,82101,86fd1c64c8d2be866a692e144e7e9b8881b8a8fadcb1f8ff6e039a5f22a34e14
+129,AEN,cases/case_129/AEN1.jpg,After application of acetic acid,HSIL-CIN3,Case 129/AEN1.jpg,86813,dcbcc0dbf197f8f46196553e93cc0b7fbbbc59a5fdc3113149967590b19c6c7a
+129,AEN,cases/case_129/AEN2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 129/AEN2.jpg,77901,2a55c5bb9b1273ccdac450e75d2e7c4f861b35fcdf18c9145ce282eb7cf9b2a8
+130,ACX,cases/case_130/ACX0.jpg,Before application of acetic acid,HSIL-CIN3,Case 130/ACX0.jpg,90790,27bc0cf785dd7091797c8aadf5fc3eb195ff297b5e03dcb937b0c908cf535ff3
+130,ACX,cases/case_130/ACX1.jpg,After application of acetic acid,HSIL-CIN3,Case 130/ACX1.jpg,101053,1b4ce028ecf22189becab2a03a138f32de534700c0f1af51043b231e55eb9669
+130,ACX,cases/case_130/ACX2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 130/ACX2.jpg,119696,aa9e87a32d8ac8242aba2079036ddc3d56492ddd7b124de32ce364a5307a01a5
+131,ADJ,cases/case_131/ADJ0.jpg,Before application of acetic acid,Microinvasive squamous cell carcinoma,Case 131/ADJ0.jpg,83023,4422b50eae1c601301cd5f6aa46da0c4fd3ea47b66b9eb236a38571282f84aaa
+131,ADJ,cases/case_131/ADJ1.jpg,After application of acetic acid,Microinvasive squamous cell carcinoma,Case 131/ADJ1.jpg,87396,07ce8a131bc91fa0fbe633e272e118fe7712e706f6e63f964a37409218bbceb3
+132,AAO,cases/case_132/AAO0.jpg,Before application of acetic acid,Posterior lip: LSIL-HPV changes; Anterior lip: Normal,Case 132/AAO0.jpg,69674,b098102f4a16e95515973886ad0b2c71b55f805eef7f57771c02bba029dcbcdd
+132,AAO,cases/case_132/AAO1.jpg,After application of acetic acid,Posterior lip: LSIL-HPV changes; Anterior lip: Normal,Case 132/AAO1.jpg,69542,0351c07f79f28e902f3cd34fe9e82affd5ff2d3e1f8596cc52c5c4e15c9f9c48
+132,AAO,cases/case_132/AAO2.jpg,After application of Lugol’s iodine,Posterior lip: LSIL-HPV changes; Anterior lip: Normal,Case 132/AAO2.jpg,99046,b10dc252898a37ef8f15edd695f7c231f8018677042e56ea5ca73e98650e87f7
+133,ADQ,cases/case_133/ADQ0.jpg,Before application of acetic acid,Posterior lip: LSIL-CIN1; Anterior lip: LSIL-HPV changes,Case 133/ADQ0.jpg,138882,28aadc61808a049a7c0a7fdd397bad47e9bdaf82bcbe663dce4d59c09303c88d
+133,ADQ,cases/case_133/ADQ1.jpg,After application of acetic acid,Posterior lip: LSIL-CIN1; Anterior lip: LSIL-HPV changes,Case 133/ADQ1.jpg,156618,75e1c01fea898c26cc456f1006de9f1f163c88780c8a23f098ad0cb646744ffd
+133,ADQ,cases/case_133/ADQ2.jpg,After application of acetic acid,Posterior lip: LSIL-CIN1; Anterior lip: LSIL-HPV changes,Case 133/ADQ2.jpg,134007,cf680a30a2d8161924c6bf7fe18ca7a801f079700a0e6d6969168b3aad48b24f
+134,ABO,cases/case_134/ABO0.jpg,Before application of acetic acid,HSIL-CIN3,Case 134/ABO0.jpg,67782,cc4d171aac15bf3dca9252995785e30eee0c57dda947f034ce27bf2375c06d3b
+134,ABO,cases/case_134/ABO1.jpg,After application of acetic acid,HSIL-CIN3,Case 134/ABO1.jpg,89899,8ee15a6312186335dc587a577e219ae8d1636d5e3561e05952be0fae245d0ed1
+134,ABO,cases/case_134/ABO2.jpg,After application of Lugol’s iodine,HSIL-CIN3,Case 134/ABO2.jpg,85360,ff8090851c368b2451b4ac408bbdb46f3c62bc7adde775e0a3d39928511f6a4f
+135,AEJ,cases/case_135/AEJ0.jpg,Before application of acetic acid,LSIL-CIN1,Case 135/AEJ0.jpg,69783,2851710212084b8ef3c39d4f21db88508695306601aa6000af8f824650f7f4df
+135,AEJ,cases/case_135/AEJ1.jpg,After application of acetic acid,LSIL-CIN1,Case 135/AEJ1.jpg,71497,7da731846d24c2e62929d6c6c4f86b3f0a02b208efdb9b1a33b96ab38a9ab82c
+135,AEJ,cases/case_135/AEJ2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 135/AEJ2.jpg,104675,536c9b1ff685018d830cdd10452c77d2f3a2eefd64e43d62818c4b57069138d9
+136,AES,cases/case_136/AES0.jpg,Before application of acetic acid,LSIL-CIN1,Case 136/AES0.jpg,72753,b561888a28442f90f0ba29eeb2918c11bf57a5e15088ddd8e285cbca37dd4207
+136,AES,cases/case_136/AES1.jpg,After application of acetic acid,LSIL-CIN1,Case 136/AES1.jpg,91779,00207b59d1c189403927aabe0f40143e33b425e4dcf3a88d9d16ebe91552d913
+136,AES,cases/case_136/AES2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 136/AES2.jpg,92351,d2be8f49166c9c9bd0896613e7523e9aadf58e7ac04b6150b7a9d4edfd43bf15
+137,AAU,cases/case_137/AAU0.jpg,Before application of acetic acid,LSIL-CIN1,Case 137/AAU0.jpg,99491,7e506280972df615052e06f6d9107a78f0262b5eadeedd2d754188ecf3cc3cd0
+137,AAU,cases/case_137/AAU1.jpg,After application of acetic acid,LSIL-CIN1,Case 137/AAU1.jpg,113713,479be3edd419ca86db5943e50f04993b593f27ba0b6d1742180cd42f8c8b496a
+138,ADR,cases/case_138/ADR0.jpg,Before application of acetic acid,Anterior lip (10 o’clock): LSIL-CIN1,Case 138/ADR0.jpg,79409,7498938da7b0ff435950af9cae79d6ff89cbf76a5eb193f6e83de20e86cc3922
+138,ADR,cases/case_138/ADR1.jpg,After application of acetic acid,Anterior lip (10 o’clock): LSIL-CIN1,Case 138/ADR1.jpg,86480,608a4520b4e04151681b6d9d564512d4c55d0490495b48519dbbe2147b279cfe
+138,ADR,cases/case_138/ADR2.jpg,After application of Lugol’s iodine,Anterior lip (10 o’clock): LSIL-CIN1,Case 138/ADR2.jpg,107864,617afee76032625f4d5cca4391e5ee47a90cce130c4db0218b71f0f00f27883c
+139,ACM,cases/case_139/ACM0.jpg,Before application of acetic acid,LSIL-CIN1,Case 139/ACM0.jpg,57969,e6e85e4326125fbc1b2a4595a974dd103767d3ada413d101b5bde156a5c8487b
+139,ACM,cases/case_139/ACM1.jpg,After application of acetic acid,LSIL-CIN1,Case 139/ACM1.jpg,68669,2ce6dd3436ba2cc27e8e02b9f58ab21153da769847604cbd350dffac2c6a15b1
+139,ACM,cases/case_139/ACM2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 139/ACM2.jpg,76223,dbbdae2d70775f114877c404b39d1d8cd1b0d2e366876ed16fa977c16961ef40
+140,ACP,cases/case_140/ACP0.jpg,Before application of acetic acid,Normal,Case 140/ACP0.jpg,84779,bb94d4c4a57ea9978484dd5d4bfa7519eb596eca66a8dd6db095766edc65f792
+140,ACP,cases/case_140/ACP1.jpg,After application of acetic acid,Normal,Case 140/ACP1.jpg,115262,191921cee57228af9743a6fca7aaea6609d65a8249ab3aa29a42fd4f6101f9a3
+140,ACP,cases/case_140/ACP2.jpg,After application of acetic acid,Normal,Case 140/ACP2.jpg,91399,9f842ca7c1f1d42d3d41ad39ea5d0200f49294434489177540d884285c818ae6
+141,AEL,cases/case_141/AEL0.jpg,Before application of acetic acid,Normal,Case 141/AEL0.jpg,66792,41866ba55c580b51225bc2271fbf719084a4784483843b98ff6d8d8547538603
+141,AEL,cases/case_141/AEL1.jpg,After application of acetic acid,Normal,Case 141/AEL1.jpg,69236,e9c848eb3c851a4e408e6e7a002fd702a3f5db96bc83ef9c2b907a83a1e9dd45
+141,AEL,cases/case_141/AEL2.jpg,After application of Lugol’s iodine,Normal,Case 141/AEL2.jpg,69137,8cf7f99e55b8956670ad02fd5cb3193c63d4a1f5c1f1069bb44e7b036409b1dd
+142,ACF,cases/case_142/ACF0.jpg,Before application of acetic acid,LSIL-CIN1,Case 142/ACF0.jpg,91051,57c6876b5ba7d91f44fb4f4a429689727309bd6aea05303f3166a5d4c2b7b114
+142,ACF,cases/case_142/ACF1.jpg,After application of acetic acid,LSIL-CIN1,Case 142/ACF1.jpg,85434,3c6e096f22853bd199751d8c4bfa6d828cb3dc85d019f0ecebb0c23dfa38ad71
+142,ACF,cases/case_142/ACF2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 142/ACF2.jpg,89800,99fcd7c53c9da2950d422bdc3cc863891bf50a2559a680c2eff4f306d0aabc69
+143,AAX,cases/case_143/AAX0.jpg,Before application of acetic acid,LSIL-CIN1,Case 143/AAX0.jpg,74194,1604d13cbed7d24bc8716747bf80b37b579e3d41104fd24073b5a7cc666a1c9a
+143,AAX,cases/case_143/AAX1.jpg,After application of acetic acid,LSIL-CIN1,Case 143/AAX1.jpg,80160,ae00bba94f2f175c6c1a32d365e3f0ca7e3ff7985c6a3923982ca8dd050efd26
+143,AAX,cases/case_143/AAX2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 143/AAX2.jpg,92195,1c02c40b0fe31f071b7e73445d40ab056b822aeb06e457d65a912830ef513a58
+144,ADA,cases/case_144/ADA0.jpg,Before application of acetic acid,LSIL-CIN1,Case 144/ADA0.jpg,83426,25c2c56cdcf0c678a4e70b3d6f5b4602e852a8ab109cdc61aac19df528ce697d
+144,ADA,cases/case_144/ADA1.jpg,After application of acetic acid,LSIL-CIN1,Case 144/ADA1.jpg,79504,ff060747915c514f29a999b116d55f1cdfbfd185d06600c5590b9ac474ed4026
+144,ADA,cases/case_144/ADA2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 144/ADA2.jpg,85120,2018fe63741649000432dec8cf6423916965a7789737523a8a0a63e6c8545864
+145,AAV,cases/case_145/AAV0.jpg,Before application of acetic acid,LSIL-CIN1,Case 145/AAV0.jpg,99853,6927fc0c2424c664d8d512ecb77a7fcb986a91cbe62a10668843711eb9119ddf
+145,AAV,cases/case_145/AAV1.jpg,After application of acetic acid,LSIL-CIN1,Case 145/AAV1.jpg,115899,e813cc44cc447403f556d051b681fdcd444bdca66c527d9bda56d48c4e5a3704
+146,AEC,cases/case_146/AEC0.jpg,Before application of acetic acid,LSIL-CIN1,Case 146/AEC0.jpg,50560,627cc50efea1d2cbcf7fbc8ee72752f25372a2ed74fa2019cea75213c21ed56f
+146,AEC,cases/case_146/AEC1.jpg,After application of acetic acid,LSIL-CIN1,Case 146/AEC1.jpg,60274,62d2f38ab1478f7424aa1fbb61d16f54890dbed744705df31ab986011da6e59e
+146,AEC,cases/case_146/AEC2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 146/AEC2.jpg,62430,1203192107745994d8700fb05b53b8e582ac049310757ab6d37ef12c6b3390f4
+147,AEF,cases/case_147/AEF0.jpg,Before application of acetic acid,LSIL-CIN1,Case 147/AEF0.jpg,59408,d5189fce870af000c8b35521fee53c2ca287e3cea76499a4bee722bf86f54a8e
+147,AEF,cases/case_147/AEF1.jpg,After application of acetic acid,LSIL-CIN1,Case 147/AEF1.jpg,61412,014d156e9f12d60cc52ae1a10f7f3c7d7c4705ca314a0c21d88bf73a3560f9e4
+148,AAB,cases/case_148/AAB0.jpg,Before application of acetic acid,LSIL-HPV changes,Case 148/AAB0.jpg,90437,bb8b0a98096f91b6c1f2c24c092bfbecdec3c5886b5b9b8e488a412d7602e9e6
+148,AAB,cases/case_148/AAB1.jpg,After application of acetic acid,LSIL-HPV changes,Case 148/AAB1.jpg,108903,1b47b213edd37b51ace2849d7b4f743fde5d5c52352c0c879869544380471444
+149,AAI,cases/case_149/AAI0.jpg,Before application of acetic acid,LSIL-HPV changes,Case 149/AAI0.jpg,113495,a85d442e69c9b66f6807c6b2e569ae481eff242e30ca45777fe446bc4e9ea0b6
+149,AAI,cases/case_149/AAI1.jpg,After application of acetic acid,LSIL-HPV changes,Case 149/AAI1.jpg,108091,5a089c023fcbd7c3af90d11710fa391eee786ca7dab3dee6ff4da106d974b49c
+150,ADT,cases/case_150/ADT0.jpg,Before application of acetic acid,LSIL-CIN1,Case 150/ADT0.jpg,55556,e1eb8876e00246c0c7761fc1826b7595fee18a1daf2d0c6c339edf7d6c4c65ad
+150,ADT,cases/case_150/ADT1.jpg,After application of acetic acid,LSIL-CIN1,Case 150/ADT1.jpg,57534,028ed9234a8853509658d39d5bf13d7de3b5aad05faeb0ce2149202128ea4aa3
+150,ADT,cases/case_150/ADT2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 150/ADT2.jpg,65691,392d94f9bf8de81a4a5c8012469ae101904f6020b7a255732287cb657336bf4e
+151,ABQ,cases/case_151/ABQ0.jpg,Before application of acetic acid,LSIL-CIN1,Case 151/ABQ0.jpg,78960,02f28ed2c7fd4e8fe1142df9f0d222d863b003a7dcdb2c8ab1f5b128cc471c08
+151,ABQ,cases/case_151/ABQ1.jpg,After application of acetic acid,LSIL-CIN1,Case 151/ABQ1.jpg,83829,bacbfa60273bbb6fb5e81311493ae13273e816b3f0a4c7593b362332dbc0d594
+151,ABQ,cases/case_151/ABQ2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 151/ABQ2.jpg,75690,a9f5715bcc283cb5731acdf31edde6b1830f20a670f5cdeb75d39c13de3901b5
+152,ACT,cases/case_152/ACT0.jpg,Before application of acetic acid,LSIL-CIN1,Case 152/ACT0.jpg,59073,13db31388273e0953977231625025d9a23896f7bc86dce2397db25a9d065e01e
+152,ACT,cases/case_152/ACT1.jpg,After application of acetic acid,LSIL-CIN1,Case 152/ACT1.jpg,85029,a210a928dffbaf84dc8ec1233bb2d4b87ec7352f398eec7432390bd7f47f6466
+152,ACT,cases/case_152/ACT2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 152/ACT2.jpg,80887,89635e8b36713e02a32c8dc72cf3a0c547ee789628a838442afecfc77d6ebd3c
+153,ACA,cases/case_153/ACA0.jpg,Before application of acetic acid,LSIL-CIN1,Case 153/ACA0.jpg,72800,e198f854449e5dbdae2eb1a3c6d24427f97c0e58072612602850a4afb4992d84
+153,ACA,cases/case_153/ACA1.jpg,After application of acetic acid,LSIL-CIN1,Case 153/ACA1.jpg,72002,b2d40785333246ff4231f5e1397a0ed646c9cbcdf33298e549c8e4c8a20ba566
+153,ACA,cases/case_153/ACA2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 153/ACA2.jpg,71962,0a4e6ca11951d9b224690fd15e0a4123e7baf4695c51929a75d6cb34c8180a80
+154,AEH,cases/case_154/AEH0.jpg,Before application of acetic acid,LSIL-HPV changes,Case 154/AEH0.jpg,58918,6d71ff01ec5a66808ad3e50f0c80deca6ecd5178349c30786c8a5b9335266580
+154,AEH,cases/case_154/AEH1.jpg,After application of acetic acid,LSIL-HPV changes,Case 154/AEH1.jpg,96122,c6f596f5fc4da6111ed9249bd636a5f9fa262713abfe6888b63704b2dec3c61a
+154,AEH,cases/case_154/AEH2.jpg,After application of Lugol’s iodine,LSIL-HPV changes,Case 154/AEH2.jpg,71877,02692e877c9c91692ecb50b0b8bac0fe29b4c681376ff24350715c4d4ba70837
+155,AAM,cases/case_155/AAM0.jpg,Before application of acetic acid,Normal,Case 155/AAM0.jpg,76962,1234c72ea63aa610d3cb4a6c732a1e9975af809abb6f0fe1e1c6cce695974030
+155,AAM,cases/case_155/AAM1.jpg,After application of acetic acid,Normal,Case 155/AAM1.jpg,77155,1a1d035e4664719c9ff3c7f88e3607cbae11ba672dd56ea8cc2e28219da0779f
+155,AAM,cases/case_155/AAM2.jpg,After application of Lugol’s iodine,Normal,Case 155/AAM2.jpg,90743,f30decdee9a22921798b12a5f5945744ead0a6dce1ebec98b50def41aadeb6c2
+156,ADD,cases/case_156/ADD0.jpg,Before application of acetic acid,LSIL-CIN1,Case 156/ADD0.jpg,165573,927618b2b6b739b5955a2dced9546b676f0580305c425d4603b6f0ef52764044
+156,ADD,cases/case_156/ADD1.jpg,After application of acetic acid,LSIL-CIN1,Case 156/ADD1.jpg,164820,291ff67618cc965255756c3b80032cf9e3de40b911ea5a18ac61870f9cd1f58d
+157,ADN,cases/case_157/ADN0.jpg,Before application of acetic acid,LSIL-CIN1,Case 157/ADN0.jpg,102575,ab1a2801c190f44a6d9f0e15b2a388d131f2d8bc65a56cee346602fe99803084
+157,ADN,cases/case_157/ADN1.jpg,After application of acetic acid,LSIL-CIN1,Case 157/ADN1.jpg,77333,e77adfb4f2123aeb8f1acb57d46e41fa71ce3e1ec71a911392bae5d250904701
+157,ADN,cases/case_157/ADN2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 157/ADN2.jpg,93596,dddad2f9b4c630a625ba45dd312dd83c197650c3cef26523a48da776eac41a8d
+158,ACW,cases/case_158/ACW0.jpg,Before application of acetic acid,Normal,Case 158/ACW0.jpg,94183,d992a61fc54a2f5c2e087516f5854d10c4600260400ee74017d475f5071bcd78
+158,ACW,cases/case_158/ACW1.jpg,After application of acetic acid,Normal,Case 158/ACW1.jpg,91340,bd2d295a5f25a15384b499064f3377c15fdccd74bb9a09aace214dcf7c8314fa
+159,AEQ,cases/case_159/AEQ0.jpg,Before application of acetic acid,LSIL-CIN1,Case 159/AEQ0.jpg,94985,149d936e5639e7d0707e85b9dabb14bc0e256ada27d2eba8088901db2204cd89
+159,AEQ,cases/case_159/AEQ1.jpg,After application of acetic acid,LSIL-CIN1,Case 159/AEQ1.jpg,108054,7dae5ae862cbff8f9d0ad875051e388ebfaa5d4a560b751fb32697b05af1b126
+160,ADX,cases/case_160/ADX0.jpg,Before application of acetic acid,Normal,Case 160/ADX0.jpg,83649,7e52efac4d3135d3fe56197a79914ff380a58be81b795bda1cd1ee9c044da0f4
+160,ADX,cases/case_160/ADX1.jpg,After application of acetic acid,Normal,Case 160/ADX1.jpg,100490,942971cc6db076a4ba831b7cdbf790e1cae00b23af8df57add56e7c36a49c2b6
+161,AEX,cases/case_161/AEX0.jpg,Before application of acetic acid,LSIL-CIN1,Case 161/AEX0.jpg,102067,1f61b713d689795d2208c968335f731c6e147e5fb73f18ee8a901105fe5edf8c
+161,AEX,cases/case_161/AEX1.jpg,After application of acetic acid,LSIL-CIN1,Case 161/AEX1.jpg,112277,078a7944b5dea0e1d1febefbc029f11a6b2c8d785672ebbb84e41b4f1015f161
+162,ABF,cases/case_162/ABF0.jpg,Before application of acetic acid,Posterior lip: LSIL-HPV changes,Case 162/ABF0.jpg,70794,3e02d0daf0062d7ca8d545cb7a40d73f02a6a5a5ab42a9b6c8d1a5855cf3f261
+162,ABF,cases/case_162/ABF1.jpg,After application of acetic acid,Posterior lip: LSIL-HPV changes,Case 162/ABF1.jpg,80575,782c21a79fafc513ecddde191cc506af61ad5b8250a6d3c3a08598414dcb9c6f
+163,ABX,cases/case_163/ABX0.jpg,Before application of acetic acid,LSIL-CIN1,Case 163/ABX0.jpg,75631,abb38161c5d0f88bb30457acf50142918393d4fb3793566e44c019a8d34534e2
+163,ABX,cases/case_163/ABX1.jpg,After application of acetic acid,LSIL-CIN1,Case 163/ABX1.jpg,78429,38a653f207ab81268ff519936ad8e8704b1b2ec70674a58a554f404dc48db9e0
+163,ABX,cases/case_163/ABX2.jpg,After application of Lugol’s iodine,LSIL-CIN1,Case 163/ABX2.jpg,71776,b177e1f3c44f9437e1a23338f2d321820b1116e5ee1a85ffbf7edb1ddb63020c
+164,ADS,cases/case_164/ADS0.jpg,Before application of acetic acid,LSIL-HPV changes,Case 164/ADS0.jpg,77940,b16fe2dc52e381d113b822ea5aa3f9875c994d06f152a1299a7a5f89590cbd7b
+164,ADS,cases/case_164/ADS1.jpg,After application of acetic acid,LSIL-HPV changes,Case 164/ADS1.jpg,78464,1c5c1cb431bc491df7eb85d8c4b1096a3a39c6cc550d7e73b4288e80fbc860f9
+164,ADS,cases/case_164/ADS2.jpg,After application of Lugol’s iodine,LSIL-HPV changes,Case 164/ADS2.jpg,79270,1a52d69ec6f91c1417e931dbd18c4c6c5aaaea0e0f5bff2946a4f3dad2d264ae
+165,ABN,cases/case_165/ABN0.jpg,Before application of acetic acid,Normal,Case 165/ABN0.jpg,63985,b617febb1a9e686a80697a9dcdb3c043d98a1b910d264fd9da100e264d9efaaa
+165,ABN,cases/case_165/ABN1.jpg,After application of acetic acid,Normal,Case 165/ABN1.jpg,83208,f8657a1671d0980d3d5e1f9ea40eac4eb43fcadaef5c4691d258bc7e8c9b4c42
+166,APW,cases/case_166/APW1.jpg,Before application of acetic acid,Not done,https://screening.iarc.fr/viavilipic/APW1.jpg,77735,a9b67aa4831cb8904cb9f87927f2616357994edde7c2475eaac4a86344212143
+166,APW,cases/case_166/APW2.jpg,After application of acetic acid,Not done,https://screening.iarc.fr/viavilipic/APW2.jpg,77395,efa91957e964a7664ee2b5e6386043dfeda70122eb0643a2e31af2e773f08c93
+166,APW,cases/case_166/APW3.jpg,After application of Lugol’s iodine,Not done,https://screening.iarc.fr/viavilipic/APW3.jpg,110633,326919da87b80c26b0ce202d7865a310df2928b50ab9d58627f6a6ac7dc8e4b6
+167,ABP,cases/case_167/ABP0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 167/ABP0.jpg,133038,6dac5bdf4bdebea117b5a7af9f6d786eeed4a4be4c1596a14ca097f05e29633b
+167,ABP,cases/case_167/ABP1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 167/ABP1.jpg,147616,0e8b1e47b32623719439e5e6a248787f5d2d8ec77937cad69f3c167d64c652c1
+168,AEB,cases/case_168/AEB0.jpg,Before application of acetic acid,Invasive squamous cell carcinoma,Case 168/AEB0.jpg,145970,ee34a6f611ab45e2740000b5cb37a81db82f0af152d364177a93d9a33144ec6f
+168,AEB,cases/case_168/AEB1.jpg,After application of acetic acid,Invasive squamous cell carcinoma,Case 168/AEB1.jpg,177289,711813b75198c07bb1a0548c2e2657a3a380967646d2a577a7e6f4070ce54ec8
+169,ABR,cases/case_169/ABR0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 169/ABR0.jpg,142759,2831815b1b95a9cfb3a6528dafed491643b71b501807d4b2a0e1523d2f979d5b
+169,ABR,cases/case_169/ABR1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 169/ABR1.jpg,164814,51ee11847291ae20130f2fe2dfeca8c9e7db3dd3bab92f81fc8d7196c0c3e49b
+170,ABI,cases/case_170/ABI0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 170/ABI0.jpg,159211,3a31dcb8f400b00c01572e8684a9af1c9757e93a3de95de7177deeed0413ca88
+170,ABI,cases/case_170/ABI1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 170/ABI1.jpg,174634,bac445d6273f83124e5545f558c95eb2cfd1646a4abcfa4b5ab2c507da71fb20
+171,ADY,cases/case_171/ADY0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 171/ADY0.jpg,162307,bf46fda75bae92c3d5908063f7ef5338642c72632006fb0a4d1e7a357f5371a5
+171,ADY,cases/case_171/ADY1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 171/ADY1.jpg,168241,dc29cddccddf37eb0994d91d73eab3551e468302902666d4332889f012385a3a
+172,AAH,cases/case_172/AAH0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 172/AAH0.jpg,160264,cd7dcd3d657f0f7265e344d2c93c5173e12b645383bfc6e3c3734257e5cd9534
+172,AAH,cases/case_172/AAH1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 172/AAH1.jpg,167955,c3dfb8788351ca6492da4d7395270945988982b4602b09c62ccdc97c4a73778f
+173,ADE,cases/case_173/ADE0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 173/ADE0.jpg,177089,1bb17f84364cdcec69b975197b39c7381e5a4b532034ce8f436cc39e72140509
+173,ADE,cases/case_173/ADE1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 173/ADE1.jpg,178177,e6f98ddd53961fe1e7b1886bf701376edada4cd179a83fee6a6f62631f745bde
+174,ADH,cases/case_174/ADH0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 174/ADH0.jpg,137406,4d711fcfebf217519c9dd6fa0b53dd5951e41ce06302bed8a7712dc9cbcc5c9c
+174,ADH,cases/case_174/ADH1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 174/ADH1.jpg,160267,73a14f918b8e7964c46b7a29b751140a7215b82a948018d09de790004e4ebcbd
+175,AAN,cases/case_175/AAN0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 175/AAN0.jpg,171972,18e4bb60d8db91c41904aa6d6a711e8591244345a6c70d0bd565c810d1c1dfe3
+175,AAN,cases/case_175/AAN1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 175/AAN1.jpg,153304,336f989354ef89c99a2752130e2a01b29982aaeb6efd4d2ea8e74c5031f03781
+176,AET,cases/case_176/AET0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 176/AET0.jpg,124770,6d2c75b91a0a8d71021d90348c9a088b46e8eb244ce1a2dd85bb2fe368e54ac0
+176,AET,cases/case_176/AET1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 176/AET1.jpg,136367,f9104024db35c5d0ee71143d8dd926cf225ab819f78a4be8bc87e18fcc7a93be
+177,AFA,cases/case_177/AFA0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 177/AFA0.jpg,140855,1179be12f2b968577805dcff51c4d7ed006335ac00fb1defe210b0447ea51e94
+177,AFA,cases/case_177/AFA1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 177/AFA1.jpg,144433,4df83f7d3c7afd21dc78a256f31762e9eb599dffd97c5cea1592fe968ca90dcc
+178,AEM,cases/case_178/AEM0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 178/AEM0.jpg,148218,a573acf5f33995571ad5c2abcdd2a4ce051816969cb47f4781ad5acc263fb86a
+178,AEM,cases/case_178/AEM1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 178/AEM1.jpg,163451,3c744aad985a1238da91fd36dd10c50b86cb376759213faa2910b0899446f0cf
+179,AAF,cases/case_179/AAF0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 179/AAF0.jpg,163678,3c34e2b1e0cd6709b10d13d58ab6df624ee26b44a2e6a9edaf7c41023299c952
+179,AAF,cases/case_179/AAF1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 179/AAF1.jpg,161709,5c3c82b140019a64a7f13bf5114cdc57c864245d95cd485db64bdb634ac33ef3
+180,ACE,cases/case_180/ACE0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 180/ACE0.jpg,104289,d6a2b44c2a2790c33501b2e9414688cde6a579a449311f6a4fdd3446469321a8
+180,ACE,cases/case_180/ACE1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 180/ACE1.jpg,114042,8aea52417d8e0fd595ad2d0d06c20afa6dd912f0641f647dca87d42f03fb7d25
+181,AAC,cases/case_181/AAC0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 181/AAC0.jpg,134015,476e5eadd05f77f96bec1a46d048a962032b4b6fbe7ab20ddd5d863102c6eaff
+181,AAC,cases/case_181/AAC1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 181/AAC1.jpg,139514,05eaf81fdf005eb638ddf0ba6a04af3815ea88a99d155750dd52a8204d55921b
+182,AAR,cases/case_182/AAR0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 182/AAR0.jpg,168164,a622ab078d47df3edc213ca3164e52faadb2609a58a4f6c31439cdaef4425c6d
+182,AAR,cases/case_182/AAR1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 182/AAR1.jpg,162337,e5a573f0478d686b6fc574666b4388ada3157ad3c46e76192f2cf4713f8068b9
+183,AEY,cases/case_183/AEY0.jpg,Before application of acetic acid,Adenocarcinoma in situ,Case 183/AEY0.jpg,122691,dddc190b03bc95bf87e877f493d88c04043d89fd3bf3c9e8d333cdd254a3f6ef
+183,AEY,cases/case_183/AEY1.jpg,After application of acetic acid,Adenocarcinoma in situ,Case 183/AEY1.jpg,145326,c6a56ec65ce2346c2b9800385527b45a9989ebe6c74086ac3f0c5ef0a5b13490
+184,AEU,cases/case_184/AEU0.jpg,Before application of acetic acid,Adenocarcinoma,Case 184/AEU0.jpg,120216,7362c855629a9c2a9acf4261bfe7527eb94c5184536c1245618bd8142ea2bca3
+184,AEU,cases/case_184/AEU1.jpg,After application of acetic acid,Adenocarcinoma,Case 184/AEU1.jpg,165969,e1b6132714a85eec631c55bd61839a06ed5a1a42e8cad569f7617e6d0c1bf744
+185,ADF,cases/case_185/ADF0.jpg,Before application of acetic acid,Adenocarcinoma,Case 185/ADF0.jpg,140325,a7e8cbf679747a39732e5915d4f2ce510ef62b52caca8948cee075476ccdb5e7
+185,ADF,cases/case_185/ADF1.jpg,After application of acetic acid,Adenocarcinoma,Case 185/ADF1.jpg,144586,197c8cdf59a83a3b835f262a14b4f97a670675742fe1810cbabe1b6822dbcc39
+186,ABK,cases/case_186/ABK0.jpg,Before application of acetic acid,Squamous cell carcinoma,Case 186/ABK0.jpg,48588,ba4d7d95b758669464df9a6e5066e848029d03ad717c06dc1b1951711b52c372
+186,ABK,cases/case_186/ABK1.jpg,After application of acetic acid,Squamous cell carcinoma,Case 186/ABK1.jpg,80974,28184d05e3ba6d13149d3ead4fc7c9b89175cc52e31614a41152e053a37c5f10

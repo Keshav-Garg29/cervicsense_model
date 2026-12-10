@@ -2,7 +2,7 @@ dataset:
   files_url: https://zenodo.org/records/18208664/files
   clinical_csv: anonymizedClinicalData.csv
   patient_count: 77
-  raw_dir: data/raw
+  raw_dir: data/raw/HyCervix
   tmp_dir: data/tmp
   patient_manifest: results/data/patient_manifest.csv
   fold_manifest: results/data/development_folds.csv
