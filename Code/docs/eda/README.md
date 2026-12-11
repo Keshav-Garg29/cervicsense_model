@@ -32,6 +32,16 @@ All 63 photos and their annotation maps measured **801 × 801 pixels**, and all 
 
 ## Reproduce the analysis
 
+### Model 1 preprocessing
+
+Use the whole photo, resized with bilinear interpolation to fit a 512 × 512 grid, then center-pad. At this size all 16 development markings retain eligible invasive pixels. The smallest marking goes from 166 pixels to 69. Run `python -m notebooks.check_resize` to reproduce the per-marking counts in `results/eda/resize_components.csv`.
+
+The shared transform scales RGB to [0, 1] and applies the fixed ImageNet channel mean and standard deviation in configuration. Choose pretrained weights that expect this normalization. A zero in normalized padding corresponds to the encoder mean. Supervision uses nearest-neighbour resampling and excludes padding. Training uses the configured paired quarter turns. The narrow brightness range in these synthetic photos supplies limited evidence for colour augmentation, so validation and inference use only the deterministic image transform and training adds rotations only.
+
+Launch the controlled browser demo with `python -m src.demo_server` from the project directory in `vk26`. Open `http://127.0.0.1:8000` to exercise the shared transform and original-photo box placement.
+
+### Development EDA exports
+
 With the HyCervix data and verified split prepared, activate `vk26` and run `jupyter execute notebooks/development_eda.ipynb` from the project directory. It writes the charts, all six alignment sheets, the patient inventory and numerical tables to `results/eda/`. [Development notebook](../../notebooks/development_eda.ipynb)
 
 Figures are derived from *HyCervix* v1 by Carlos Vega, Norberto Medina, Raquel Leon, Himar Fabelo, Alicia Martín and Gustavo M. Callico. Cervisense computed the summaries and selected the example photos. [Dataset record](https://doi.org/10.5281/zenodo.18208664) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

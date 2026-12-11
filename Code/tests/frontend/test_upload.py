@@ -1,13 +1,14 @@
 import struct
 import unittest
 import zlib
-from functools import partial
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from pathlib import Path
 from threading import Thread
 from typing import ClassVar
+from unittest.mock import patch
 
-import yaml  # type: ignore[import-untyped]
+import numpy as np
+from src.data.augmentation import TrainingView
+from src.data.preprocessing import RGBTransform
+from src.demo_server import controlled_scores, create_server
 from playwright.sync_api import Browser, expect, sync_playwright
 
 
@@ -29,11 +30,7 @@ class UploadBrowserTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        root = Path(__file__).resolve().parents[2]
-        config = yaml.safe_load((root / "configs" / "config.yaml").read_text(encoding="utf-8"))
-        frontend = root / config["frontend"]["root_dir"]
-        handler = partial(SimpleHTTPRequestHandler, directory=str(frontend))
-        server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        server = create_server(port=0)
         thread = Thread(target=server.serve_forever, daemon=True)
         thread.start()
         cls.addClassCleanup(server.server_close)
@@ -84,6 +81,16 @@ class UploadBrowserTests(unittest.TestCase):
         self.page.get_by_role("button", name="Run demo").click()
         expect(self.page.get_by_role("alert")).to_have_text("Choose a JPEG or PNG photo to continue.")
         expect(self.page.get_by_label("Whole-cervix RGB photo")).to_be_focused()
+
+    def test_uploaded_png_reaches_predictor_with_training_pixels(self) -> None:
+        rgb = np.full((200, 400, 3), [0x48, 0x69, 0x8a], np.uint8)
+        mask = np.ones(rgb.shape[:2], bool)
+        expected = RGBTransform.from_config().training_view(TrainingView("fixture", 0, rgb, mask, mask))
+        with patch("src.demo_server.controlled_scores", wraps=controlled_scores) as predictor:
+            self.upload_photo()
+            self.page.get_by_role("button", name="Run demo").click()
+            expect(self.page.get_by_role("img", name="Flagged region 1")).to_be_visible()
+            np.testing.assert_array_equal(predictor.call_args.args[0], expected.rgb)
 
     def test_corrupt_or_mislabeled_photo_is_rejected(self) -> None:
         for content in (b"not a photo", b"\x89PNG\r\n\x1a\ntruncated"):

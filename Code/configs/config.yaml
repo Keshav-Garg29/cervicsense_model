@@ -7,6 +7,10 @@ dataset:
   patient_manifest: results/data/patient_manifest.csv
   fold_manifest: results/data/development_folds.csv
   development_folds: 5
+preprocessing:
+  size: 512
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
 training:
   rotation_degrees: [0, 90, 180, 270]
 frontend:

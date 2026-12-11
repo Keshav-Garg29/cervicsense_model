@@ -95,7 +95,7 @@ async function runDemo(file, response, activeSubmission) {
     preview.replaceChildren(photo);
     preview.hidden = false;
     status.textContent = "Running demo…";
-    const boxes = await predict(photo, response);
+    const boxes = await predict(file, response);
     if (activeSubmission === submissionId) {
       renderRegions(photo, boxes);
     }
