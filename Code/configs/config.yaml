@@ -7,5 +7,7 @@ dataset:
   patient_manifest: results/data/patient_manifest.csv
   fold_manifest: results/data/development_folds.csv
   development_folds: 5
+training:
+  rotation_degrees: [0, 90, 180, 270]
 frontend:
   root_dir: frontend
