@@ -6,11 +6,22 @@ import numpy as np
 from PIL import Image
 from scipy.io import savemat
 
-from src.data.eda import development_rows, inspect_patient
-from src.data.download import patient_file
+from src.data.eda import development_rows, inspect_patient, verified_patients
+from src.data.download import DatasetConfig, patient_file
 
 
 class DevelopmentCohortTests(unittest.TestCase):
+    def test_matching_manifests_cannot_override_the_official_holdout(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder)
+            manifest, folds = root / "manifest.csv", root / "folds.csv"
+            (root / "clinical.csv").write_text("AnonID;Group\nPatient_1;Train\nPatient_2;Test\n")
+            manifest.write_text("patient_id,official_group,split\nPatient_2,Train,development\n")
+            folds.write_text("patient_id,validation_fold\nPatient_2,1\n")
+            config = DatasetConfig(root, "", "clinical.csv", 2, root, root, manifest, folds, 2)
+            with self.assertRaisesRegex(ValueError, "official clinical CSV"):
+                verified_patients(config)
+
     def test_only_verified_development_patients_are_returned(self):
         development = dict(patient_id="Patient_1", official_group="Train", split="development")
         holdout = dict(patient_id="Patient_2", official_group="Test", split="final_test")

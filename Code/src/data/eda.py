@@ -11,7 +11,7 @@ from scipy.io import loadmat
 
 from src.data.download import DatasetConfig, PATIENT_FILE_SUFFIXES, patient_file
 from src.data.labels import invasive_pixel_masks
-from src.data.splits import DEVELOPMENT, OFFICIAL_SPLITS
+from src.data.splits import DEVELOPMENT, OFFICIAL_SPLITS, read_patients
 from src.utils import UNLABELLED
 
 
@@ -35,6 +35,9 @@ def verified_patients(config: DatasetConfig) -> list[str]:
         with config.fold_manifest.open(newline="", encoding="utf-8-sig") as folds:
             rows = development_rows(list(csv.DictReader(manifest)),
                                     [r["patient_id"] for r in csv.DictReader(folds)])
+    official = read_patients(config.raw_dir / config.clinical_csv, config.patient_count)
+    if {r["patient_id"] for r in rows} != {p.patient_id for p in official if p.split == DEVELOPMENT}:
+        raise ValueError("Development membership disagrees with the official clinical CSV.")
     for row in rows:
         for kind in PATIENT_FILE_SUFFIXES:
             expected = patient_file(config.raw_dir, row["patient_id"], kind)
@@ -91,18 +94,21 @@ def inspect_patient(raw: Path, patient: str) -> tuple[dict[str, Any], dict[int, 
     try:
         labels, outliers = read_maps(patient_file(raw, patient, "ground_truth_path"))
         positive, eligible = invasive_pixel_masks(labels, outliers)
-        row["annotation_status"] = "OK"
-        if rgb is None or labels.shape != rgb.shape[:2]:
-            row["alignment"] = "RGB unavailable or dimensions differ"
-        else:
-            row["alignment"] = "Dimensions match"
-            values, frequencies = np.unique(labels, return_counts=True)
-            counts = dict(zip(map(int, values), map(int, frequencies)))
-            regions = region_sizes(positive)
-            row.update(pixels=labels.size, labelled=np.count_nonzero(labels != UNLABELLED),
-                       outliers=np.count_nonzero(outliers), eligible=np.count_nonzero(eligible),
-                       regions=len(regions))
     except Exception as error:
         # SciPy raises several format-specific exceptions for corrupt or truncated MAT files.
         row["annotation_status"] = f"Error: {error}"
+        return row, counts, regions
+
+    row["annotation_status"] = "OK"
+    if rgb is None or labels.shape != rgb.shape[:2]:
+        row["alignment"] = "RGB unavailable" if rgb is None else "Dimensions differ"
+        return row, counts, regions
+
+    row["alignment"] = "Dimensions match"
+    values, frequencies = np.unique(labels, return_counts=True)
+    counts = dict(zip(map(int, values), map(int, frequencies)))
+    regions = region_sizes(positive)
+    row.update(pixels=labels.size, labelled=np.count_nonzero(labels != UNLABELLED),
+               outliers=np.count_nonzero(outliers), eligible=np.count_nonzero(eligible),
+               regions=len(regions))
     return row, counts, regions

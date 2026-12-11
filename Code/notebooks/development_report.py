@@ -3,6 +3,7 @@
 import csv
 from collections import Counter
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from typing import Any
 
 import matplotlib.pyplot as plt
@@ -91,7 +92,7 @@ def plot_lighting(out: Path, rgb_rows: list[Row], raw: Path) -> None:
 
 
 def alignment_sheets(out: Path, aligned: list[Row], raw: Path) -> None:
-    """Show source-label boundaries in yellow and eligible invasive edges in cyan."""
+    """Overlay source label, outlier and eligible invasive boundaries on the photo."""
     for start in range(0, len(aligned), 12):
         batch = aligned[start:start + 12]
         fig, axes = plt.subplots(3, 4, figsize=(12, 9), layout="constrained")
@@ -104,11 +105,13 @@ def alignment_sheets(out: Path, aligned: list[Row], raw: Path) -> None:
             positive, _ = invasive_pixel_masks(labels, outliers)
             source_edges = ndimage.maximum_filter(labels, 3) != ndimage.minimum_filter(labels, 3)
             rgb[source_edges & (labels != UNLABELLED)] = (255, 230, 0)
+            rejected = outliers != 0
+            rgb[ndimage.binary_dilation(rejected) ^ ndimage.binary_erosion(rejected)] = (255, 0, 200)
             rgb[ndimage.binary_dilation(positive) ^ ndimage.binary_erosion(positive)] = (0, 255, 255)
             ax.imshow(Image.fromarray(rgb).resize((320, 320), Image.Resampling.LANCZOS)
                       if rgb.shape[0] == rgb.shape[1] else rgb)
             ax.set_title(patient)
-        fig.suptitle(f"Alignment review · {len(batch)} patients · yellow: source labels, cyan: invasive")
+        fig.suptitle(f"Alignment review · {len(batch)} patients · yellow: labels, magenta: outliers, cyan: invasive")
         save(fig, out, f"alignment-{start // 12 + 1:02}.png")
 
 
@@ -116,6 +119,21 @@ def report(config: DatasetConfig) -> Path:
     patients = verified_patients(config)
     out = config.root / EDA_RESULTS
     out.mkdir(parents=True, exist_ok=True)
+    # Complete the analysis before replacing any exports from a previous run.
+    with TemporaryDirectory(dir=out) as temporary:
+        staging = Path(temporary)
+        write_report(config, patients, staging)
+        obsolete = set(out.glob("alignment-[0-9][0-9].png")) - {
+            out / sheet.name for sheet in staging.glob("alignment-*.png")
+        }
+        for artifact in staging.iterdir():
+            artifact.replace(out / artifact.name)
+        for sheet in obsolete:
+            sheet.unlink()
+    return out
+
+
+def write_report(config: DatasetConfig, patients: list[str], out: Path) -> None:
     inventory: list[Row] = []
     regions: list[Row] = []
     pixels: Counter[int] = Counter()
@@ -130,7 +148,11 @@ def report(config: DatasetConfig) -> Path:
     photos = [r for r in inventory if r["rgb_status"] == "OK"]
     label_rows = [dict(label=k, pixels=pixels[k], patients=contributors[k],
                        cohort_patients=len(aligned)) for k in sorted(pixels)]
-    export_table(out / "patients.csv", inventory, list(dict.fromkeys(k for r in inventory for k in r)))
+    export_table(out / "patients.csv", inventory, [
+        "patient_id", "rgb_status", "diagnosis_status", "annotation_status", "alignment",
+        "width", "height", "pixels", "labelled", "eligible", "outliers", "regions",
+        "red", "green", "blue", "brightness",
+    ])
     export_table(out / "labels.csv", label_rows, ["label", "pixels", "patients", "cohort_patients"])
     export_table(out / "regions.csv", regions,
                  ["patient_id", "component", "area_px", "center_x", "center_y"])
@@ -150,6 +172,11 @@ def report(config: DatasetConfig) -> Path:
     ]
     if aligned:
         total = sum(r["pixels"] for r in aligned)
+        sizes_by_patient = Counter((r["width"], r["height"]) for r in aligned)
+        findings.append("Original image dimensions (width × height): "
+                        + ", ".join(f"{w} × {h} in {n} patients" for (w, h), n in sorted(sizes_by_patient.items()))
+                        + ". " + " · ".join(f"[Alignment sheet {i}]({path.name})"
+                          for i, path in enumerate(sorted(out.glob("alignment-*.png")), 1)))
         findings.append(f"Across {len(aligned)} matched images, "
                         + ", ".join(f"{sum(r[k] for r in aligned) / total:.1%} of pixels are {k}"
                                     for k in ("labelled", "eligible", "outliers"))
@@ -158,10 +185,14 @@ def report(config: DatasetConfig) -> Path:
                         "Check fold-level supervision before training. [Coverage](coverage.png) · [Labels](labels.png)")
     if regions:
         sizes = [r["area_px"] for r in regions]
+        xs = [r["center_x"] for r in regions]
+        ys = [r["center_y"] for r in regions]
         findings.append(f"{len(regions)} eight-connected markings occur in "
                         f"{len(set(r['patient_id'] for r in regions))} of {len(aligned)} patients. "
                         f"Area ranges from {min(sizes):,} to {max(sizes):,} native pixels "
-                        f"(median {np.median(sizes):,.1f}). Check the smallest markings after resizing "
+                        f"(median {np.median(sizes):,.1f}). Centres span {min(xs):.0%}–{max(xs):.0%} "
+                        f"of image width from the left and {min(ys):.0%}–{max(ys):.0%} of height from the top. "
+                        "Check the smallest markings after resizing "
                         "and preserve the whole image. Components describe annotations and can include "
                         "disconnected pieces of one lesion. [Sizes and locations](regions.png)")
     else:
@@ -174,4 +205,3 @@ def report(config: DatasetConfig) -> Path:
                         "compare any training-only colour augmentation with observed variation. "
                         "Intended-camera lighting requires separate evidence. [Colour and examples](lighting.png)")
     (out / "findings.md").write_text("\n\n".join(findings) + "\n", encoding="utf-8")
-    return out
