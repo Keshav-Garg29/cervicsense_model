@@ -7,3 +7,9 @@ remotezip==0.12.6
 requests
 scikit-learn==1.9.1
 urllib3
+Pillow
+scipy
+matplotlib
+nbclient
+nbformat
+ipykernel

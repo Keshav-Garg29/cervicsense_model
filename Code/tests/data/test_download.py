@@ -29,6 +29,7 @@ class HyCervixImportTests(unittest.TestCase):
         )
         config["dataset"]["patient_count"] = 3
         config["dataset"]["development_folds"] = 2
+        self.raw = self.root / config["dataset"]["raw_dir"]
         self.config.write_text(yaml.safe_dump(config))
         self.csv = b"AnonID;Group\nPatient_3;Test\nPatient_2;Train\nPatient_1;Train\n"
         self.downloads = []
@@ -79,7 +80,7 @@ class HyCervixImportTests(unittest.TestCase):
         archives = [(filename, span) for filename, span in self.downloads if filename.endswith(".zip")]
         self.assertTrue(archives)
         self.assertTrue(all(span for _, span in archives))
-        raw = self.root / "data" / "raw"
+        raw = self.raw
         self.assertEqual(len(list(raw.glob("Patient_*/*"))), 9)
         self.assertFalse(list(raw.rglob("cube.*")))
         results = self.root / "results" / "data"
@@ -101,7 +102,7 @@ class HyCervixImportTests(unittest.TestCase):
         full_archives = [filename for filename, span in self.downloads if filename.endswith(".zip") and not span]
         self.assertEqual(full_archives, ["Patient_1.zip"])
         data = self.root / "data"
-        self.assertEqual(len(list((data / "raw" / "Patient_1").iterdir())), 3)
+        self.assertEqual(len(list((self.raw / "Patient_1").iterdir())), 3)
         self.assertEqual(list((data / "tmp").iterdir()), [])
         self.assertFalse((self.root / "results").exists())
 
@@ -110,13 +111,13 @@ class HyCervixImportTests(unittest.TestCase):
         self.assertEqual(self.run_import("--probe"), 0)
         self.assertIn(("Patient_1.zip", None), self.downloads)
         data = self.root / "data"
-        self.assertEqual((data / "raw" / "Patient_1" / "Patient_1_RGB.png").read_bytes(), b"image")
+        self.assertEqual((self.raw / "Patient_1" / "Patient_1_RGB.png").read_bytes(), b"image")
         self.assertEqual(list((data / "tmp").iterdir()), [])
 
     def test_rerun_keeps_completed_patients_when_an_archive_is_missing_a_member(self):
         self.missing_diagnosis = "Patient_2"
         self.assertEqual(self.run_import(), 1)
-        raw = self.root / "data" / "raw"
+        raw = self.raw
         self.assertTrue((raw / "Patient_1" / "Patient_1_Diagnostic.txt").is_file())
         self.assertFalse((raw / "Patient_2").exists())
         self.assertFalse((self.root / "results").exists())

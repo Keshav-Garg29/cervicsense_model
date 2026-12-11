@@ -1,0 +1,182 @@
+{
+  ".codex/hooks.json": {
+    "mtime": 1796458100.8579526,
+    "seen": 1796458301.6888292,
+    "ast_hash": "5ebef3dd159986e465ab65e4014107ec",
+    "semantic_hash": "5ebef3dd159986e465ab65e4014107ec"
+  },
+  "skills-lock.json": {
+    "mtime": 1796408662.9002838,
+    "seen": 1796458301.6888292,
+    "ast_hash": "a8975127d137d26340daf400b0b56226",
+    "semantic_hash": "a8975127d137d26340daf400b0b56226"
+  },
+  "AGENTS.md": {
+    "mtime": 1796752580.5319743,
+    "seen": 1796753172.0284104,
+    "ast_hash": "15bc7c84c45526b9ad34f6614a64b13e",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1796838167.4288714,
+    "seen": 1796838380.5510643,
+    "ast_hash": "dda47a35ef3c3997b5f5fa65f0040e91",
+    "semantic_hash": ""
+  },
+  "configs/config.yaml": {
+    "mtime": 1796755334.6583397,
+    "seen": 1796755405.318207,
+    "ast_hash": "360eb514b178d00c4f53d9b902151499",
+    "semantic_hash": ""
+  },
+  "src/data/download.py": {
+    "mtime": 1796838660.5996003,
+    "seen": 1796838699.3256793,
+    "ast_hash": "c3ac12ab32aeae9c891e17677bb253b6",
+    "semantic_hash": ""
+  },
+  "src/data/splits.py": {
+    "mtime": 1796752880.8446667,
+    "seen": 1796753172.0284104,
+    "ast_hash": "bca5caa9bea4f0654b748bf8d3e570f7",
+    "semantic_hash": ""
+  },
+  "tests/data/__init__.py": {
+    "mtime": 1796753007.177082,
+    "seen": 1796753172.0284104,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/data/test_download.py": {
+    "mtime": 1796753489.9499958,
+    "seen": 1796753572.4583266,
+    "ast_hash": "c6b53d685a0b99b5cfdfa128b86a9944",
+    "semantic_hash": ""
+  },
+  "GLOSSARY.md": {
+    "mtime": 1796838405.9447744,
+    "seen": 1796838699.3256793,
+    "ast_hash": "2657dc8ad27c59bd03bdf49bdea35609",
+    "semantic_hash": ""
+  },
+  "IMPLEMENTATION-PATH.md": {
+    "mtime": 1796479106.7854908,
+    "seen": 1796753172.0284104,
+    "ast_hash": "de0e41c704c7fede218a3d8225d5df86",
+    "semantic_hash": ""
+  },
+  "docs/adr/0001-flag-cin3-and-invasive-carcinoma-in-v1.md": {
+    "mtime": 1796838356.35621,
+    "seen": 1796838380.5510643,
+    "ast_hash": "ad19940b0953323b381402fda62da959",
+    "semantic_hash": ""
+  },
+  "docs/agents/domain.md": {
+    "mtime": 1796492922.0571277,
+    "seen": 1796753172.0284104,
+    "ast_hash": "541ffab5c5f38e919dfd0c1326021b94",
+    "semantic_hash": ""
+  },
+  "docs/agents/issue-tracker.md": {
+    "mtime": 1796492922.0551143,
+    "seen": 1796753172.0284104,
+    "ast_hash": "88122f758c24ca58404486bbd0b38cbb",
+    "semantic_hash": ""
+  },
+  "docs/agents/triage-labels.md": {
+    "mtime": 1796492922.0581298,
+    "seen": 1796753172.0284104,
+    "ast_hash": "15a5e34f0098be7ea6f5bc601eab6450",
+    "semantic_hash": ""
+  },
+  "docs/implementation-sequence.md": {
+    "mtime": 1796753427.85225,
+    "seen": 1796753572.4583266,
+    "ast_hash": "6f10179bcd9c935948c106d9b2a2b5ca",
+    "semantic_hash": ""
+  },
+  "frontend/demo-predictor.js": {
+    "mtime": 1796754931.0226703,
+    "seen": 1796755070.456681,
+    "ast_hash": "cab6ecea227aa75336288f50d0972ea2",
+    "semantic_hash": ""
+  },
+  "frontend/styles.css": {
+    "mtime": 1796755342.6099315,
+    "seen": 1796755405.318207,
+    "ast_hash": "5ec08ffda04537ba1e54c9c289fd5c6a",
+    "semantic_hash": ""
+  },
+  "frontend/upload.js": {
+    "mtime": 1796755339.3736577,
+    "seen": 1796755405.318207,
+    "ast_hash": "0cb7954754de9c7e215a4837bc1e5420",
+    "semantic_hash": ""
+  },
+  "tests/frontend/test_upload.py": {
+    "mtime": 1796755372.3010237,
+    "seen": 1796755405.318207,
+    "ast_hash": "633c9b11e53a2d3446a200f6e4df541e",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1796755340.9806037,
+    "seen": 1796755405.318207,
+    "ast_hash": "3a6664227f98c44bf7bb5de72987e7fd",
+    "semantic_hash": ""
+  },
+  "tests/frontend/__init__.py": {
+    "mtime": 1796755077.4981668,
+    "seen": 1796755100.880137,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "frontend/photo-format.js": {
+    "mtime": 1796755337.818714,
+    "seen": 1796755405.318207,
+    "ast_hash": "074e1135c70e1fcc98885dc24e369d0c",
+    "semantic_hash": ""
+  },
+  "src/data/labels.py": {
+    "mtime": 1796838167.4358666,
+    "seen": 1796838380.5510643,
+    "ast_hash": "f61601571521a6194d0138ec48ec2da1",
+    "semantic_hash": ""
+  },
+  "src/eval/patient_reference.py": {
+    "mtime": 1796838675.2452543,
+    "seen": 1796838699.3256793,
+    "ast_hash": "fd1668062d91818fb3456b6234e20247",
+    "semantic_hash": ""
+  },
+  "src/utils.py": {
+    "mtime": 1796838659.0244327,
+    "seen": 1796838699.3256793,
+    "ast_hash": "193ce6ca97f1c9386f2543b85f601060",
+    "semantic_hash": ""
+  },
+  "tests/data/test_labels.py": {
+    "mtime": 1796838143.0271163,
+    "seen": 1796838380.5510643,
+    "ast_hash": "a238dbd738dfc535f5ce3163246a69f9",
+    "semantic_hash": ""
+  },
+  "tests/eval/__init__.py": {
+    "mtime": 1796838227.618108,
+    "seen": 1796838380.5510643,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "tests/eval/test_patient_reference.py": {
+    "mtime": 1796838596.8335373,
+    "seen": 1796838699.3256793,
+    "ast_hash": "980b39bed34152f9c64576b1947203d6",
+    "semantic_hash": ""
+  },
+  "docs/adr/0002-use-invasive-carcinoma-as-the-v1-target.md": {
+    "mtime": 1796838663.6469338,
+    "seen": 1796838699.3256793,
+    "ast_hash": "94c1ee66572e0037b1a443901260ea95",
+    "semantic_hash": ""
+  }
+}
