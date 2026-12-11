@@ -48,6 +48,15 @@ class ResizeGeometry:
 
 
 @dataclass(frozen=True)
+class PreparedTrainingView:
+    patient_id: str
+    rotation_degrees: int
+    tensor: np.ndarray  # Normalized float32, channels first.
+    positive: np.ndarray
+    eligible: np.ndarray
+
+
+@dataclass(frozen=True)
 class RGBTransform:
     size: int
     mean: np.ndarray
@@ -78,9 +87,9 @@ class RGBTransform:
         result[:, rows, cols] = normalized.transpose(2, 0, 1)
         return result, geometry
 
-    def training_view(self, view: TrainingView) -> TrainingView:
+    def training_view(self, view: TrainingView) -> PreparedTrainingView:
         if view.rgb.shape[:2] != view.positive.shape or view.positive.shape != view.eligible.shape:
             raise ValueError("Training mask dimensions differ from the RGB photo.")
         image, geometry = self.image(view.rgb)
-        return TrainingView(view.patient_id, view.rotation_degrees, image,
-                            geometry.mask(view.positive), geometry.mask(view.eligible))
+        return PreparedTrainingView(view.patient_id, view.rotation_degrees, image,
+                                    geometry.mask(view.positive), geometry.mask(view.eligible))

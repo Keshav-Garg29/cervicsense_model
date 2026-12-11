@@ -1,11 +1,13 @@
 import struct
 import unittest
 import zlib
+from io import BytesIO
 from threading import Thread
 from typing import ClassVar
 from unittest.mock import patch
 
 import numpy as np
+from PIL import Image
 from src.data.augmentation import TrainingView
 from src.data.preprocessing import RGBTransform
 from src.demo_server import controlled_scores, create_server
@@ -90,7 +92,7 @@ class UploadBrowserTests(unittest.TestCase):
             self.upload_photo()
             self.page.get_by_role("button", name="Run demo").click()
             expect(self.page.get_by_role("img", name="Flagged region 1")).to_be_visible()
-            np.testing.assert_array_equal(predictor.call_args.args[0], expected.rgb)
+            np.testing.assert_array_equal(predictor.call_args.args[0], expected.tensor)
 
     def test_corrupt_or_mislabeled_photo_is_rejected(self) -> None:
         for content in (b"not a photo", b"\x89PNG\r\n\x1a\ntruncated"):
@@ -101,6 +103,29 @@ class UploadBrowserTests(unittest.TestCase):
                 self.page.get_by_role("button", name="Run demo").click()
                 expect(self.page.get_by_role("alert")).to_contain_text("Choose a valid color JPEG or PNG")
                 expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_have_count(0)
+
+    def test_transparent_upload_uses_white_preview_background(self) -> None:
+        pixels = np.zeros((4, 4, 4), np.uint8)
+        pixels[:, :, 0] = 255
+        pixels[:, 2:, 3] = 255
+        encoded = BytesIO()
+        Image.fromarray(pixels).save(encoded, format="PNG")
+        expected = np.full((4, 4, 3), 255, np.uint8)
+        expected[:, 2:, 1:] = 0
+        with patch("src.demo_server.controlled_scores", wraps=controlled_scores) as predictor:
+            self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
+                {"name": "alpha.png", "mimeType": "image/png", "buffer": encoded.getvalue()}
+            )
+            self.page.get_by_role("button", name="Run demo").click()
+            expect(self.page.get_by_role("img", name="Flagged region 1")).to_be_visible()
+            tensor, _ = RGBTransform.from_config().image(expected)
+            np.testing.assert_array_equal(predictor.call_args.args[0], tensor)
+
+    def test_size_rejection_explains_how_to_recover(self) -> None:
+        self.page.route("**/predict/flagged", lambda route: route.fulfill(status=413))
+        self.upload_photo()
+        self.page.get_by_role("button", name="Run demo").click()
+        expect(self.page.get_by_role("alert")).to_have_text("Choose a photo no larger than 32 MiB.")
 
     def test_valid_grayscale_png_is_rejected(self) -> None:
         self.page.get_by_label("Whole-cervix RGB photo").set_input_files(

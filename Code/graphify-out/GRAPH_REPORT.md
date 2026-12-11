@@ -1,17 +1,17 @@
 # Graph Report - Code  (2026-12-12)
 
 ## Corpus Check
-- 38 files · ~15,011 words
+- 38 files · ~15,287 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 84 file(s) not represented in the graph (top: .mat 77, (none) 3, .csv 3)
 
 ## Summary
-- 334 nodes · 674 edges · 19 communities (12 shown, 7 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 17 edges (avg confidence: 0.9)
+- 341 nodes · 696 edges · 21 communities (13 shown, 8 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 20 edges (avg confidence: 0.89)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ddc224b4`
+- Built from commit: `762cfe00`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -32,15 +32,17 @@
 - domain.md
 - upload.js
 - development_report.py
+- development_report.py
+- ResizeGeometry
 
 ## God Nodes (most connected - your core abstractions)
 1. `patient_file()` - 18 edges
 2. `training_views()` - 17 edges
-3. `invasive_pixel_masks()` - 15 edges
-4. `RGBTransform` - 14 edges
-5. `DatasetConfig` - 14 edges
-6. `inspect_patient()` - 14 edges
-7. `UploadBrowserTests` - 13 edges
+3. `RGBTransform` - 15 edges
+4. `UploadBrowserTests` - 15 edges
+5. `invasive_pixel_masks()` - 15 edges
+6. `DatasetConfig` - 14 edges
+7. `inspect_patient()` - 14 edges
 8. `verified_patients()` - 13 edges
 9. `load_config()` - 12 edges
 10. `read_patient_references()` - 12 edges
@@ -52,15 +54,15 @@
   tests/data/test_preprocessing.py → src/data/preprocessing.py
 - `UploadBrowserTests` --uses--> `RGBTransform`  [INFERRED]
   tests/frontend/test_upload.py → src/data/preprocessing.py
-- `report()` --references--> `DatasetConfig`  [EXTRACTED]
+- `alignment_sheets()` --calls--> `patient_file()`  [EXTRACTED]
   notebooks/development_report.py → src/data/download.py
-- `write_report()` --references--> `DatasetConfig`  [EXTRACTED]
+- `plot_lighting()` --calls--> `patient_file()`  [EXTRACTED]
   notebooks/development_report.py → src/data/download.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (19 total, 7 thin omitted)
+## Communities (21 total, 8 thin omitted)
 
 ### Community 0 - "Cervisense feasibility plan"
 Cohesion: 0.07
@@ -68,7 +70,7 @@ Nodes (34): Aligned image and mask transforms, Annotation map and outlier mask, 
 
 ### Community 1 - "download.py"
 Cohesion: 0.11
-Nodes (12): DatasetConfig, download_file(), export_patient_split(), extract_patient_files(), import_patient(), import_patients(), main(), patient_files() (+4 more)
+Nodes (11): download_file(), export_patient_split(), extract_patient_files(), import_patient(), import_patients(), patient_file(), patient_files(), prepare_dataset() (+3 more)
 
 ### Community 2 - "Implementation steps by ticket"
 Cohesion: 0.13
@@ -83,8 +85,8 @@ Cohesion: 0.50
 Nodes (3): hooks (1 entries), PreToolUse, graphify hook-check
 
 ### Community 6 - "download.py"
-Cohesion: 0.08
-Nodes (15): main(), training_views(), TrainingView, load_config(), verified_patients(), read_patients(), write_csv(), main() (+7 more)
+Cohesion: 0.11
+Nodes (11): load_config(), main(), read_patients(), write_csv(), main(), _normalize(), PatientReference, read_patient_references() (+3 more)
 
 ### Community 7 - "dataset"
 Cohesion: 0.11
@@ -95,8 +97,8 @@ Cohesion: 0.29
 Nodes (5): GitHub Issues, Pull requests, Wayfinding, Work with tickets, Triage labels
 
 ### Community 10 - "test_upload.py"
-Cohesion: 0.06
-Nodes (8): ResizeGeometry, RGBTransform, controlled_scores(), create_server(), DemoHandler, PreprocessingTests, png(), UploadBrowserTests
+Cohesion: 0.07
+Nodes (12): main(), TrainingView, PreparedTrainingView, RGBTransform, controlled_scores(), create_server(), decode_upload(), demo_boxes() (+4 more)
 
 ### Community 12 - "Use invasive carcinoma as the v1 target"
 Cohesion: 0.29
@@ -108,27 +110,31 @@ Nodes (17): predict(), colorPhotoType(), hasThreeJpegComponents(), PNG_COLOR_TYP
 
 ### Community 17 - "development_report.py"
 Cohesion: 0.10
-Nodes (18): alignment_sheets(), export_table(), label_coverage(), plot_lighting(), plot_regions(), report(), save(), write_report() (+10 more)
+Nodes (11): training_views(), development_rows(), inspect_patient(), read_maps(), read_rgb(), region_sizes(), invasive_pixel_masks(), TrainingAugmentationTests (+3 more)
+
+### Community 19 - "development_report.py"
+Cohesion: 0.26
+Nodes (10): alignment_sheets(), export_table(), label_coverage(), plot_lighting(), plot_regions(), report(), save(), write_report() (+2 more)
 
 ## Knowledge Gaps
 - **6 isolated node(s):** `Graphify incremental update`, `Graphify query and navigation`, `Heatmap and patient score`, `Patient-level diagnostic text`, `Planned shared config and utilities` (+1 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 132 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `ResizeGeometry` connect `test_upload.py` to `download.py`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
-- **Are the 5 inferred relationships involving `RGBTransform` (e.g. with `main()` and `create_server()`) actually correct?**
-  _`RGBTransform` has 5 INFERRED edges - model-reasoned connections that need verification._
+- **Why does `ResizeGeometry` connect `ResizeGeometry` to `test_upload.py`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+- **Are the 6 inferred relationships involving `RGBTransform` (e.g. with `main()` and `create_server()`) actually correct?**
+  _`RGBTransform` has 6 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Graphify incremental update`, `Graphify query and navigation`, `Heatmap and patient score` to the rest of the system?**
   _6 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Cervisense feasibility plan` be split into smaller, more focused modules?**
   _Cohesion score 0.0746031746031746 - nodes in this community are weakly interconnected._
-- **Why does `patient_file()` connect `development_report.py` to `download.py`, `download.py`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+- **Why does `patient_file()` connect `download.py` to `development_report.py`, `development_report.py`, `download.py`?**
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **Should `download.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.10952380952380952 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.10588235294117647 - nodes in this community are weakly interconnected._
 - **Should `Implementation steps by ticket` be split into smaller, more focused modules?**
   _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._

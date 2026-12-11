@@ -64,7 +64,7 @@ button:disabled { opacity: .65; cursor: wait; }
 #error:empty, #status:empty { margin: 0; }
 
 .preview { position: relative; }
-.preview img { display: block; width: 100%; height: auto; }
+.preview img { display: block; width: 100%; height: auto; background: white; }
 .region-box {
   position: absolute;
   border: 2px solid #fbed73;

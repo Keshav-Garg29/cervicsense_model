@@ -99,11 +99,11 @@ async function runDemo(file, response, activeSubmission) {
     if (activeSubmission === submissionId) {
       renderRegions(photo, boxes);
     }
-  } catch {
+  } catch (failure) {
     if (activeSubmission === submissionId) {
       status.textContent = "";
       // If the preview exists, the photo decoded and the prediction failed.
-      error.textContent = photoUrl
+      error.textContent = failure instanceof RangeError ? failure.message : photoUrl
         ? "The demo could not produce a result. Choose another demo response and try again."
         : "Could not open this photo. Choose a valid color JPEG or PNG and try again.";
     }

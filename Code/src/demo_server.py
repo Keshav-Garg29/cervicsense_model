@@ -25,6 +25,31 @@ def controlled_scores(image: np.ndarray, geometry: ResizeGeometry, response: str
     return scores
 
 
+def decode_upload(data: bytes) -> np.ndarray:
+    """Use displayed orientation and the preview's white background for transparency."""
+    with Image.open(BytesIO(data), formats=["JPEG", "PNG"]) as photo:
+        if photo.mode not in ("RGB", "RGBA", "P", "YCbCr"):
+            raise ValueError("Expected a colour photo.")
+        oriented = ImageOps.exif_transpose(photo)
+        if oriented.has_transparency_data:
+            rgba = oriented.convert("RGBA")
+            background = Image.new("RGB", rgba.size, "white")
+            background.paste(rgba, mask=rgba.getchannel("A"))
+            return np.array(background)
+        return np.array(oriented.convert("RGB"))
+
+
+def demo_boxes(rgb: np.ndarray, transform: RGBTransform, response: str) -> list[dict[str, int]]:
+    image, geometry = transform.image(rgb)
+    scores = controlled_scores(image, geometry, response)
+    bounds = Image.fromarray(geometry.restore(scores) >= 0.5).getbbox()
+    if bounds is None:
+        return []
+    # The controlled predictor emits at most one connected rectangle.
+    left, top, right, bottom = bounds
+    return [dict(x=left, y=top, width=right - left, height=bottom - top)]
+
+
 class DemoHandler(SimpleHTTPRequestHandler):
     transform: RGBTransform
 
@@ -41,23 +66,12 @@ class DemoHandler(SimpleHTTPRequestHandler):
             if not 0 < length <= 32 * 1024 * 1024:
                 self.send_error(413)
                 return
-            with Image.open(BytesIO(self.rfile.read(length)), formats=["JPEG", "PNG"]) as photo:
-                if photo.mode not in ("RGB", "RGBA", "P", "CMYK", "YCbCr"):
-                    raise ValueError("Expected a colour photo.")
-                rgb = np.array(ImageOps.exif_transpose(photo).convert("RGB"))
-            image, geometry = self.transform.image(rgb)
-            scores = controlled_scores(image, geometry, self.path.rsplit("/", 1)[1])
-            restored = geometry.restore(scores)
-            bounds = Image.fromarray(restored >= 0.5).getbbox()
+            rgb = decode_upload(self.rfile.read(length))
+            boxes = demo_boxes(rgb, self.transform, self.path.rsplit("/", 1)[1])
         except (ValueError, OSError, Image.DecompressionBombError):
             self.send_error(400, "Invalid colour photo")
             return
 
-        # The controlled predictor emits at most one connected rectangle.
-        boxes = []
-        if bounds:
-            left, top, right, bottom = bounds
-            boxes.append(dict(x=left, y=top, width=right-left, height=bottom-top))
         body = json.dumps(boxes).encode()
         self.send_response(200)
         self.send_header("Content-Type", "application/json")
