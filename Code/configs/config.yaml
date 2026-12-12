@@ -12,6 +12,12 @@ preprocessing:
   mean: [0.485, 0.456, 0.406]
   std: [0.229, 0.224, 0.225]
 training:
+  artifact: results/model1/model1.pt
+  seed: 26
+  epochs: 2
+  learning_rate: 0.0003
+  threads: 4
+  display_threshold: 0.5
   rotation_degrees: [0, 90, 180, 270]
 frontend:
   root_dir: frontend

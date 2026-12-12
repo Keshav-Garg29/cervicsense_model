@@ -1,4 +1,4 @@
-"""Serve the local upload demo with controlled Model 1 score maps."""
+"""Serve the local upload demo with trained Model 1 and controlled test responses."""
 
 import json
 from functools import partial
@@ -6,10 +6,13 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from io import BytesIO
 
 import numpy as np
+import torch
 import yaml
 from PIL import Image, ImageOps
+from scipy import ndimage
 
 from src.data.preprocessing import RGBTransform, ResizeGeometry
+from src.models.inference import Predictor
 from src.utils import DEFAULT_CONFIG_PATH
 
 
@@ -39,23 +42,24 @@ def decode_upload(data: bytes) -> np.ndarray:
         return np.array(oriented.convert("RGB"))
 
 
-def demo_boxes(rgb: np.ndarray, transform: RGBTransform, response: str) -> list[dict[str, int]]:
-    image, geometry = transform.image(rgb)
-    scores = controlled_scores(image, geometry, response)
-    bounds = Image.fromarray(geometry.restore(scores) >= 0.5).getbbox()
-    if bounds is None:
-        return []
-    # The controlled predictor emits at most one connected rectangle.
-    left, top, right, bottom = bounds
-    return [dict(x=left, y=top, width=right - left, height=bottom - top)]
+def region_boxes(scores: np.ndarray, threshold: float) -> list[dict[str, int]]:
+    """Box each eight-connected component on the restored source grid."""
+    labels, _ = ndimage.label(scores >= threshold, structure=np.ones((3, 3), dtype=bool))
+    boxes = []
+    for bounds in ndimage.find_objects(labels):
+        if bounds is not None:
+            y, x = bounds
+            boxes.append(dict(x=x.start, y=y.start, width=x.stop - x.start, height=y.stop - y.start))
+    return boxes
 
 
 class DemoHandler(SimpleHTTPRequestHandler):
     transform: RGBTransform
+    predictor: Predictor | None
 
     def do_POST(self) -> None:
         # The local demo accepts the original encoded upload without saving it.
-        if self.path not in ("/predict/flagged", "/predict/empty", "/predict/failure"):
+        if self.path not in ("/predict/trained", "/predict/flagged", "/predict/empty", "/predict/failure"):
             self.send_error(404)
             return
         if self.path == "/predict/failure":
@@ -67,11 +71,22 @@ class DemoHandler(SimpleHTTPRequestHandler):
                 self.send_error(413)
                 return
             rgb = decode_upload(self.rfile.read(length))
-            boxes = demo_boxes(rgb, self.transform, self.path.rsplit("/", 1)[1])
         except (ValueError, OSError, Image.DecompressionBombError):
             self.send_error(400, "Invalid colour photo")
             return
 
+        if self.path == "/predict/trained":
+            if self.predictor is None:
+                self.send_error(503, "Model 1 checkpoint unavailable")
+                return
+            image, geometry = self.predictor.transform.image(rgb)
+            scores = self.predictor.scores(image)
+            threshold = self.predictor.threshold
+        else:
+            image, geometry = self.transform.image(rgb)
+            scores = controlled_scores(image, geometry, self.path.rsplit("/", 1)[1])
+            threshold = 0.5
+        boxes = region_boxes(geometry.restore(scores), threshold)
         body = json.dumps(boxes).encode()
         self.send_response(200)
         self.send_header("Content-Type", "application/json")
@@ -82,8 +97,15 @@ class DemoHandler(SimpleHTTPRequestHandler):
 
 def create_server(port: int = 8000) -> ThreadingHTTPServer:
     config = yaml.safe_load(DEFAULT_CONFIG_PATH.read_text(encoding="utf-8"))
-    DemoHandler.transform = RGBTransform.from_config()
-    handler = partial(DemoHandler, directory=config["frontend"]["root_dir"])
+
+    class ConfiguredHandler(DemoHandler):
+        pass
+
+    checkpoint = DEFAULT_CONFIG_PATH.resolve().parent.parent / config["training"]["artifact"]
+    torch.set_num_threads(config["training"]["threads"])
+    ConfiguredHandler.predictor = Predictor(checkpoint) if checkpoint.is_file() else None
+    ConfiguredHandler.transform = RGBTransform.from_config()
+    handler = partial(ConfiguredHandler, directory=config["frontend"]["root_dir"])
     return ThreadingHTTPServer(("127.0.0.1", port), handler)
 
 

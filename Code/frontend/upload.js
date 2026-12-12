@@ -103,6 +103,10 @@ async function runDemo(file, response, activeSubmission) {
     if (activeSubmission === submissionId) {
       status.textContent = "";
       // If the preview exists, the photo decoded and the prediction failed.
+      if (photoUrl && response === "trained" && !(failure instanceof RangeError)) {
+        error.textContent = "Model 1 inference failed. Check that the server has a trained checkpoint and try again.";
+        return;
+      }
       error.textContent = failure instanceof RangeError ? failure.message : photoUrl
         ? "The demo could not produce a result. Choose another demo response and try again."
         : "Could not open this photo. Choose a valid color JPEG or PNG and try again.";

@@ -3,7 +3,7 @@
   "1": "download.py",
   "2": "Implementation steps by ticket",
   "3": "What the HyCervix development photos show",
-  "6": "download.py",
+  "6": "Model 1 browser demo",
   "7": "dataset",
   "8": "test_download.py",
   "9": "GitHub Issues",
@@ -17,5 +17,7 @@
   "17": "development_report.py",
   "18": "eval/__init__.py",
   "19": "development_report.py",
-  "20": "ResizeGeometry"
+  "20": "ResizeGeometry",
+  "21": "train/model1.py",
+  "22": "train/__init__.py"
 }

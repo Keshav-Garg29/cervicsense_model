@@ -1,3 +1,5 @@
+import json
+import re
 import struct
 import unittest
 import zlib
@@ -7,8 +9,11 @@ from typing import ClassVar
 from unittest.mock import patch
 
 import numpy as np
+import yaml
 from PIL import Image
 from src.data.augmentation import TrainingView
+from src.data.download import load_config, patient_file
+from src.utils import DEFAULT_CONFIG_PATH
 from src.data.preprocessing import RGBTransform
 from src.demo_server import controlled_scores, create_server
 from playwright.sync_api import Browser, expect, sync_playwright
@@ -48,6 +53,40 @@ class UploadBrowserTests(unittest.TestCase):
         self.page = self.browser.new_page(viewport={"width": 1100, "height": 900})
         self.addCleanup(self.page.close)
         self.page.goto(self.url)
+        self.page.get_by_label("Demo response").select_option("flagged")
+
+    def test_trained_checkpoint_through_default_upload(self) -> None:
+        config = load_config(DEFAULT_CONFIG_PATH)
+        settings = yaml.safe_load(DEFAULT_CONFIG_PATH.read_text())["training"]
+        artifact = config.root / settings["artifact"]
+        if not artifact.exists():
+            self.skipTest("Run python -m src.train.model1 to generate the real checkpoint")
+        report = json.loads(artifact.with_suffix(".json").read_text())
+        patient = next(p for fold in report["folds"] for p in fold["invasive_validation"])
+        photo = patient_file(config.raw_dir, patient, "rgb_path")
+        self.page.reload()
+        expect(self.page.get_by_label("Demo response")).to_have_value("trained")
+        self.page.get_by_label("Whole-cervix RGB photo").set_input_files(str(photo))
+        with self.page.expect_response("**/predict/trained") as prediction:
+            self.page.get_by_role("button", name="Run demo").click()
+        self.assertTrue(prediction.value.ok)
+        expect(self.page.get_by_role("status")).to_have_text(re.compile(r"No region flagged|\d+ regions? flagged"))
+        regions = self.page.locator(".region-box")
+        count = regions.count()
+        # Verify the actual displayed boxes use valid source-relative percentages.
+        for box in regions.evaluate_all("""nodes => nodes.map(({style}) =>
+            [style.left, style.top, style.width, style.height].map(parseFloat))"""):
+            x, y, w, h = box
+            self.assertTrue(0 <= x < x + w <= 100.00001)
+            self.assertTrue(0 <= y < y + h <= 100.00001)
+        with Image.open(photo) as image:
+            width, height = image.size
+        expected = ("No region flagged" if not count else
+                    f"{count} region{'s' if count != 1 else ''} flagged")
+        expect(self.page.get_by_role("status")).to_have_text(expected)
+        expect(self.page.get_by_text("Probability unavailable", exact=True)).to_have_count(count)
+        expect(self.page.get_by_role("img", name="Uploaded cervix photo")).to_be_visible()
+        print(f"Trained browser demo: {photo.name}, {width}x{height}, {expected}")
 
     def upload_photo(self) -> None:
         self.page.get_by_label("Whole-cervix RGB photo").set_input_files(
@@ -78,6 +117,20 @@ class UploadBrowserTests(unittest.TestCase):
             self.assertAlmostEqual(box_bounds["y"] - image_bounds["y"], 50 * scale, delta=1)
             self.assertAlmostEqual(box_bounds["width"], 120 * scale, delta=1)
             self.assertAlmostEqual(box_bounds["height"], 50 * scale, delta=1)
+
+    def test_disconnected_regions_get_separate_boxes(self) -> None:
+        def two_regions(image, geometry, response):
+            scores = np.zeros(image.shape[1:], np.float32)
+            content = scores[geometry.content]
+            content[20:40, 30:50] = 1
+            content[60:70, 90:100] = 1
+            return scores
+
+        with patch("src.demo_server.controlled_scores", side_effect=two_regions):
+            self.upload_photo()
+            self.page.get_by_role("button", name="Run demo").click()
+            expect(self.page.get_by_role("status")).to_have_text("2 regions flagged")
+            expect(self.page.get_by_text("Probability unavailable", exact=True)).to_have_count(2)
 
     def test_missing_photo_has_actionable_feedback(self) -> None:
         self.page.get_by_role("button", name="Run demo").click()
