@@ -72,15 +72,22 @@ class UploadBrowserTests(unittest.TestCase):
         self.assertTrue(prediction.value.ok)
         expect(self.page.get_by_role("status")).to_have_text(re.compile(r"No region flagged|\d+ regions? flagged"))
         regions = self.page.locator(".region-box")
-        count = regions.count()
-        # Verify the actual displayed boxes use valid source-relative percentages.
-        for box in regions.evaluate_all("""nodes => nodes.map(({style}) =>
-            [style.left, style.top, style.width, style.height].map(parseFloat))"""):
-            x, y, w, h = box
-            self.assertTrue(0 <= x < x + w <= 100.00001)
-            self.assertTrue(0 <= y < y + h <= 100.00001)
+        # Compare rendered boxes to a repeat inference on the exact same encoded photo.
+        reference = self.page.request.post(self.url + "/predict/trained", data=photo.read_bytes())
+        self.assertTrue(reference.ok)
+        boxes = reference.json()
+        count = len(boxes)
+        expect(regions).to_have_count(count)
         with Image.open(photo) as image:
             width, height = image.size
+        rendered = regions.evaluate_all("""nodes => nodes.map(({style}) =>
+            [style.left, style.top, style.width, style.height].map(parseFloat))""")
+        for actual, box in zip(rendered, boxes, strict=True):
+            self.assertTrue(0 <= box["x"] < box["x"] + box["width"] <= width)
+            self.assertTrue(0 <= box["y"] < box["y"] + box["height"] <= height)
+            expected_percent = [100 * box[key] / dimension for key, dimension in
+                                zip(("x", "y", "width", "height"), (width, height, width, height))]
+            np.testing.assert_allclose(actual, expected_percent, atol=0.001)
         expected = ("No region flagged" if not count else
                     f"{count} region{'s' if count != 1 else ''} flagged")
         expect(self.page.get_by_role("status")).to_have_text(expected)
@@ -131,6 +138,15 @@ class UploadBrowserTests(unittest.TestCase):
             self.page.get_by_role("button", name="Run demo").click()
             expect(self.page.get_by_role("status")).to_have_text("2 regions flagged")
             expect(self.page.get_by_text("Probability unavailable", exact=True)).to_have_count(2)
+
+    def test_switching_to_trained_mode_clears_simulated_result(self) -> None:
+        self.upload_photo()
+        self.page.get_by_role("button", name="Run demo").click()
+        box = self.page.get_by_role("img", name="Flagged region 1")
+        expect(box).to_be_visible()
+        self.page.get_by_label("Demo response").select_option("trained")
+        expect(box).to_have_count(0)
+        expect(self.page.get_by_role("status")).to_have_text("Ready to run the demo.")
 
     def test_missing_photo_has_actionable_feedback(self) -> None:
         self.page.get_by_role("button", name="Run demo").click()

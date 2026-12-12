@@ -16,8 +16,7 @@ class Predictor:
         self.model.load_state_dict(artifact["weights"])
         self.model.eval()
         settings = artifact["report"]["preprocessing"]
-        self.transform = RGBTransform(settings["size"], np.array(settings["mean"], np.float32),
-                                      np.array(settings["std"], np.float32))
+        self.transform = RGBTransform.from_settings(settings)
         self.threshold = artifact["report"]["settings"]["display_threshold"]
 
     @torch.inference_mode()

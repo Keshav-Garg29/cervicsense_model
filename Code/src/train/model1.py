@@ -1,6 +1,5 @@
 """Fit Model 1 on development folds, then refit the selected epoch on all development patients."""
 
-import csv
 import json
 from pathlib import Path
 
@@ -12,6 +11,7 @@ from torch.nn import functional as F
 from src.data.augmentation import training_views
 from src.data.download import load_config
 from src.data.preprocessing import PreparedTrainingView, RGBTransform
+from src.data.splits import read_fold_assignments
 from src.models.model1 import Model1
 from src.utils import DEFAULT_CONFIG_PATH
 
@@ -53,23 +53,9 @@ def fit(train, validation, settings, epochs):
     return model, losses
 
 
-def main(path: Path = DEFAULT_CONFIG_PATH):
-    config = yaml.safe_load(path.read_text())
-    settings = config["training"]
-    dataset = load_config(path)
-    output = dataset.root / settings["artifact"]
-    output.parent.mkdir(parents=True, exist_ok=True)
-    torch.hub.set_dir(str(output.parent / "pretrained"))
-    torch.set_num_threads(settings["threads"])
-    transform = RGBTransform.from_config(path)
-    with dataset.fold_manifest.open(encoding="utf-8-sig", newline="") as stream:
-        folds = {r["patient_id"]: int(r["validation_fold"]) for r in csv.DictReader(stream)}
-
-    # Cache only deterministic transforms. Split by patient before choosing training rotations.
-    views = [transform.training_view(v) for v in training_views(validation_fold=None, config_path=path)]
-    views = [v for v in views if v.eligible.any()]
+def select_epoch(views, folds, settings):
     history = []
-    for fold in range(1, dataset.development_folds + 1):
+    for fold in sorted(set(folds.values())):
         train = [v for v in views if folds[v.patient_id] != fold]
         validation = [v for v in views if folds[v.patient_id] == fold and v.rotation_degrees == 0]
         if not train or not validation:
@@ -82,15 +68,37 @@ def main(path: Path = DEFAULT_CONFIG_PATH):
 
     # Minimize mean fold validation loss, choosing the earliest epoch on ties.
     epoch = int(np.argmin(np.mean([r["validation_losses"] for r in history], axis=0))) + 1
+    return epoch, history
+
+
+def save_artifact(output: Path, model: Model1, report: dict) -> None:
+    temporary = output.with_suffix(".tmp")
+    torch.save(dict(weights=model.state_dict(), report=report), temporary)
+    temporary.replace(output)
+    output.with_suffix(".json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+
+
+def main(path: Path = DEFAULT_CONFIG_PATH):
+    config = yaml.safe_load(path.read_text())
+    settings = config["training"]
+    dataset = load_config(path)
+    output = dataset.root / settings["artifact"]
+    output.parent.mkdir(parents=True, exist_ok=True)
+    torch.hub.set_dir(str(output.parent / "pretrained"))
+    torch.set_num_threads(settings["threads"])
+    transform = RGBTransform.from_config(path)
+    folds = read_fold_assignments(dataset.fold_manifest, dataset.development_folds)
+
+    # Cache only deterministic transforms. Split by patient before choosing training rotations.
+    views = [transform.training_view(v) for v in training_views(validation_fold=None, config_path=path)]
+    views = [v for v in views if v.eligible.any()]
+    epoch, history = select_epoch(views, folds, settings)
     model, _ = fit(views, [], settings, epoch)
     report = dict(architecture="U-Net with frozen SqueezeNet1_1 IMAGENET1K_V1",
                   settings=settings, preprocessing=config["preprocessing"], fold_membership=folds,
                   folds=history, selected_epoch=epoch, torch_version=str(torch.__version__),
                   selection="Earliest minimum mean fold validation loss; refit all development patients")
-    temporary = output.with_suffix(".tmp")
-    torch.save(dict(weights=model.state_dict(), report=report), temporary)
-    temporary.replace(output)
-    output.with_suffix(".json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    save_artifact(output, model, report)
 
 
 if __name__ == "__main__":

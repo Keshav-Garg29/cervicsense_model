@@ -16,8 +16,8 @@
   "16": "frontend/__init__.py",
   "17": "development_report.py",
   "18": "eval/__init__.py",
-  "19": "development_report.py",
+  "19": "import_patient",
   "20": "ResizeGeometry",
-  "21": "train/model1.py",
+  "21": "main",
   "22": "train/__init__.py"
 }

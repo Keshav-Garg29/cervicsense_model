@@ -65,6 +65,10 @@ class RGBTransform:
     @classmethod
     def from_config(cls, path: Path = DEFAULT_CONFIG_PATH) -> "RGBTransform":
         settings = yaml.safe_load(path.read_text(encoding="utf-8"))["preprocessing"]
+        return cls.from_settings(settings)
+
+    @classmethod
+    def from_settings(cls, settings: dict) -> "RGBTransform":
         return cls(settings["size"], np.array(settings["mean"], np.float32),
                    np.array(settings["std"], np.float32))
 

@@ -33,4 +33,4 @@ python -m unittest discover -s tests/frontend -v
 
 The selected checkpoint (SHA-256 `8187f5e38114d0274a45cae7997d5995b0b53049f08f20699f6a644ab037eb69`) used epoch 2. Of 63 development patients, 23 supplied eligible training pixels. Four had invasive annotations, all in validation folds 2 and 4.
 
-Uploading `data/raw/HyCervix/Patient_33/Patient_33_RGB.png` (801 × 801) with the trained checkpoint returned **No region flagged**. The browser displayed the original photo. This development image has invasive annotations and contributed to the final fit, so the demo records a missed marking at the provisional cutoff. The full suite passed 30 tests, including controlled box placement and the trained-checkpoint workflow.
+Uploading `data/raw/HyCervix/Patient_33/Patient_33_RGB.png` (801 × 801) with the trained checkpoint returned **No region flagged**. The browser displayed the original photo. This development image has invasive annotations and contributed to the final fit, so the demo records a missed marking at the provisional cutoff. The full suite passed 31 tests, including controlled box placement and the trained-checkpoint workflow.

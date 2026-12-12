@@ -71,6 +71,14 @@ def development_folds(patients: Sequence[Patient], n_splits: int) -> dict[str, i
     return assignments
 
 
+def read_fold_assignments(path: Path, fold_count: int) -> dict[str, int]:
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        folds = {r["patient_id"]: int(r["validation_fold"]) for r in csv.DictReader(stream)}
+    if set(folds.values()) != set(range(1, fold_count + 1)):
+        raise ValueError("Fold assignments disagree with the configured development folds.")
+    return folds
+
+
 def write_csv(path: Path, header: Sequence[str], rows: Iterable[Sequence[str | int]]) -> None:
     """Replace an export only after all rows have been written."""
     path.parent.mkdir(parents=True, exist_ok=True)

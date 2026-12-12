@@ -78,10 +78,13 @@ function renderRegions(photo, boxes) {
   }
 }
 
-fileInput.addEventListener("change", () => {
+function resetSelection() {
   clearResult();
   status.textContent = fileInput.files.length ? "Ready to run the demo." : "Choose a photo and run the demo.";
-});
+}
+
+fileInput.addEventListener("change", resetSelection);
+responseInput.addEventListener("change", resetSelection);
 
 // Publish the photo and its prediction only while this submission is current.
 async function runDemo(file, response, activeSubmission) {
